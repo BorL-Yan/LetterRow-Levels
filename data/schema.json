@@ -677,6 +677,13 @@
       "tutorial": "None",
       "showOnMap": true,
       "planLevel": 44
+    },
+    {
+      "feature": "BoosterMagnet",
+      "title": "Magnet Booster",
+      "tutorial": "None",
+      "showOnMap": true,
+      "planLevel": 18
     }
   ],
   "rewards": {
@@ -689,7 +696,8 @@
     "boosters": [
       "LongestWord",
       "Multiplier",
-      "BreakAll"
+      "BreakAll",
+      "Magnet"
     ],
     "helpers": [
       "AddLetters",
