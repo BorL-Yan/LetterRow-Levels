@@ -2,21 +2,21 @@
   "unlocks": [
     {
       "feature": "LongWordMultiplier",
-      "level": 3,
+      "level": 5,
       "title": "Long Word Bonus",
       "tutorial": "None",
       "showOnMap": true
     },
     {
       "feature": "BoosterLongestWord",
-      "level": 5,
+      "level": 3,
       "title": "Long Word Booster",
       "tutorial": "BoosterTap",
       "showOnMap": true
     },
     {
       "feature": "BoosterMultiplier",
-      "level": 6,
+      "level": 4,
       "title": "x2 Booster",
       "tutorial": "BoosterTap",
       "showOnMap": true
