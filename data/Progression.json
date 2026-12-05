@@ -30,14 +30,14 @@
     },
     {
       "feature": "Merge",
-      "level": 9,
+      "level": 13,
       "title": "Ball Merge",
       "tutorial": "Merge",
       "showOnMap": true
     },
     {
       "feature": "BoosterMagnet",
-      "level": 18,
+      "level": 6,
       "title": "Magnet Booster",
       "tutorial": "None",
       "showOnMap": true
