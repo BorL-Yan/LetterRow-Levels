@@ -42,7 +42,7 @@
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 550,
+            "_points": 350,
             "_text": "Score {0} points"
           }
         }
