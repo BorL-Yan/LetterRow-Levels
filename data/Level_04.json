@@ -15,14 +15,12 @@
   "maxObjects": 0,
   "wordTier": "A1",
   "wordDifficulty": [
-    0.0,
-    0.3
+    0.5,
+    1
   ],
-  "startWords": [
-    "Star"
-  ],
-  "tutorial": "None",
-  "tutorialWord": "",
+  "startWords": [],
+  "tutorial": "BoosterTap",
+  "tutorialWord": "Flamingo ",
   "subLevelTutorials": [],
   "subLevels": [
     {
@@ -30,17 +28,30 @@
       "order": "Together",
       "tasks": [
         {
-          "type": "MinLengthWordTask",
+          "type": "UseLetterTask",
           "settings": {
-            "_letters": 5,
-            "_words": 1,
-            "_text": "Make a word of {0} letters",
-            "_wordsOnScene": 0
+            "_letter": "M",
+            "_times": 4,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 750,
+            "_text": "Score {0} points"
           }
         }
       ]
+    },
+    {
+      "id": "",
+      "order": "Together",
+      "tasks": []
     }
   ],
-  "prefab": "Assets/Prefabs/Game/Levels/Level_04.prefab",
-  "config": "Assets/Resources/Levels/Level_04.asset"
+  "prefab": "Assets/Prefabs/Game/Levels/Level_05.prefab",
+  "config": "Assets/Resources/Levels/Level_05.asset"
 }

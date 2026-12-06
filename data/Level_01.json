@@ -4,7 +4,7 @@
   "hard": false,
   "steps": 39,
   "coins": 0,
-  "threeStarScore": 300,
+  "threeStarScore": 200,
   "stars": [
     120,
     225,
@@ -15,12 +15,12 @@
   "maxObjects": 0,
   "wordTier": "A1",
   "wordDifficulty": [
-    0.0,
+    0,
     0.1
   ],
   "startWords": [],
   "tutorial": "FindWords",
-  "tutorialWord": "Star",
+  "tutorialWord": "Lettee",
   "subLevelTutorials": [
     {
       "subLevel": 2,
@@ -44,13 +44,6 @@
             "_minLength": 3,
             "_maxLength": 5,
             "_tutorialWords": 1
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 150,
-            "_text": "Score {0} points"
           }
         }
       ]

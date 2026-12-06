@@ -1,6 +1,13 @@
 {
   "unlocks": [
     {
+      "feature": "LongWordMultiplier",
+      "level": 5,
+      "title": "Long Word Bonus",
+      "tutorial": "None",
+      "showOnMap": true
+    },
+    {
       "feature": "BoosterLongestWord",
       "level": 3,
       "title": "Long Word Booster",
@@ -15,20 +22,6 @@
       "showOnMap": true
     },
     {
-      "feature": "LongWordMultiplier",
-      "level": 5,
-      "title": "Long Word Bonus",
-      "tutorial": "None",
-      "showOnMap": true
-    },
-    {
-      "feature": "BoosterMagnet",
-      "level": 6,
-      "title": "Magnet Booster",
-      "tutorial": "None",
-      "showOnMap": true
-    },
-    {
       "feature": "LinkSynergy",
       "level": 7,
       "title": "Link Synergy",
@@ -37,9 +30,16 @@
     },
     {
       "feature": "Merge",
-      "level": 13,
+      "level": 9,
       "title": "Ball Merge",
       "tutorial": "Merge",
+      "showOnMap": true
+    },
+    {
+      "feature": "BoosterMagnet",
+      "level": 18,
+      "title": "Magnet Booster",
+      "tutorial": "None",
       "showOnMap": true
     },
     {
@@ -101,7 +101,7 @@
   ],
   "bonusLevels": [
     {
-      "afterLevel": 4,
+      "afterLevel": 5,
       "picks": 3,
       "rewards": [
         {
