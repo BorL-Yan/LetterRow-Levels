@@ -4,11 +4,11 @@
   "hard": true,
   "steps": 20,
   "coins": 0,
-  "threeStarScore": 2000,
+  "threeStarScore": 1500,
   "stars": [
-    800,
-    1500,
-    2000
+    600,
+    1125,
+    1500
   ],
   "startObjects": 30,
   "stones": 0,
