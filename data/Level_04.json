@@ -49,7 +49,28 @@
     {
       "id": "63f16df3f5a44f13ad9286c44f560acd",
       "order": "Together",
-      "tasks": []
+      "tasks": [
+        {
+          "type": "FindWordsTask",
+          "settings": {
+            "_words": 5,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "",
+            "_minLength": 4,
+            "_maxLength": 8,
+            "_tutorialWords": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 450,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
     }
   ],
   "prefab": "Assets/Prefabs/Game/Levels/Level_04.prefab",

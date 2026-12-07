@@ -40,10 +40,23 @@
           "type": "UseLetterTask",
           "settings": {
             "_letter": "A",
-            "_times": 7,
+            "_times": 4,
             "_text": "Use letter {0} {1} times",
             "_minOnScene": 0,
             "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "FindWordsTask",
+          "settings": {
+            "_words": 5,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "",
+            "_minLength": 5,
+            "_maxLength": 8,
+            "_tutorialWords": 0
           }
         }
       ]
@@ -55,7 +68,7 @@
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 300,
+            "_points": 500,
             "_text": "Score {0} points"
           }
         }
