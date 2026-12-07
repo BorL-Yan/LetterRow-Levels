@@ -16,7 +16,7 @@
   "wordTier": "A1",
   "wordDifficulty": [
     0.5,
-    1
+    1.0
   ],
   "startWords": [],
   "tutorial": "BoosterTap",
@@ -47,11 +47,11 @@
       ]
     },
     {
-      "id": "",
+      "id": "63f16df3f5a44f13ad9286c44f560acd",
       "order": "Together",
       "tasks": []
     }
   ],
-  "prefab": "Assets/Prefabs/Game/Levels/Level_05.prefab",
-  "config": "Assets/Resources/Levels/Level_05.asset"
+  "prefab": "Assets/Prefabs/Game/Levels/Level_04.prefab",
+  "config": "Assets/Resources/Levels/Level_04.asset"
 }
