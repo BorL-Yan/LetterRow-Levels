@@ -2,7 +2,7 @@
   "level": 6,
   "id": "cb37d1d625ab48bfadecb3d55adafdba",
   "hard": false,
-  "steps": 20,
+  "steps": 25,
   "coins": 0,
   "threeStarScore": 500,
   "stars": [
@@ -21,7 +21,7 @@
   "startWords": [
     "Star"
   ],
-  "tutorial": "None",
+  "tutorial": "ExactLengthWord",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
@@ -30,10 +30,48 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 25,
+            "_points": 500,
             "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "30011987fc9643daae106fb2ad99789b",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "FindWordsTask",
+          "settings": {
+            "_words": 4,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "",
+            "_minLength": 4,
+            "_maxLength": 7,
+            "_tutorialWords": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "O",
+            "_times": 5,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
           }
         }
       ]

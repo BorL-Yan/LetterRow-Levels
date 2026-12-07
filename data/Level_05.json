@@ -54,7 +54,7 @@
             "_badge": "ABC",
             "_wordsOnScene": 0,
             "_wordList": "",
-            "_minLength": 5,
+            "_minLength": 6,
             "_maxLength": 8,
             "_tutorialWords": 0
           }

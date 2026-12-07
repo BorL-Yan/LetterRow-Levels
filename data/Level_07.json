@@ -40,7 +40,7 @@
           "type": "UseLetterTask",
           "settings": {
             "_letter": "L",
-            "_times": 10,
+            "_times": 5,
             "_text": "Use letter {0} {1} times",
             "_minOnScene": 0,
             "_maxOnScene": 0
@@ -53,13 +53,12 @@
       "order": "Together",
       "tasks": [
         {
-          "type": "UseLetterTask",
+          "type": "ExactLengthWordTask",
           "settings": {
-            "_letter": "H",
-            "_times": 3,
-            "_text": "Use letter {0} {1} times",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
+            "_letters": 5,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
           }
         },
         {
