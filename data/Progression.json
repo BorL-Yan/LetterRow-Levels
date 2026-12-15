@@ -30,21 +30,21 @@
     },
     {
       "feature": "Merge",
-      "level": 9,
+      "level": 15,
       "title": "Ball Merge",
       "tutorial": "Merge",
       "showOnMap": true
     },
     {
       "feature": "BoosterMagnet",
-      "level": 18,
+      "level": 11,
       "title": "Magnet Booster",
-      "tutorial": "None",
+      "tutorial": "BoosterTap",
       "showOnMap": true
     },
     {
       "feature": "HelperAddLetters",
-      "level": 24,
+      "level": 13,
       "title": "New Letters",
       "tutorial": "AddLetters",
       "showOnMap": true
