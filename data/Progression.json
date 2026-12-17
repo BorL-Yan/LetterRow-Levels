@@ -16,14 +16,14 @@
     },
     {
       "feature": "LongWordMultiplier",
-      "level": 5,
+      "level": 6,
       "title": "Long Word Bonus",
       "tutorial": "None",
       "showOnMap": true
     },
     {
       "feature": "LinkSynergy",
-      "level": 7,
+      "level": 9,
       "title": "Link Synergy",
       "tutorial": "LinkSynergy",
       "showOnMap": true
@@ -101,7 +101,7 @@
   ],
   "bonusLevels": [
     {
-      "afterLevel": 5,
+      "afterLevel": 8,
       "picks": 3,
       "rewards": [
         {
