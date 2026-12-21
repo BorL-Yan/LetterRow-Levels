@@ -134,6 +134,20 @@ input:focus, select:focus, textarea:focus { outline: 2px solid color-mix(in srgb
 .choice:hover { background: var(--chip); }
 .choice.on { border-color: var(--accent); }
 .choice span { font-size: 12px; color: var(--muted); }
+/* Окно «Тексты обучений» (TutorialHints): обучения списком, раскрыто одно — его этапы. */
+.modal.hints { width: min(860px, 100%); }
+.hint-tap { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; margin: 8px 0 12px; }
+.hint-entry { border-top: 1px solid var(--line); padding: 4px 0; }
+.hint-entry > .pick-row > button:first-child { flex: 1; text-align: left; border-color: transparent; background: transparent; min-width: 0; }
+.hint-entry.open { box-shadow: inset 3px 0 0 var(--accent); padding: 4px 0 12px 10px; }
+.hint-stage { margin-top: 10px; display: grid; gap: 6px; }
+.hint-stage textarea { resize: vertical; }
+/* shortcut: фон примера — тёмный, как у окна в игре сейчас; окно станет светлым — брать цвет фона из шаблона. */
+.hint-preview { background: #16333a; border-radius: 7px; padding: 8px 12px; text-align: center; font-weight: 600; font-size: 16px; white-space: pre-wrap; min-height: 38px; }
+.hint-missing { color: var(--err); font-size: 12px; }
+.hint-nums { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; font-size: 12px; color: var(--muted); }
+.hint-nums label { display: grid; gap: 2px; }
+.swatch { display: inline-block; flex: none; width: 22px; height: 22px; padding: 0; border: 1px solid var(--muted); border-radius: 5px; vertical-align: middle; margin-right: 6px; }
 .asset { font-size: 13px; }
 .asset .chip { display: inline-block; background: var(--chip); border-radius: 6px; padding: 1px 7px; margin-right: 6px; }
 .rewards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
@@ -177,6 +191,7 @@ input:focus, select:focus, textarea:focus { outline: 2px solid color-mix(in srgb
   .row.head { top: 0; position: static; }
   .task { grid-template-columns: 1fr; }
   .rewards { grid-template-columns: 1fr; }
+  .hint-tap { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -191,6 +206,7 @@ input:focus, select:focus, textarea:focus { outline: 2px solid color-mix(in srgb
     <button data-action="filter" data-filter="issues">С замечаниями</button>
   </div>
   <button data-action="collapse">Свернуть все</button>
+  <button data-action="hints" title="Окна-пояснения обучений: тексты, цвета, место на экране">Тексты обучений</button>
   <button data-action="add-unlock" title="Способность (бустер, помощник, механика шаров), которая открывается с уровня">+ Открытие</button>
   <button data-action="add-bonus" title="Бонусный уровень: 9 наград, игрок берёт несколько">+ Бонусный уровень</button>
   <button class="primary" data-action="add-level">+ Уровень</button>
@@ -198,6 +214,7 @@ input:focus, select:focus, textarea:focus { outline: 2px solid color-mix(in srgb
 </header>
 <section id="gh" class="gh" hidden></section>
 <main id="app"><div class="empty">Загрузка…</div></main>
+<div id="hints" class="modal-back" data-action="hints-close" hidden><div class="modal hints" role="dialog" aria-modal="true" aria-label="Тексты обучений" data-action="noop" tabindex="-1"></div></div>
 <div id="dlg" class="modal-back" data-action="help-close" hidden></div>
 
 <script>
@@ -266,7 +283,7 @@ const I18N = {
     "сложный уровень": "hard level", "открытие способности": "ability unlock", "бонусный уровень": "bonus level",
     "⠿ — перетащить": "⠿ — drag", "⧉ — задание-ассет": "⧉ — task asset",
     "Unity в Play Mode: ассеты меняются сразу, префабы — после выхода из Play Mode.": "Unity is in Play Mode: assets change at once, prefabs after leaving Play Mode.",
-    "Открытия и бонусные уровни изменены в Unity, пока здесь были правки.": "Unlocks and bonus levels were changed in Unity while you were editing here.",
+    "Открытия, бонусные уровни или тексты обучений изменены в Unity, пока здесь были правки.": "Unlocks, bonus levels or tutorial texts were changed in Unity while you were editing here.",
     "Тип": "Type", "Подур.": "Subs", "Задачи": "Tasks", "Ходы": "Moves", "Объекты": "Objects", "Статус": "Status",
     "Нет уровней под фильтр": "No levels match the filter", "Уровней нет — нажмите «+ Уровень»": "No levels — press “+ Level”",
     "Бонусный уровень стоит после уровня — перетащите его ниже уровня 1": "A bonus level goes after a level — drag it below level 1",
@@ -292,8 +309,8 @@ const I18N = {
     "На сцене не меньше": "At least on scene", "На сцене не больше": "At most on scene", "Готовых слов на сцене": "Ready words on scene",
     "С уровня": "From level", "После уровня": "After level", "Берёт наград": "Rewards picked", "Сколько": "Amount", "Вид": "Kind",
     "Что": "Item", "Способность": "Ability", "Название": "Title", "На карте": "On map", "значение": "value",
-    "порядок уровней": "level order", "Порядок уровней": "Level order", "открытия и бонусные уровни": "unlocks and bonus levels",
-    "Открытия и бонусные уровни": "Unlocks and bonus levels", "справочники": "reference lists", "страница": "page", "файлы": "files",
+    "порядок уровней": "level order", "Порядок уровней": "Level order", "открытия / бонусы / тексты обучений": "unlocks / bonuses / tutorial texts",
+    "Открытия / бонусы / тексты обучений": "Unlocks / bonuses / tutorial texts", "справочники": "reference lists", "страница": "page", "файлы": "files",
     "здесь удалён, на GitHub изменён": "deleted here, changed on GitHub", "Такого конфликта уже нет": "This conflict is already gone",
     "Нет связи с GitHub — проверьте интернет": "No connection to GitHub — check the internet",
     "GitHub не принял токен (401) — токен неверный или истёк": "GitHub rejected the token (401) — it is wrong or expired",
@@ -308,9 +325,23 @@ const I18N = {
     "Нечего отправлять — на GitHub то же самое": "Nothing to push — GitHub has the same",
     "Доступна новая версия страницы": "A new version of the page is available", "Обновить": "Reload",
     "Нет связи с Unity. Откройте страницу из Unity: Tools → Levels → Open Level Editor.": "No connection to Unity. Open the page from Unity: Tools → Levels → Open Level Editor.",
-    "Нет сети": "Offline", "Конфликт": "Conflict", "открытия и бонусы:": "unlocks and bonuses:", "Язык страницы": "Page language",
+    "Нет сети": "Offline", "Конфликт": "Conflict", "открытия / бонусы / тексты:": "unlocks / bonuses / texts:", "Язык страницы": "Page language",
     "Использовать букву": "Use a letter", "Разрушить камни": "Break stones", "Слово из N букв": "Word of N letters",
     "Слово из N+ букв": "Word of N+ letters",
+    // окно «Тексты обучений»
+    "Тексты обучений": "Tutorial texts", "Окна-пояснения обучений: тексты, цвета, место на экране": "Tutorial hint windows: texts, colors, place on screen",
+    "Цвет": "Color", "Надпись ожидания нажатия": "“Wait for tap” label", "пусто — без надписи": "empty — no label",
+    "Место надписи: X, Y": "Label position: X, Y", "доли экрана, 0,0 — слева внизу": "screen fractions, 0,0 — bottom left",
+    "+ Обучение": "+ Tutorial", "Убрать обучение из списка": "Remove the tutorial from the list", "Какой бустер": "Which booster",
+    "Показывать окна в этом обучении": "Show windows in this tutorial", "Показывать окно на этом этапе": "Show the window on this stage",
+    "Текст окна": "Window text", "Место X": "Position X", "Место Y": "Position Y", "Ширина": "Width", "+ Цвет": "+ Color", "Убрать цвет": "Remove color",
+    "Выбрать по образцу": "Pick by sample", "этого места в палитре нет": "this slot is not in the palette", "окна на этом этапе не будет": "no window on this stage",
+    "Текст в этих скобках — цветом Word Color шаблона окна": "Text in these braces uses the Word Color of the window template",
+    "{0} — слово обучения, {текст} — выделить, {N:текст} — цветом N из списка ниже, {N:{0}} — слово цветом N.": "{0} — tutorial word, {text} — highlight, {N:text} — in color N from the list below, {N:{0}} — the word in color N.",
+    "У этого обучения нет этапов с окнами.": "This tutorial has no stages with windows.",
+    "Текстов обучений в данных нет. Откройте страницу из Unity: Tools → Levels → Open Level Editor (телефон — «Отправить» в Unity, затем «Получить» здесь).": "There are no tutorial texts in the data. Open the page from Unity: Tools → Levels → Open Level Editor (phone — “Push” in Unity, then “Pull” here).",
+    "Убрать обучение из списка вместе с его текстами?": "Remove the tutorial from the list together with its texts?",
+    "(скрыто)": "(hidden)",
     // сообщения Unity (сервер страницы, синхронизация из Unity)
     "нет ассета уровня — создастся при сохранении": "no level asset — it is created on save",
     "Unity в фоне: файл сохранён, ассеты обновятся, когда окно Unity станет активным": "Unity is in the background: the file is saved, assets update when the Unity window is active",
@@ -387,9 +418,7 @@ const I18N = {
     [/^Разбить (.+) камней$/, (m) => `Break ${m[1]} stones`], [/^ассет (.+) \(без типа\)$/, (m) => `asset ${m[1]} (no type)`],
     [/^(.+) ⧉$/, (m) => `${I18N.tr(m[1])} ⧉`], [/^(\d+) монет$/, (m) => `${m[1]} coins`], [/^Жизни ∞ (\d+) мин$/, (m) => `Lives ∞ ${m[1]} min`],
     [/^(\S+) \((\d+) камн\.\)(.*)$/, (m) => `${m[1]} (${m[2]} stones)${m[3]}`], [/^(.+) — уже есть$/, (m) => `${m[1]} — already added`],
-    [/^Статус · открытия и бонусы:$/, () => "Status · unlocks and bonuses:"],
-    [/^На карте меню (\d+) уровней \(MenuMapConfig → Level Count\), уровни после (\d+) на ней не видны\.$/,
-      (m) => `The menu map shows ${m[1]} levels (MenuMapConfig → Level Count); levels after ${m[2]} are not on it.`],
+    [/^Статус · открытия \/ бонусы \/ тексты:$/, () => "Status · unlocks / bonuses / texts:"],
     [/^После уровня (\d+) уже есть бонусный уровень$/, (m) => `Level ${m[1]} already has a bonus level after it`],
     [/^Бонусный уровень — после уровня (\d+)\. Перетащите его ⠿ на нужное место\.$/, (m) => `Bonus level — after level ${m[1]}. Drag it ⠿ to the right place.`],
     [/^Убрать бонусный уровень после уровня (\d+)\?$/, (m) => `Remove the bonus level after level ${m[1]}?`],
@@ -433,6 +462,7 @@ const I18N = {
     [/^(.+) \(файлов изменено: (\d+)\)$/, (m) => `${I18N.tr(m[1])} (files changed: ${m[2]})`],
     [/^конфликтов: (\d+) — Tools → Levels → GitHub → Настройки или страница уровней$/, (m) => `conflicts: ${m[1]} — Tools → Levels → GitHub → Settings, or the levels page`],
     [/^конфликтов: (\d+)(.*)$/, (m) => `conflicts: ${m[1]}${m[2]}`],
+    [/^нет цвета (.+) — будет Word Color$/, (m) => `no color ${m[1]} — Word Color is used`], [/^нет в палитре \(Id (\d+)\)$/, (m) => `not in the palette (Id ${m[1]})`],
     // различия по полям: «поле: здесь → GitHub»
     [/^(.+?): (.*) → (.*)$/, (m) => `${I18N.tr(m[1])}: ${I18N.value(m[2])} → ${I18N.value(m[3])}`],
   ],
@@ -520,13 +550,15 @@ I18N.init();
 
 // ───────────────────────── данные ─────────────────────────
 // Уровень L: key «L3», n, file, hash, server, draft, issues, messages, status, dirty, saving, version, timer, conflict, error.
-// Развитие игры P (Progression.json): unlocks (открытия способностей) и bonusLevels (бонусные уровни-награды) — один файл.
+// Развитие игры P (Progression.json): unlocks (открытия способностей), bonusLevels (бонусные уровни-награды) и
+// tutorialHints (тексты обучений) — один файл.
 const S = {
   state: null,
   levels: new Map(),
   prog: null,
   open: new Set(),      // раскрытые: «L3», «B5» (бонусный после уровня 5)
   dialog: null,         // окно «?»: { kind, target, value } (renderDialog)
+  hints: null,          // окно «Тексты обучений»: { at } — номер раскрытого обучения, -1 — все свёрнуты (renderHints)
   filter: "all",
   online: null,
   playing: false,
@@ -655,6 +687,7 @@ function subTutorialChoices() {
 function helpItems(kind) {
   if (kind === "task") return taskChoices();
   if (kind === "sub-tutorial") return subTutorialChoices();
+  if (kind === "hint-color") return hintColorChoices(0);
   const items = tutorialChoices();
   return kind === "unlock-tutorial" ? items.map((t) => (t.value === "None" ? { ...t, title: "без обучения" } : t)) : items;
 }
@@ -667,7 +700,7 @@ function renderDialog() {
   const sel = d.target ? document.getElementById(d.target) : null;
   const current = sel ? sel.value : d.value;
   const cur = items.find((i) => i.value === current);
-  const what = d.kind === "task" ? "Задание" : "Обучение";
+  const what = d.kind === "task" ? "Задание" : d.kind === "hint-color" ? "Цвет" : "Обучение";
   let list = "";
   if (sel) {
     let group = null;
@@ -675,7 +708,7 @@ function renderDialog() {
       const g = i.group || "";
       if (g !== group) { if (g) list += `<h5>${esc(g)}</h5>`; group = g; }
       list += `<button type="button" class="choice ${i.value === current ? "on" : ""}" data-action="pick" data-value="${esc(i.value)}">
-        <b>${esc(i.title)}</b>${i.hint ? `<span>${esc(i.hint)}</span>` : ""}</button>`;
+        <b>${i.color ? `<i class="swatch" style="background:${i.color}"></i>` : ""}${esc(i.title)}</b>${i.hint ? `<span>${esc(i.hint)}</span>` : ""}</button>`;
     }
     list = `<h4>Все варианты — нажмите, чтобы выбрать</h4><div class="choices">${list}</div>`;
   }
@@ -1235,6 +1268,15 @@ function visible(L) {
   return true;
 }
 
+function progBanners() {
+  let html = "";
+  if (S.prog?.conflict) html += `<div class="banner err">Открытия, бонусные уровни или тексты обучений изменены в Unity, пока здесь были правки.
+    <button class="small" data-action="take-unity" data-l="P">Взять из Unity</button> <button class="small" data-action="overwrite" data-l="P">Перезаписать моими</button></div>`;
+  if (S.prog?.error) html += `<div class="banner err">${esc(S.prog.error)}</div>`;
+  for (const m of S.prog?.messages || []) html += `<div class="banner">${esc(m)}</div>`;
+  return html;
+}
+
 // Лента: открытия «с уровня N» — над уровнем N, бонусный уровень «после N» — под ним; всё, что дальше последнего, — в конце.
 function render() {
   if (!S.state) return;
@@ -1246,13 +1288,8 @@ function render() {
   const all = S.filter === "all";
   let html = `<div class="legend"><span><i style="background:var(--hard)"></i>сложный уровень</span><span><i style="background:var(--unlock)"></i>открытие способности</span><span><i style="background:var(--blevel)"></i>бонусный уровень</span><span>⠿ — перетащить</span><span>⧉ — задание-ассет</span></div>`;
   if (S.playing) html += `<div class="banner">Unity в Play Mode: ассеты меняются сразу, префабы — после выхода из Play Mode.</div>`;
-  if (S.prog?.conflict) html += `<div class="banner err">Открытия и бонусные уровни изменены в Unity, пока здесь были правки.
-    <button class="small" data-action="take-unity" data-l="P">Взять из Unity</button> <button class="small" data-action="overwrite" data-l="P">Перезаписать моими</button></div>`;
-  if (S.prog?.error) html += `<div class="banner err">${esc(S.prog.error)}</div>`;
-  for (const m of S.prog?.messages || []) html += `<div class="banner">${esc(m)}</div>`;
-  const mapCount = S.state.levelCount;
-  if (mapCount && last > mapCount) html += `<div class="banner">На карте меню ${mapCount} уровней (MenuMapConfig → Level Count), уровни после ${mapCount} на ней не видны.</div>`;
-  const progStatus = S.prog && S.prog.status !== "saved" ? ` · открытия и бонусы: <span class="state ${S.prog.status}">${STATUS_TEXT[S.prog.status] || S.prog.status}</span>` : "";
+  html += progBanners();
+  const progStatus = S.prog && S.prog.status !== "saved" ? ` · открытия / бонусы / тексты: <span class="state ${S.prog.status}">${STATUS_TEXT[S.prog.status] || S.prog.status}</span>` : "";
   html += `<div class="table"><div class="row head"><div></div><div>№</div><div>Тип</div><div class="c hide-s">Подур.</div><div class="hide-s">Задачи</div><div class="hide-s">Слова</div><div class="c hide-s">Ходы</div><div class="c hide-s">★1 / ★2 / ★3</div><div class="c hide-s">Монеты</div><div class="c hide-s">Объекты</div><div>Статус${progStatus}</div></div>`;
   const byLevel = (n) => unlocks().filter((u) => u.level === n);
   let shown = 0;
@@ -1273,11 +1310,153 @@ function render() {
   if (!shown) html += `<div class="empty">${list.length ? "Нет уровней под фильтр" : "Уровней нет — нажмите «+ Уровень»"}</div>`;
   html += `</div>`;
   app.innerHTML = html;
+  renderHints();
   if (focus) {
-    const el = app.querySelector(`[data-key="${CSS.escape(focus)}"]`);
+    const el = document.querySelector(`[data-key="${CSS.escape(focus)}"]`);
     if (el) { el.focus(); if (sel && el.setSelectionRange) try { el.setSelectionRange(sel[0], sel[1]); } catch {} }
   }
 }
+
+// ───────────────────────── окно «Тексты обучений» (TutorialHints, Tutorial_Plan.md §14; данные Progression.json) ─────────────────────────
+const hintsEl = document.getElementById("hints");
+function hintData() { return S.prog?.draft?.tutorialHints; }
+function hintColor(id) { return (S.state?.hints?.palette || []).find((c) => c.id === id); }
+// Этапы обучения из Unity (TutorialSteps); у «Нажать бустер» — свои у каждого бустера (запись с feature).
+function hintKinds(tutorial) { return (S.state?.hints?.tutorials || []).filter((x) => x.tutorial === tutorial); }
+function hintKind(e) { return hintKinds(e.tutorial).find((x) => !x.feature || x.feature === e.feature); }
+// Как TutorialHints.Entry.Refresh: этапы — как у обучения, тексты совпавших остаются.
+function syncHintStages(e) {
+  if (!S.state?.hints) return; // старый schema.json без этапов — тексты не трогать
+  e.stages = (hintKind(e)?.stages || []).map((i) => e.stages.find((s) => s.step === i.step)
+    || { step: i.step, show: true, text: "", position: { x: 0.5, y: 0.8 }, width: 0.85, colors: [] });
+}
+
+function hintColorChoices(id) {
+  const items = [{ value: "0", title: "Нет", hint: "Текст в этих скобках — цветом Word Color шаблона окна" },
+    ...(S.state?.hints?.palette || []).map((c) => ({ value: String(c.id), title: c.name, group: c.pocket, hint: c.color.slice(0, 7), color: c.color }))];
+  if (id && !hintColor(id)) items.push({ value: String(id), title: `нет в палитре (Id ${id})`, hint: "этого места в палитре нет" });
+  return items;
+}
+
+// Текст как в игре (TutorialHints.Format): {текст} — Word Color, {N:текст} — цвет N, {0} — слово обучения (здесь — WORD).
+const HINT_BRACES = /\{(?:(\d+):)?((?:[^{}]|\{\d+\})*)\}/g;
+function hintFormat(text, word, colors) {
+  const arg = (n) => (+n === 0 ? "WORD" : n);
+  let html = "", at = 0;
+  for (const m of text.matchAll(HINT_BRACES)) {
+    const inner = m[1] === undefined && /^\d+$/.test(m[2]) ? arg(m[2]) : m[2].replace(/\{(\d+)\}/g, (_, n) => arg(n));
+    html += `${esc(text.slice(at, m.index))}<span style="color:${(m[1] !== undefined && colors[+m[1]]) || word}">${esc(inner)}</span>`;
+    at = m.index + m[0].length;
+  }
+  return html + esc(text.slice(at));
+}
+console.assert(hintFormat("a<{b} {0} {1:c {0}} {7:d} {1:5}", "W", ["X", "Y"]) === 'a&lt;<span style="color:W">b</span> <span style="color:W">WORD</span> '
+  + '<span style="color:Y">c WORD</span> <span style="color:W">d</span> <span style="color:Y">5</span>', "hintFormat");
+
+function hintPreview(s) {
+  const h = S.state?.hints || {};
+  const missing = new Set([...s.text.matchAll(HINT_BRACES)].filter((m) => m[1] !== undefined && !hintColor(s.colors[+m[1]])).map((m) => +m[1]));
+  const note = !s.show || !s.text.trim() ? `<div class="hint">окна на этом этапе не будет</div>` : "";
+  return `<div class="hint-preview" style="color:${h.textColor || "#fff"}">${hintFormat(s.text.replaceAll("\\n", "\n"), h.wordColor || "#ffd633", s.colors.map((id) => hintColor(id)?.color))}</div>
+    ${missing.size ? `<div class="hint-missing">${esc(`нет цвета ${[...missing].join(", ")} — будет Word Color`)}</div>` : ""}${note}`;
+}
+
+function hintCheck(bind, label) {
+  return `<label class="f auto"><span>${label}</span><input type="checkbox" data-bind="${bind}" data-type="bool" data-key="P:${bind}" ${get(S.prog.draft, bind) ? "checked" : ""} style="width:auto"></label>`;
+}
+// ↑ ↓ ✕ записи i списка list (путь в данных) — у обучений и у цветов.
+function hintButtons(list, i, count, remove) {
+  const ids = `data-list="${list}" data-i="${i}"`;
+  return `<button class="small" data-action="hint-up" ${ids} ${i ? "" : "disabled"} title="Выше">↑</button>
+    <button class="small" data-action="hint-down" ${ids} ${i < count - 1 ? "" : "disabled"} title="Ниже">↓</button>
+    <button class="small danger" data-action="hint-delete" ${ids} title="${remove}">✕</button>`;
+}
+
+function hintStageHtml(base, s, title) {
+  const num = (bind, label, min) => `<label>${label}${inputOnly(S.prog, `${base}.${bind}`, "float", { step: "0.01", min, max: 1 })}</label>`;
+  const colors = s.colors.map((id, i) => {
+    const bind = `${base}.colors.${i}`, pid = `hint-color-${i}-${base.replaceAll(".", "-")}`;
+    return `<div class="pick-row"><b>${i}</b>
+      <button type="button" class="swatch" data-action="help" data-kind="hint-color" data-target="${pid}" title="Выбрать по образцу" style="background:${hintColor(id)?.color.slice(0, 7) || "transparent"}"></button>
+      <select id="${pid}" data-bind="${bind}" data-type="int" data-key="P:${bind}">${choiceOptions(hintColorChoices(id), String(id))}</select>
+      ${hintButtons(`${base}.colors`, i, s.colors.length, "Убрать цвет")}</div>`;
+  }).join("");
+  // Перенос сразу после <textarea> HTML съедает — иначе пропал бы первый пустой ряд текста.
+  return `<fieldset class="hint-stage" data-stage="${base}"><legend>${esc(title)}</legend>
+    ${hintCheck(`${base}.show`, "Показывать окно на этом этапе")}
+    <textarea rows="3" data-bind="${base}.text" data-type="str" data-key="P:${base}.text" aria-label="Текст окна">\n${esc(s.text)}</textarea>
+    <div class="hint-look">${hintPreview(s)}</div>
+    ${colors}
+    <div><button class="small" data-action="hint-color-add" data-list="${base}.colors">+ Цвет</button></div>
+    <div class="hint-nums">${num("position.x", "Место X", 0)}${num("position.y", "Место Y", 0)}${num("width", "Ширина", 0.1)}</div>
+  </fieldset>`;
+}
+
+function hintEntryHtml(e, i, count) {
+  const base = `tutorialHints.entries.${i}`;
+  const items = tutorialChoices();
+  const kinds = hintKinds(e.tutorial), kind = hintKind(e);
+  const open = S.hints.at === i;
+  const boosters = kinds.filter((x) => x.feature);
+  let html = `<div class="hint-entry ${open ? "open" : ""}"><div class="pick-row">
+      <button data-action="hint-open" data-i="${i}" aria-expanded="${open}">${open ? "▾" : "▸"} <b>${esc(items.find((x) => x.value === e.tutorial)?.title || e.tutorial)}</b>
+        ${boosters.length ? `<span class="muted">${esc(kind?.title || e.feature)}</span>` : ""} ${e.show ? "" : `<span class="muted">(скрыто)</span>`}</button>
+      ${hintButtons("tutorialHints.entries", i, count, "Убрать обучение из списка")}</div>`;
+  if (open) {
+    const id = `hint-tutorial-${i}`;
+    html += `<label class="f wide"><span>Обучение</span><span class="pick-row"><select id="${id}" data-bind="${base}.tutorial" data-type="select" data-key="P:${base}.tutorial">${choiceOptions(items, e.tutorial)}</select>${helpBtn("tutorial", id)}</span></label>`;
+    if (boosters.length) {
+      const list = kind ? boosters : [{ feature: e.feature, title: e.feature }, ...boosters];
+      html += `<label class="f wide"><span>Какой бустер</span><select data-bind="${base}.feature" data-type="select" data-key="P:${base}.feature">${choiceOptions(list.map((x) => ({ value: x.feature, title: x.title })), e.feature)}</select></label>`;
+    }
+    html += hintCheck(`${base}.show`, "Показывать окна в этом обучении");
+    html += e.stages.length ? `<div class="hint">{0} — слово обучения, {текст} — выделить, {N:текст} — цветом N из списка ниже, {N:{0}} — слово цветом N.</div>`
+      : `<div class="hint">У этого обучения нет этапов с окнами.</div>`;
+    html += e.stages.map((s, k) => hintStageHtml(`${base}.stages.${k}`, s, kind?.stages.find((x) => x.step === s.step)?.title || s.step)).join("");
+  }
+  return html + `</div>`;
+}
+
+// Только из render(): фокус и курсор поля возвращает он. Прокрутку держит сам элемент окна — меняется лишь содержимое.
+function renderHints() {
+  hintsEl.hidden = !S.hints;
+  if (!S.hints) { hintsEl.firstElementChild.innerHTML = ""; return; }
+  const h = hintData();
+  const st = S.prog.status;
+  hintsEl.firstElementChild.innerHTML = `<div class="modal-head"><h2 style="margin:0;font-size:16px">Тексты обучений</h2><span class="state ${st}">${STATUS_TEXT[st] || st}</span><span class="spacer"></span>
+      <button type="button" class="small" data-action="hints-close" title="Закрыть">✕</button></div>${progBanners()}`
+    + (!h ? `<div class="empty">Текстов обучений в данных нет. Откройте страницу из Unity: Tools → Levels → Open Level Editor (телефон — «Отправить» в Unity, затем «Получить» здесь).</div>`
+      : `<div class="hint-tap">${field(S.prog, "Надпись ожидания нажатия", "tutorialHints.tapText", "str", { wide: true, hint: "пусто — без надписи" })}
+        <label class="f wide"><span>Место надписи: X, Y<small>доли экрана, 0,0 — слева внизу</small></span><span class="pair">${["x", "y"].map((k) => inputOnly(S.prog, `tutorialHints.tapPosition.${k}`, "float", { step: "0.01", min: 0, max: 1 })).join("")}</span></label></div>
+        ${h.entries.map((e, i) => hintEntryHtml(e, i, h.entries.length)).join("")}
+        <div class="toolbar"><button data-action="hint-add">+ Обучение</button></div>`);
+}
+
+// Первое обучение (у «Нажать бустер» — первый бустер), которого в списке ещё нет; есть все — первое.
+function addHintEntry() {
+  const all = S.state?.hints?.tutorials || [];
+  const list = hintData().entries;
+  const k = all.find((x) => !list.some((e) => hintKind(e) === x)) || all[0];
+  if (!k) return;
+  const e = { tutorial: k.tutorial, feature: k.feature || "BoosterLongestWord", show: true, stages: [] };
+  syncHintStages(e);
+  S.hints.at = list.push(e) - 1;
+}
+
+function onHintEdit(ev) {
+  const el = ev.target.closest("[data-bind]");
+  if (!el) return;
+  const path = el.dataset.bind, value = readValue(el);
+  if (get(S.prog.draft, path) === value) return; // change после input — то же значение
+  set(S.prog.draft, path, value);
+  if (/\.(tutorial|feature)$/.test(path)) syncHintStages(hintData().entries[S.hints.at]);
+  markDirty(S.prog);
+  if (el.tagName === "SELECT" || el.type === "checkbox") { render(); return; }
+  const box = el.closest("[data-stage]"); // пока печатаешь — только пример
+  if (box) box.querySelector(".hint-look").innerHTML = hintPreview(get(S.prog.draft, box.dataset.stage));
+}
+hintsEl.addEventListener("input", onHintEdit);
+hintsEl.addEventListener("change", onHintEdit);
 
 function updateRow(L) {
   const row = document.getElementById(`row-${L.key}`);
@@ -1453,9 +1632,11 @@ app.addEventListener("change", (e) => {
   if (el.dataset.bind) onEdit(e, true);
 });
 
-// Окно «?» закрывается по Escape.
+// Окна «?» и «Тексты обучений» закрываются по Escape.
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && S.dialog) { S.dialog = null; renderDialog(); }
+  if (e.key !== "Escape") return;
+  if (S.dialog) { S.dialog = null; renderDialog(); }
+  else if (S.hints) { S.hints = null; render(); }
 });
 
 document.addEventListener("click", (e) => {
@@ -1485,6 +1666,28 @@ document.addEventListener("click", (e) => {
       const sel = S.dialog?.target ? document.getElementById(S.dialog.target) : null;
       S.dialog = null; renderDialog();
       if (sel && sel.value !== el.dataset.value) { sel.value = el.dataset.value; sel.dispatchEvent(new Event("change", { bubbles: true })); }
+      return;
+    }
+    case "hints":
+      S.hints = { at: -1 };
+      render();
+      hintsEl.firstElementChild.focus();
+      // Свежие цвета палитры: они в справочниках, а опрос hash видит только файлы данных.
+      if (!tracked().some((T) => T.saving)) loadState().catch(() => {});
+      return;
+    case "hints-close": S.hints = null; render(); return;
+    case "hint-open": S.hints.at = S.hints.at === +el.dataset.i ? -1 : +el.dataset.i; render(); return;
+    case "hint-add": editProg(addHintEntry); return;
+    case "hint-color-add": editProg((d) => { const list = get(d, el.dataset.list); list.push(list.at(-1) ?? 0); }); return;
+    case "hint-up": case "hint-down": case "hint-delete": {
+      const i = +el.dataset.i, entries = el.dataset.list === "tutorialHints.entries";
+      if (a === "hint-delete" && entries && !confirm("Убрать обучение из списка вместе с его текстами?")) return;
+      if (entries) S.hints.at = -1;
+      editProg((d) => {
+        const list = get(d, el.dataset.list);
+        const [item] = list.splice(i, 1);
+        if (a !== "hint-delete") list.splice(i + (a === "hint-up" ? -1 : 1), 0, item);
+      });
       return;
     }
     case "add-level": insertLevel(levelCount()); return;
@@ -1719,6 +1922,8 @@ const Sync = {
     bonusLevels: "бонусный уровень", rewards: "награда", level: "С уровня", afterLevel: "После уровня", picks: "Берёт наград",
     amount: "Сколько", kind: "Вид", item: "Что", feature: "Способность", title: "Название", showOnMap: "На карте",
     subLevelTutorials: "обучение подуровней, запись", subLevel: "Подуровень", word: "Слово",
+    tutorialHints: "тексты обучений", entries: "", show: "Показывать", stages: "этап", step: "Этап", text: "Текст", position: "Место",
+    width: "Ширина", colors: "Цвета", tapText: "Надпись ожидания нажатия", tapPosition: "Место надписи",
   },
 
   num(name) { const m = Sync.LEVEL.exec(name || ""); return m ? +m[1] : 0; },
@@ -1782,7 +1987,7 @@ const Sync = {
     const inBase = new Set(base.order);
     const a = local.order.filter((id) => inBase.has(id)), b = base.order.filter((id) => local.byId.has(id));
     if (a.join() !== b.join()) changes.push("порядок уровней");
-    if (local.progHash && local.progHash !== base.progression) changes.push("открытия и бонусные уровни");
+    if (local.progHash && local.progHash !== base.progression) changes.push("открытия / бонусы / тексты обучений");
     return changes;
   },
 
@@ -1851,9 +2056,9 @@ const Sync = {
     let prog = local.prog;
     const pb = base.progression ?? null, plh = local.progHash, prh = remote.progHash;
     if (prh && prh !== pb) {
-      if (plh === pb || !plh) { prog = remote.prog; nb.progression = prh; taken.push("открытия и бонусные уровни"); }
+      if (plh === pb || !plh) { prog = remote.prog; nb.progression = prh; taken.push("открытия / бонусы / тексты обучений"); }
       else if (plh === prh) nb.progression = prh;
-      else nb.conflicts.push({ key: "progression", title: "Открытия и бонусные уровни", remoteHash: prh, remote: remote.prog,
+      else nb.conflicts.push({ key: "progression", title: "Открытия / бонусы / тексты обучений", remoteHash: prh, remote: remote.prog,
         diff: Sync.diff(local.prog, remote.prog) });
     }
 
@@ -1971,7 +2176,7 @@ const Sync = {
     if (levels.length) parts.push((levels.length === 1 ? "уровень " : "уровни ") + levels.join(", "));
     const inBase = new Set(base.order);
     if (local.order.filter((id) => inBase.has(id)).join() !== base.order.filter((id) => local.byId.has(id)).join()) parts.push("порядок уровней");
-    if (local.progHash && local.progHash !== base.progression) parts.push("открытия и бонусные уровни");
+    if (local.progHash && local.progHash !== base.progression) parts.push("открытия / бонусы / тексты обучений");
     return `${author}: ${parts.length ? parts.join("; ") : "файлы"}`;
   },
 

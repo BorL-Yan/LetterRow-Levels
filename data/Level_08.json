@@ -15,13 +15,13 @@
   "maxObjects": 0,
   "wordTier": "A1",
   "wordDifficulty": [
-    0,
+    0.0,
     0.3
   ],
   "startWords": [
     "Star"
   ],
-  "tutorial": "BoosterTap",
+  "tutorial": "LinkSynergy",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
@@ -71,6 +71,6 @@
       ]
     }
   ],
-  "prefab": "Assets/Prefabs/Game/Levels/Level_07.prefab",
-  "config": "Assets/Resources/Levels/Level_07.asset"
+  "prefab": "Assets/Prefabs/Game/Levels/Level_08.prefab",
+  "config": "Assets/Resources/Levels/Level_08.asset"
 }

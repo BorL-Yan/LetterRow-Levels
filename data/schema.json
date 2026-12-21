@@ -483,7 +483,10 @@
     "FindWords",
     "MoveLetters",
     "ExactLengthWord",
-    "MinLengthWord"
+    "MinLengthWord",
+    "HashBall",
+    "ExclamationHelper",
+    "HashHelper"
   ],
   "tutorialInfo": [
     {
@@ -514,7 +517,7 @@
     {
       "name": "Merge",
       "title": "Слияние шаров",
-      "hint": "Два одинаковых шара сливаются в один, показывается сумма очков. Нажимать ничего не нужно."
+      "hint": "Ждёт первого слияния шаров в игре (ничего не подстраивает): время замедляется и стоит, пока пара почти слита, пояснение и «Tap to continue». Слияния не было — обучения нет."
     },
     {
       "name": "WildcardBall",
@@ -580,6 +583,21 @@
       "name": "MinLengthWord",
       "title": "Задание «Слово из N+ букв»",
       "hint": "Палец по шарам слова длиннее N букв: когда в ряду N букв, окно показывает их, после последней буквы — всё слово (длиннее тоже засчитывается), затем Confirm. Для уровня с заданием «Слово из N+ букв»."
+    },
+    {
+      "name": "HashBall",
+      "title": "Шар #",
+      "hint": "На поле бросается шар #, игрок ставит # первым, собирает слово и жмёт Confirm."
+    },
+    {
+      "name": "ExclamationHelper",
+      "title": "Кнопка вызова !",
+      "hint": "Палец нажимает помощника «вызов !», появляется шар !, дальше — слово с ним (! последним). Нужна активная кнопка «!» (Player Helper Settings)."
+    },
+    {
+      "name": "HashHelper",
+      "title": "Кнопка вызова #",
+      "hint": "Палец нажимает помощника «вызов #», появляется шар #, дальше — слово с ним (# первым). Нужна активная кнопка «#» (Player Helper Settings)."
     }
   ],
   "starShares": [
@@ -713,11 +731,1082 @@
     ],
     "helpers": [
       "AddLetters",
-      "Wildcard"
+      "Wildcard",
+      "Exclamation",
+      "Hash"
     ],
     "slots": 9,
     "picks": 3
   },
   "starsPerLevel": 3,
-  "levelCount": 35
+  "hints": {
+    "palette": [
+      {
+        "id": 66,
+        "name": "Loading Ball Tekst",
+        "pocket": "Loading Ball",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 65,
+        "name": "Loading Ball ",
+        "pocket": "Loading Ball",
+        "color": "#53D496FF"
+      },
+      {
+        "id": 63,
+        "name": "Loading Ball back",
+        "pocket": "Loading Ball",
+        "color": "#101728FF"
+      },
+      {
+        "id": 64,
+        "name": "Loading Ball back Teks",
+        "pocket": "Loading Ball",
+        "color": "#75F2C347"
+      },
+      {
+        "id": 1,
+        "name": "UI Back",
+        "pocket": "UI",
+        "color": "#112E33FF"
+      },
+      {
+        "id": 3,
+        "name": "UI Panel Back",
+        "pocket": "UI",
+        "color": "#FFF4DFFF"
+      },
+      {
+        "id": 5,
+        "name": "UI Text",
+        "pocket": "UI",
+        "color": "#253E42FF"
+      },
+      {
+        "id": 16,
+        "name": "Confurm",
+        "pocket": "UI",
+        "color": "#5CB288FF"
+      },
+      {
+        "id": 62,
+        "name": "Censel",
+        "pocket": "UI",
+        "color": "#C2492CFF"
+      },
+      {
+        "id": 18,
+        "name": "Task Text",
+        "pocket": "UI",
+        "color": "#97E0DCFF"
+      },
+      {
+        "id": 7,
+        "name": "Score Text",
+        "pocket": "UI",
+        "color": "#FEFEFEFF"
+      },
+      {
+        "id": 12,
+        "name": "Star",
+        "pocket": "Score",
+        "color": "#FFD833FF"
+      },
+      {
+        "id": 13,
+        "name": "Star outline",
+        "pocket": "Score",
+        "color": "#DB6537FF"
+      },
+      {
+        "id": 14,
+        "name": "Star Back",
+        "pocket": "Score",
+        "color": "#843F2FFF"
+      },
+      {
+        "id": 15,
+        "name": "Score Progress",
+        "pocket": "Score",
+        "color": "#F5AE45FF"
+      },
+      {
+        "id": 11,
+        "name": "Level Badge Inner",
+        "pocket": "Score",
+        "color": "#FBF5E6FF"
+      },
+      {
+        "id": 10,
+        "name": "Level Badge Track",
+        "pocket": "Score",
+        "color": "#E2D3B5FF"
+      },
+      {
+        "id": 19,
+        "name": "Bacground One",
+        "pocket": "Background",
+        "color": "#101D23FF"
+      },
+      {
+        "id": 20,
+        "name": "Bacground two",
+        "pocket": "Background",
+        "color": "#0D454EFF"
+      },
+      {
+        "id": 21,
+        "name": "Decors",
+        "pocket": "Background",
+        "color": "#1B626BFF"
+      },
+      {
+        "id": 22,
+        "name": "Ball",
+        "pocket": "Ball",
+        "color": "#FFF4DFFF"
+      },
+      {
+        "id": 23,
+        "name": "BallOutline",
+        "pocket": "Ball",
+        "color": "#E5C99AFF"
+      },
+      {
+        "id": 24,
+        "name": "Ball Text",
+        "pocket": "Ball",
+        "color": "#173A40FF"
+      },
+      {
+        "id": 25,
+        "name": "Ball Value",
+        "pocket": "Ball",
+        "color": "#783A2BFF"
+      },
+      {
+        "id": 60,
+        "name": "Ball Value Outline",
+        "pocket": "Ball",
+        "color": "#FEE6BAFF"
+      },
+      {
+        "id": 73,
+        "name": "Ball Select Text",
+        "pocket": "Ball",
+        "color": "#F2E9D8FF"
+      },
+      {
+        "id": 74,
+        "name": "Ball Select Text Outline",
+        "pocket": "Ball",
+        "color": "#122E33FF"
+      },
+      {
+        "id": 61,
+        "name": "Hexagon Ball",
+        "pocket": "Ball",
+        "color": "#54A37CFF"
+      },
+      {
+        "id": 75,
+        "name": "Hexagon Ball Text",
+        "pocket": "Ball",
+        "color": "#FFFBDCFF"
+      },
+      {
+        "id": 105,
+        "name": "Stone Text",
+        "pocket": "Ball",
+        "color": "#77392AFF"
+      },
+      {
+        "id": 106,
+        "name": "Stone Text Out",
+        "pocket": "Ball",
+        "color": "#FDF3DFFF"
+      },
+      {
+        "id": 26,
+        "name": "Menu - Ball star",
+        "pocket": "Menu Map",
+        "color": "#FEE6BAFF"
+      },
+      {
+        "id": 27,
+        "name": "Menu - Lock ",
+        "pocket": "Menu Map",
+        "color": "#253E42FF"
+      },
+      {
+        "id": 45,
+        "name": "Menu - Lock Back",
+        "pocket": "Menu Map",
+        "color": "#A7F0FEFF"
+      },
+      {
+        "id": 28,
+        "name": "Menu - Hard",
+        "pocket": "Menu Map",
+        "color": "#AA7ED2FF"
+      },
+      {
+        "id": 38,
+        "name": "Menu - Hard Back",
+        "pocket": "Menu Map",
+        "color": "#150323FF"
+      },
+      {
+        "id": 35,
+        "name": "Menu - Bonus",
+        "pocket": "Menu Map",
+        "color": "#DDC974FF"
+      },
+      {
+        "id": 37,
+        "name": "Menu - Bonus Lock",
+        "pocket": "Menu Map",
+        "color": "#FFD833FF"
+      },
+      {
+        "id": 36,
+        "name": "Menu - Bonus Complite",
+        "pocket": "Menu Map",
+        "color": "#FFD833FF"
+      },
+      {
+        "id": 44,
+        "name": "Menu - Bonus Outline",
+        "pocket": "Menu Map",
+        "color": "#DB6537FF"
+      },
+      {
+        "id": 29,
+        "name": "Health",
+        "pocket": "Health",
+        "color": "#FEFEFEFF"
+      },
+      {
+        "id": 30,
+        "name": "Health Outline",
+        "pocket": "Health",
+        "color": "#DB373CFF"
+      },
+      {
+        "id": 43,
+        "name": "Health Text",
+        "pocket": "Health",
+        "color": "#253E42FF"
+      },
+      {
+        "id": 31,
+        "name": "Coin - Icon",
+        "pocket": "Coin",
+        "color": "#253E42FF"
+      },
+      {
+        "id": 32,
+        "name": "Coin - Back",
+        "pocket": "Coin",
+        "color": "#FEFEFEFF"
+      },
+      {
+        "id": 34,
+        "name": "Coin - Back outline",
+        "pocket": "Coin",
+        "color": "#FCC26DFF"
+      },
+      {
+        "id": 39,
+        "name": "Upgrade - Open",
+        "pocket": "Upgrade",
+        "color": "#FFD833FF"
+      },
+      {
+        "id": 40,
+        "name": "Upgrade - Open Outline",
+        "pocket": "Upgrade",
+        "color": "#FFF4DFFF"
+      },
+      {
+        "id": 41,
+        "name": "Upgrade - Close",
+        "pocket": "Upgrade",
+        "color": "#2BC0E5FF"
+      },
+      {
+        "id": 42,
+        "name": "Upgrade - Close Outline",
+        "pocket": "Upgrade",
+        "color": "#FFF4DFFF"
+      },
+      {
+        "id": 46,
+        "name": "Lock body",
+        "pocket": "Lock",
+        "color": "#843F2FFF"
+      },
+      {
+        "id": 48,
+        "name": "Lock Outline",
+        "pocket": "Lock",
+        "color": "#FEE6BAFF"
+      },
+      {
+        "id": 47,
+        "name": "Lock Text Outline",
+        "pocket": "Lock",
+        "color": "#843F2FFF"
+      },
+      {
+        "id": 49,
+        "name": "Lock text",
+        "pocket": "Lock",
+        "color": "#F2E9D8FF"
+      },
+      {
+        "id": 50,
+        "name": "Play Button Back",
+        "pocket": "Play Button",
+        "color": "#F4F1DEFF"
+      },
+      {
+        "id": 51,
+        "name": "Play Button Text",
+        "pocket": "Play Button",
+        "color": "#32968CFF"
+      },
+      {
+        "id": 52,
+        "name": "Play Button Text Outline",
+        "pocket": "Play Button",
+        "color": "#32968CFF"
+      },
+      {
+        "id": 53,
+        "name": "Booter Back ",
+        "pocket": "Booster",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 54,
+        "name": "Booter Back Outline",
+        "pocket": "Booster",
+        "color": "#DB6537FF"
+      },
+      {
+        "id": 56,
+        "name": "Booster +",
+        "pocket": "Booster",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 57,
+        "name": "Booster + Back",
+        "pocket": "Booster",
+        "color": "#C24A2DFF"
+      },
+      {
+        "id": 58,
+        "name": "Booster Text",
+        "pocket": "Booster",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 59,
+        "name": "Booster Text Back",
+        "pocket": "Booster",
+        "color": "#20965CFF"
+      },
+      {
+        "id": 72,
+        "name": "Picked",
+        "pocket": "Bonus Reworw Cell",
+        "color": "#CF6626FF"
+      },
+      {
+        "id": 67,
+        "name": "Back back",
+        "pocket": "Bonus Reworw Cell",
+        "color": "#475197FF"
+      },
+      {
+        "id": 68,
+        "name": "Back icon",
+        "pocket": "Bonus Reworw Cell",
+        "color": "#F4F1DEFF"
+      },
+      {
+        "id": 69,
+        "name": "Front Back",
+        "pocket": "Bonus Reworw Cell",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 70,
+        "name": "Coin Outline",
+        "pocket": "Bonus Reworw Cell",
+        "color": "#475197FF"
+      },
+      {
+        "id": 71,
+        "name": "Coin Text",
+        "pocket": "Bonus Reworw Cell",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 76,
+        "name": "Text",
+        "pocket": "Tutorial",
+        "color": "#FFF4DFFF"
+      },
+      {
+        "id": 79,
+        "name": "Text Outline",
+        "pocket": "Tutorial",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 77,
+        "name": "Background",
+        "pocket": "Tutorial",
+        "color": "#1C2C3CFF"
+      },
+      {
+        "id": 78,
+        "name": "Background Outline",
+        "pocket": "Tutorial",
+        "color": "#C26F40FF"
+      },
+      {
+        "id": 80,
+        "name": "Score",
+        "pocket": "Ball Score",
+        "color": "#FFF58DFF"
+      },
+      {
+        "id": 83,
+        "name": "Score Outline",
+        "pocket": "Ball Score",
+        "color": "#DB6537FF"
+      },
+      {
+        "id": 81,
+        "name": "Score Back",
+        "pocket": "Ball Score",
+        "color": "#101D23FF"
+      },
+      {
+        "id": 82,
+        "name": "Score Back Outline",
+        "pocket": "Ball Score",
+        "color": "#ECD7A6FF"
+      },
+      {
+        "id": 88,
+        "name": "Multi ",
+        "pocket": "Ball Score",
+        "color": "#FFE2C2FF"
+      },
+      {
+        "id": 89,
+        "name": "Multi Outline",
+        "pocket": "Ball Score",
+        "color": "#DB3937FF"
+      },
+      {
+        "id": 90,
+        "name": "Multi Face",
+        "pocket": "Multiplier Text",
+        "color": "#DD2222FF"
+      },
+      {
+        "id": 91,
+        "name": "Multi Light Rim",
+        "pocket": "Multiplier Text",
+        "color": "#FF4A45FF"
+      },
+      {
+        "id": 92,
+        "name": "Multi Gloss",
+        "pocket": "Multiplier Text",
+        "color": "#FFFFFFE4"
+      },
+      {
+        "id": 93,
+        "name": "Multi Inner Outline",
+        "pocket": "Multiplier Text",
+        "color": "#FFF3DCFF"
+      },
+      {
+        "id": 94,
+        "name": "Multi Outer Outline",
+        "pocket": "Multiplier Text",
+        "color": "#4F4F4FFF"
+      },
+      {
+        "id": 96,
+        "name": "Face",
+        "pocket": "Level Point",
+        "color": "#FED832FF"
+      },
+      {
+        "id": 97,
+        "name": "Light Rim",
+        "pocket": "Level Point",
+        "color": "#FFEC99FF"
+      },
+      {
+        "id": 98,
+        "name": "Gloss",
+        "pocket": "Level Point",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 99,
+        "name": "Inner",
+        "pocket": "Level Point",
+        "color": "#DB652CFF"
+      },
+      {
+        "id": 102,
+        "name": "Card",
+        "pocket": "Settings",
+        "color": "#FDE4B9FF"
+      },
+      {
+        "id": 103,
+        "name": "Card off",
+        "pocket": "Settings",
+        "color": "#E35252FF"
+      },
+      {
+        "id": 100,
+        "name": "Card back",
+        "pocket": "Settings",
+        "color": "#843F2FFF"
+      },
+      {
+        "id": 101,
+        "name": "Card back out",
+        "pocket": "Settings",
+        "color": "#DB6537FF"
+      },
+      {
+        "id": 104,
+        "name": "Button",
+        "pocket": "Settings",
+        "color": "#38A093FF"
+      },
+      {
+        "id": 107,
+        "name": "Face",
+        "pocket": "Ball Value",
+        "color": "#DB6537FF"
+      },
+      {
+        "id": 108,
+        "name": "Light Rim",
+        "pocket": "Ball Value",
+        "color": "#8F4224FF"
+      },
+      {
+        "id": 109,
+        "name": "Gloss",
+        "pocket": "Ball Value",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 110,
+        "name": "Inner",
+        "pocket": "Ball Value",
+        "color": "#FFE2BCFF"
+      }
+    ],
+    "textColor": "#FFF4DFFF",
+    "wordColor": "#FFD633FF",
+    "tutorials": [
+      {
+        "tutorial": "SelectAndConfirm",
+        "stages": [
+          {
+            "step": "TaskTile",
+            "title": "Подсвечена плитка задания — нажать, открыть подробности"
+          },
+          {
+            "step": "TaskClose",
+            "title": "Подробности задания открыты — нажать, закрыть"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец по очереди показывает шары слова"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "LinkSynergy",
+        "stages": [
+          {
+            "step": "SelectBalls",
+            "title": "Палец показывает соседние шары слова"
+          },
+          {
+            "step": "SynergyBonus",
+            "title": "Шары связались — сообщение о бонусе синергии"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "BoosterTap",
+        "stages": [
+          {
+            "step": "BoosterButton",
+            "title": "Открыто окно бустеров — палец на бустере, нажать"
+          },
+          {
+            "step": "BoosterEffect",
+            "title": "Подсказка на шарах — окна на кнопке и шарах слова, внизу «Tap to continue»: нажать где угодно"
+          }
+        ],
+        "feature": "BoosterLongestWord",
+        "title": "«Длинное слово»"
+      },
+      {
+        "tutorial": "BoosterTap",
+        "stages": [
+          {
+            "step": "BoosterButton",
+            "title": "Открыто окно бустеров — палец на бустере, нажать"
+          },
+          {
+            "step": "BoosterEffect",
+            "title": "x2 взведён — фокус на значке x2, внизу «Tap to continue»: нажать где угодно"
+          }
+        ],
+        "feature": "BoosterMultiplier",
+        "title": "x2"
+      },
+      {
+        "tutorial": "BoosterTap",
+        "stages": [
+          {
+            "step": "BoosterButton",
+            "title": "Открыто окно бустеров — палец на бустере, нажать"
+          },
+          {
+            "step": "BoosterEffect",
+            "title": "Шары взорвались, новые упали — фокус на кнопке, внизу «Tap to continue»: нажать где угодно"
+          }
+        ],
+        "feature": "BoosterBreakAll",
+        "title": "«Очистка поля»"
+      },
+      {
+        "tutorial": "BoosterTap",
+        "stages": [
+          {
+            "step": "BoosterButton",
+            "title": "Открыто окно бустеров — палец на бустере, нажать"
+          },
+          {
+            "step": "MagnetBall",
+            "title": "Палец на шаре с парой, пары в окнах — нажать шар"
+          },
+          {
+            "step": "MergeResult",
+            "title": "Шары слились — шар-результат"
+          }
+        ],
+        "feature": "BoosterMagnet",
+        "title": "«Магнит»"
+      },
+      {
+        "tutorial": "AddLetters",
+        "stages": [
+          {
+            "step": "HelperButton",
+            "title": "Подсвечена кнопка «Новые буквы» — нажать"
+          },
+          {
+            "step": "FallingBall",
+            "title": "Новые шары падают — фокус за каждым"
+          }
+        ]
+      },
+      {
+        "tutorial": "Merge",
+        "stages": [
+          {
+            "step": "MergePair",
+            "title": "Первое слияние в игре: время стоит, пара почти слита, внизу «Tap to continue»: нажать где угодно"
+          }
+        ]
+      },
+      {
+        "tutorial": "WildcardBall",
+        "stages": [
+          {
+            "step": "FallingBall",
+            "title": "Шар * брошен на поле — фокус за ним"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец показывает слово, где * — любая буква"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "ExclamationBall",
+        "stages": [
+          {
+            "step": "FallingBall",
+            "title": "Шар ! брошен на поле — фокус за ним"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец показывает слово, ! — последним"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "WildcardHelper",
+        "stages": [
+          {
+            "step": "HelperButton",
+            "title": "Подсвечена кнопка вызова * — нажать"
+          },
+          {
+            "step": "FallingBall",
+            "title": "Шар * брошен на поле — фокус за ним"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец показывает слово, где * — любая буква"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "Stars",
+        "stages": [
+          {
+            "step": "MergePair",
+            "title": "Подсвечена пара одинаковых шаров — они сливаются"
+          },
+          {
+            "step": "MergeResult",
+            "title": "Слияние дало шар со звездой"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец показывает слово с шаром-звездой"
+          },
+          {
+            "step": "Confirm",
+            "title": "Нажать Confirm — звёзды летят"
+          }
+        ]
+      },
+      {
+        "tutorial": "TaskLetterWord",
+        "stages": [
+          {
+            "step": "TaskTile",
+            "title": "Подсвечена плитка задания — нажать, открыть подробности"
+          },
+          {
+            "step": "TaskClose",
+            "title": "Подробности задания открыты — нажать, закрыть"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец показывает слово с буквой задания"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "RepeatLetterWord",
+        "stages": [
+          {
+            "step": "TaskTile",
+            "title": "Подсвечена плитка задания — нажать, открыть подробности"
+          },
+          {
+            "step": "TaskClose",
+            "title": "Подробности задания открыты — нажать, закрыть"
+          },
+          {
+            "step": "Pattern",
+            "title": "Окно вокруг одинаковых шаров слова"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец по очереди показывает шары слова"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "DoubleLetterWord",
+        "stages": [
+          {
+            "step": "TaskTile",
+            "title": "Подсвечена плитка задания — нажать, открыть подробности"
+          },
+          {
+            "step": "TaskClose",
+            "title": "Подробности задания открыты — нажать, закрыть"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец по очереди показывает шары слова"
+          },
+          {
+            "step": "Pattern",
+            "title": "Две одинаковые буквы легли в ряд рядом — окно на паре"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "VowelsWord",
+        "stages": [
+          {
+            "step": "TaskTile",
+            "title": "Подсвечена плитка задания — нажать, открыть подробности"
+          },
+          {
+            "step": "TaskClose",
+            "title": "Подробности задания открыты — нажать, закрыть"
+          },
+          {
+            "step": "Pattern",
+            "title": "Гласные шары слова подсвечиваются по одному"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец по очереди показывает шары слова"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "SameLettersWord",
+        "stages": [
+          {
+            "step": "TaskTile",
+            "title": "Подсвечена плитка задания — нажать, открыть подробности"
+          },
+          {
+            "step": "TaskClose",
+            "title": "Подробности задания открыты — нажать, закрыть"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец по очереди показывает шары слова"
+          },
+          {
+            "step": "Pattern",
+            "title": "Одинаковая буква легла в ряд — окно на копилке"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "FindWords",
+        "stages": [
+          {
+            "step": "TaskTile",
+            "title": "Подсвечена плитка задания — нажать, открыть подробности"
+          },
+          {
+            "step": "TaskClose",
+            "title": "Подробности задания открыты — нажать, закрыть"
+          },
+          {
+            "step": "Pattern",
+            "title": "Окно вокруг шаров спрятанного слова (это окно — вместо сообщения со словом)"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец по очереди показывает шары слова"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "MoveLetters",
+        "stages": [
+          {
+            "step": "SelectBalls",
+            "title": "Палец по шарам — одна буква встаёт не на своё место"
+          },
+          {
+            "step": "Confirm",
+            "title": "Нажать Confirm — слово с ошибкой"
+          },
+          {
+            "step": "MoveError",
+            "title": "Слово не принято — окно на ряду букв"
+          },
+          {
+            "step": "MoveDrag",
+            "title": "Палец тянет букву на место (рядом сообщение «Буквы можно двигать»)"
+          },
+          {
+            "step": "ConfirmFixed",
+            "title": "Слово верное — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "ExactLengthWord",
+        "stages": [
+          {
+            "step": "TaskTile",
+            "title": "Подсвечена плитка задания — нажать, открыть подробности"
+          },
+          {
+            "step": "TaskClose",
+            "title": "Подробности задания открыты — нажать, закрыть"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец по очереди показывает шары слова"
+          },
+          {
+            "step": "Pattern",
+            "title": "В ряду N букв — окно на них"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "MinLengthWord",
+        "stages": [
+          {
+            "step": "TaskTile",
+            "title": "Подсвечена плитка задания — нажать, открыть подробности"
+          },
+          {
+            "step": "TaskClose",
+            "title": "Подробности задания открыты — нажать, закрыть"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец по очереди показывает шары слова"
+          },
+          {
+            "step": "Pattern",
+            "title": "В ряду N букв — окно на них; после последней буквы — окно на всём слове"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "HashBall",
+        "stages": [
+          {
+            "step": "FallingBall",
+            "title": "Шар # брошен на поле — фокус за ним"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец показывает слово, # — первым"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "ExclamationHelper",
+        "stages": [
+          {
+            "step": "HelperButton",
+            "title": "Подсвечена кнопка вызова ! — нажать"
+          },
+          {
+            "step": "FallingBall",
+            "title": "Шар ! брошен на поле — фокус за ним"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец показывает слово, ! — последним"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "HashHelper",
+        "stages": [
+          {
+            "step": "HelperButton",
+            "title": "Подсвечена кнопка вызова # — нажать"
+          },
+          {
+            "step": "FallingBall",
+            "title": "Шар # брошен на поле — фокус за ним"
+          },
+          {
+            "step": "SelectBalls",
+            "title": "Палец показывает слово, # — первым"
+          },
+          {
+            "step": "Confirm",
+            "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      }
+    ]
+  }
 }

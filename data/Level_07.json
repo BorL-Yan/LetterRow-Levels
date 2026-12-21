@@ -15,7 +15,7 @@
   "maxObjects": 0,
   "wordTier": "A1",
   "wordDifficulty": [
-    0,
+    0.0,
     0.3
   ],
   "startWords": [
@@ -39,6 +39,6 @@
       ]
     }
   ],
-  "prefab": "Assets/Prefabs/Game/Levels/Level_08.prefab",
-  "config": "Assets/Resources/Levels/Level_08.asset"
+  "prefab": "Assets/Prefabs/Game/Levels/Level_07.prefab",
+  "config": "Assets/Resources/Levels/Level_07.asset"
 }

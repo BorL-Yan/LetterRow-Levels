@@ -3,7 +3,7 @@
 Данные уровней и редактор для телефона. Этот репозиторий заполняет Unity
 (Tools → Levels → GitHub → «Отправить на GitHub»), руками здесь ничего не правится.
 
-* `data/Level_NN.json` — уровни, `data/Progression.json` — открытия способностей и бонусные уровни,
+* `data/Level_NN.json` — уровни, `data/Progression.json` — открытия способностей, бонусные уровни и тексты обучений,
   `data/schema.json` — справочники для редактора (типы заданий, способности, награды).
 * `index.html`, `manifest.webmanifest`, `sw.js`, иконки — редактор (GitHub Pages).
 

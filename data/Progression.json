@@ -29,13 +29,6 @@
       "showOnMap": true
     },
     {
-      "feature": "Merge",
-      "level": 15,
-      "title": "Ball Merge",
-      "tutorial": "Merge",
-      "showOnMap": true
-    },
-    {
       "feature": "BoosterMagnet",
       "level": 11,
       "title": "Magnet Booster",
@@ -47,6 +40,13 @@
       "level": 13,
       "title": "New Letters",
       "tutorial": "AddLetters",
+      "showOnMap": true
+    },
+    {
+      "feature": "Merge",
+      "level": 15,
+      "title": "Ball Merge",
+      "tutorial": "Merge",
       "showOnMap": true
     },
     {
@@ -166,5 +166,1010 @@
       "picks": 3,
       "rewards": []
     }
-  ]
+  ],
+  "tutorialHints": {
+    "tapText": "Tap to continue",
+    "tapPosition": {
+      "x": 0.5,
+      "y": 0.12
+    },
+    "entries": [
+      {
+        "tutorial": "FindWords",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "TaskTile",
+            "show": true,
+            "text": "Task: find the words.\nClick on it.",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "TaskClose",
+            "show": false,
+            "text": "Tap to close",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Pattern",
+            "show": true,
+            "text": "The hidden word is here",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": false,
+            "text": "Assemble this word",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word has been assembled.\nPress {0:Confirm}",
+            "position": {
+              "x": 0.5,
+              "y": 0.27
+            },
+            "width": 0.85,
+            "colors": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "tutorial": "SelectAndConfirm",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "TaskTile",
+            "show": true,
+            "text": "Task: assemble the word.\nTap on it.",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "TaskClose",
+            "show": false,
+            "text": "Tap to close",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "Tap the balls in order:\nthe letters line up in a row",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word is assembled.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "LinkSynergy",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "Pick balls that touch each other",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SynergyBonus",
+            "show": false,
+            "text": "Neighboring balls linked: bonus points",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word is assembled.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "BoosterTap",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "BoosterButton",
+            "show": true,
+            "text": "This is a booster. The first use is free.\nTap it",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "BoosterEffect",
+            "show": true,
+            "text": "This is the longest word on the field.\nTap its balls in {number} order",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "BoosterTap",
+        "feature": "BoosterMultiplier",
+        "show": true,
+        "stages": [
+          {
+            "step": "BoosterButton",
+            "show": true,
+            "text": "This is a booster. The first use is free.\nTap it",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "BoosterEffect",
+            "show": true,
+            "text": "Multiplier on:\nthe next word earns {x2} points",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "BoosterTap",
+        "feature": "BoosterBreakAll",
+        "show": true,
+        "stages": [
+          {
+            "step": "BoosterButton",
+            "show": true,
+            "text": "This is a booster. The first use is free.\nTap it",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "BoosterEffect",
+            "show": true,
+            "text": "Boom! All balls exploded\nand new ones fell",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "BoosterTap",
+        "feature": "BoosterMagnet",
+        "show": true,
+        "stages": [
+          {
+            "step": "BoosterButton",
+            "show": true,
+            "text": "This is a booster. The first use is free.\nTap it",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "MagnetBall",
+            "show": true,
+            "text": "Tap a ball: matching\nballs will be pulled to it",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "MergeResult",
+            "show": true,
+            "text": "The balls merged,\ntheir points added up",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "AddLetters",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "HelperButton",
+            "show": true,
+            "text": "Tap \"New Letters\"",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "FallingBall",
+            "show": true,
+            "text": "New balls are falling onto the field",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "Merge",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "MergePair",
+            "show": true,
+            "text": "Balls with the same letter merge together",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "WildcardBall",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "FallingBall",
+            "show": true,
+            "text": "A * ball dropped onto the field",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "The * ball replaces any letter.\nAssemble a word",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word is assembled.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "ExclamationBall",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "FallingBall",
+            "show": true,
+            "text": "A ! ball dropped onto the field",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "Assemble a word and put the ! last",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word is assembled.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "WildcardHelper",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "HelperButton",
+            "show": true,
+            "text": "Tap the button: a * ball will appear",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "FallingBall",
+            "show": true,
+            "text": "The * ball is on the field",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "The * ball replaces any letter.\nAssemble a word",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word is assembled.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "Stars",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "MergePair",
+            "show": true,
+            "text": "Two matching balls merge",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "MergeResult",
+            "show": true,
+            "text": "The merge made a star ball",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "Assemble a word with the star ball",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "Tap Confirm: the stars will fly",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "TaskLetterWord",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "TaskTile",
+            "show": true,
+            "text": "Task: use the letter {0}.\nTap it",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "TaskClose",
+            "show": true,
+            "text": "Tap to close",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "Assemble a word with the letter {0}",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word is assembled.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "RepeatLetterWord",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "TaskTile",
+            "show": true,
+            "text": "Task: a word with a repeated letter.\nTap it",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "TaskClose",
+            "show": true,
+            "text": "Tap to close",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Pattern",
+            "show": true,
+            "text": "A letter repeats in this word",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "Assemble the word",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word is assembled.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "DoubleLetterWord",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "TaskTile",
+            "show": true,
+            "text": "Task: a word with a double letter.\nTap it",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "TaskClose",
+            "show": true,
+            "text": "Tap to close",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "Assemble the word",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Pattern",
+            "show": true,
+            "text": "Two matching letters are side by side",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word is assembled.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "VowelsWord",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "TaskTile",
+            "show": true,
+            "text": "Task: a word with vowels.\nTap it",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "TaskClose",
+            "show": true,
+            "text": "Tap to close",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Pattern",
+            "show": true,
+            "text": "Counting the vowels in this word",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "Assemble the word",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word is assembled.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "SameLettersWord",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "TaskTile",
+            "show": true,
+            "text": "Task: a word with matching letters.\nTap it",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "TaskClose",
+            "show": true,
+            "text": "Tap to close",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "Assemble the word",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Pattern",
+            "show": true,
+            "text": "One more of the same letter in the row",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word is assembled.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "MoveLetters",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "Tap the balls in order",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "Tap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "MoveError",
+            "show": true,
+            "text": "Word not accepted:\na letter is in the wrong place",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "MoveDrag",
+            "show": false,
+            "text": "Drag the letter to its place",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "ConfirmFixed",
+            "show": true,
+            "text": "Now the word is correct.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "ExactLengthWord",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "TaskTile",
+            "show": true,
+            "text": "Task: a word of exactly N letters.\nTap it",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "TaskClose",
+            "show": true,
+            "text": "Tap to close",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "Assemble the word",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Pattern",
+            "show": true,
+            "text": "Count the letters:\nexactly as many as the task needs",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word is assembled.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "MinLengthWord",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "TaskTile",
+            "show": true,
+            "text": "Task: a word of N letters or more.\nTap it",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "TaskClose",
+            "show": true,
+            "text": "Tap to close",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "SelectBalls",
+            "show": true,
+            "text": "Assemble the word",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Pattern",
+            "show": true,
+            "text": "Enough letters!\nLonger words count too",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "Confirm",
+            "show": true,
+            "text": "The word is assembled.\nTap Confirm",
+            "position": {
+              "x": 0.5,
+              "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      }
+    ]
+  }
 }
