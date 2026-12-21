@@ -226,14 +226,15 @@
           {
             "step": "Confirm",
             "show": true,
-            "text": "The word has been assembled.\nPress {0:Confirm}",
+            "text": "The word has been assembled.\n{1: Press }{0:Confirm}",
             "position": {
               "x": 0.5,
               "y": 0.27
             },
             "width": 0.85,
             "colors": [
-              16
+              16,
+              62
             ]
           }
         ]
