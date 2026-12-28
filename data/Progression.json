@@ -422,7 +422,7 @@
           {
             "step": "TaskTile",
             "show": true,
-            "text": "Task: find the words.\nClick on it.",
+            "text": "Hey",
             "position": {
               "x": 0.5,
               "y": 0.2
