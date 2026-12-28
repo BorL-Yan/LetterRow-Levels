@@ -1,0 +1,64 @@
+{
+  "level": 16,
+  "id": "1829355226fd4051923572144ccf2fed",
+  "hard": false,
+  "steps": 18,
+  "coins": 60,
+  "threeStarScore": 2250,
+  "stars": [
+    320,
+    600,
+    800
+  ],
+  "startObjects": 30,
+  "stones": 3,
+  "maxObjects": 0,
+  "wordTier": "B1",
+  "wordDifficulty": [
+    0.8,
+    1
+  ],
+  "startWords": [
+    "STAR"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 1250,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 1000,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    }
+  ]
+}
