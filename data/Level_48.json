@@ -2,13 +2,13 @@
   "level": 48,
   "id": "24ad130e13bc517baf6403e898910747",
   "hard": false,
-  "steps": 22,
+  "steps": 43,
   "coins": 30,
-  "threeStarScore": 1300,
+  "threeStarScore": 1900,
   "stars": [
-    520,
-    975,
-    1300
+    760,
+    1425,
+    1900
   ],
   "startObjects": 30,
   "stones": 0,
@@ -30,6 +30,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 950,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "FindWordsTask",
           "settings": {
             "_words": 3,
@@ -41,13 +48,6 @@
             "_maxLength": 5,
             "_tutorialWords": 0
           }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 375,
-            "_text": "Score {0} points"
-          }
         }
       ]
     },
@@ -55,6 +55,13 @@
       "id": "9df888d197d755029c8cf201c255781c",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 950,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "ExactLengthWordTask",
           "settings": {
@@ -71,13 +78,6 @@
             "_words": 3,
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 500,
-            "_text": "Score {0} points"
           }
         }
       ]

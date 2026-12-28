@@ -2,13 +2,13 @@
   "level": 43,
   "id": "168ca6d52b1359b289402d0d57dcd611",
   "hard": true,
-  "steps": 36,
+  "steps": 49,
   "coins": 50,
-  "threeStarScore": 2150,
+  "threeStarScore": 2600,
   "stars": [
-    860,
-    1612,
-    2150
+    1040,
+    1950,
+    2600
   ],
   "startObjects": 30,
   "stones": 5,
@@ -30,19 +30,19 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 650,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "ExactLengthWordTask",
           "settings": {
             "_letters": 6,
             "_words": 3,
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 375,
-            "_text": "Score {0} points"
           }
         }
       ]
@@ -51,6 +51,13 @@
       "id": "4d0f9c998a565f39b035dca8afad0947",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 650,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "DoubleLetterWordTask",
           "settings": {
@@ -78,6 +85,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 650,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "DestroyStonesTask",
           "settings": {
             "_stones": 6,
@@ -103,6 +117,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 650,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "MinLengthWordTask",
           "settings": {
             "_letters": 6,
@@ -118,13 +139,6 @@
             "_words": 3,
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 500,
-            "_text": "Score {0} points"
           }
         }
       ]

@@ -2,13 +2,13 @@
   "level": 30,
   "id": "3d1833874b965969bc651e9addbab3b8",
   "hard": false,
-  "steps": 22,
+  "steps": 39,
   "coins": 30,
-  "threeStarScore": 1200,
+  "threeStarScore": 1500,
   "stars": [
-    480,
-    900,
-    1200
+    600,
+    1125,
+    1500
   ],
   "startObjects": 30,
   "stones": 0,
@@ -32,7 +32,7 @@
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 375,
+            "_points": 750,
             "_text": "Score {0} points"
           }
         }
@@ -42,6 +42,13 @@
       "id": "ad97860027ec5f36b3f00008bccff14a",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 750,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "FindWordsTask",
           "settings": {

@@ -2,13 +2,13 @@
   "level": 28,
   "id": "b60cc40b3c4155798ff0298c116468c0",
   "hard": true,
-  "steps": 23,
+  "steps": 43,
   "coins": 50,
-  "threeStarScore": 1250,
+  "threeStarScore": 2100,
   "stars": [
-    500,
-    938,
-    1250
+    840,
+    1575,
+    2100
   ],
   "startObjects": 30,
   "stones": 0,
@@ -30,19 +30,19 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 700,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "MinLengthWordTask",
           "settings": {
             "_letters": 6,
             "_words": 3,
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 325,
-            "_text": "Score {0} points"
           }
         }
       ]
@@ -51,6 +51,13 @@
       "id": "5a0efb563ee651b29adeebcf24c6200a",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 700,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "DoubleLetterWordTask",
           "settings": {
@@ -78,6 +85,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 700,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "UseLetterTask",
           "settings": {
             "_letter": "H",
@@ -94,13 +108,6 @@
             "_words": 3,
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 375,
-            "_text": "Score {0} points"
           }
         }
       ]

@@ -2,13 +2,13 @@
   "level": 10,
   "id": "382083227b24408aa0994ee34c94c73c",
   "hard": false,
-  "steps": 18,
+  "steps": 38,
   "coins": 30,
-  "threeStarScore": 750,
+  "threeStarScore": 800,
   "stars": [
-    300,
-    562,
-    750
+    320,
+    600,
+    800
   ],
   "startObjects": 30,
   "stones": 0,
@@ -30,6 +30,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 400,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "VowelsWordTask",
           "settings": {
             "_words": 3,
@@ -39,13 +46,6 @@
             "_vowels": 2,
             "_vowelLetters": "AEIOU"
           }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 125,
-            "_text": "Score {0} points"
-          }
         }
       ]
     },
@@ -53,6 +53,13 @@
       "id": "6ae8eac7b6e65ac089ae1edf900b6245",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 400,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "FindWordsTask",
           "settings": {

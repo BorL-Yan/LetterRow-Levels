@@ -2,7 +2,7 @@
   "level": 27,
   "id": "b8c27e5d527c5e908917ad84abcfa9ee",
   "hard": false,
-  "steps": 28,
+  "steps": 39,
   "coins": 30,
   "threeStarScore": 1500,
   "stars": [
@@ -30,6 +30,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 500,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "ExactLengthWordTask",
           "settings": {
             "_letters": 5,
@@ -44,6 +51,13 @@
       "id": "c6f6c89aed8052988624d276341ea647",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 500,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "DestroyStonesTask",
           "settings": {
@@ -72,7 +86,7 @@
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 450,
+            "_points": 500,
             "_text": "Score {0} points"
           }
         }

@@ -2,13 +2,13 @@
   "level": 20,
   "id": "38d542fcbbdc5fa9b2e944745122620e",
   "hard": false,
-  "steps": 19,
+  "steps": 41,
   "coins": 30,
-  "threeStarScore": 900,
+  "threeStarScore": 1300,
   "stars": [
-    360,
-    675,
-    900
+    520,
+    975,
+    1300
   ],
   "startObjects": 30,
   "stones": 0,
@@ -30,6 +30,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 650,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "FindWordsTask",
           "settings": {
             "_words": 3,
@@ -41,13 +48,6 @@
             "_maxLength": 5,
             "_tutorialWords": 0
           }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 225,
-            "_text": "Score {0} points"
-          }
         }
       ]
     },
@@ -56,6 +56,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 650,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "UseLetterTask",
           "settings": {
             "_letter": "A",
@@ -63,13 +70,6 @@
             "_text": "Use letter {0} {1} times",
             "_minOnScene": 0,
             "_maxOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 275,
-            "_text": "Score {0} points"
           }
         }
       ]

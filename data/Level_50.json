@@ -2,13 +2,13 @@
   "level": 50,
   "id": "a8477520fa6c535b9402d33692d761b6",
   "hard": true,
-  "steps": 42,
+  "steps": 52,
   "coins": 50,
-  "threeStarScore": 2500,
+  "threeStarScore": 2750,
   "stars": [
-    1000,
-    1875,
-    2500
+    1100,
+    2062,
+    2750
   ],
   "startObjects": 30,
   "stones": 5,
@@ -30,19 +30,19 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 550,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "MinLengthWordTask",
           "settings": {
             "_letters": 6,
             "_words": 2,
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 375,
-            "_text": "Score {0} points"
           }
         }
       ]
@@ -51,6 +51,13 @@
       "id": "4e9b10323f5c51bb901d1556270c79c6",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 550,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "DoubleLetterWordTask",
           "settings": {
@@ -77,6 +84,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 550,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "DestroyStonesTask",
           "settings": {
             "_stones": 5,
@@ -100,6 +114,13 @@
       "id": "4b23ed80a6ca50c4af20bd89eb3262b3",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 550,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "VowelsWordTask",
           "settings": {
@@ -128,19 +149,19 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 550,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "ExactLengthWordTask",
           "settings": {
             "_letters": 5,
             "_words": 3,
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 500,
-            "_text": "Score {0} points"
           }
         }
       ]

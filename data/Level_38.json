@@ -2,13 +2,13 @@
   "level": 38,
   "id": "f5daf6e78f8b5564810476d2fc5bc9eb",
   "hard": true,
-  "steps": 32,
+  "steps": 49,
   "coins": 50,
-  "threeStarScore": 1750,
+  "threeStarScore": 2400,
   "stars": [
-    700,
-    1312,
-    1750
+    960,
+    1800,
+    2400
   ],
   "startObjects": 30,
   "stones": 5,
@@ -30,6 +30,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 600,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "FindWordsTask",
           "settings": {
             "_words": 3,
@@ -41,13 +48,6 @@
             "_maxLength": 5,
             "_tutorialWords": 0
           }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 275,
-            "_text": "Score {0} points"
-          }
         }
       ]
     },
@@ -55,6 +55,13 @@
       "id": "29db9f63fb62515b8eecc39ce85ad86e",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 600,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "DoubleLetterWordTask",
           "settings": {
@@ -81,19 +88,19 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 600,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "MinLengthWordTask",
           "settings": {
             "_letters": 6,
             "_words": 3,
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 375,
-            "_text": "Score {0} points"
           }
         }
       ]
@@ -102,6 +109,13 @@
       "id": "74a9e0f073935af09ac8d6b0b9e6383d",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 600,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "DestroyStonesTask",
           "settings": {

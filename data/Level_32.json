@@ -2,13 +2,13 @@
   "level": 32,
   "id": "4c706006563058d79ab7a581d5b50b1d",
   "hard": false,
-  "steps": 21,
+  "steps": 41,
   "coins": 30,
-  "threeStarScore": 1150,
+  "threeStarScore": 1600,
   "stars": [
-    460,
-    862,
-    1150
+    640,
+    1200,
+    1600
   ],
   "startObjects": 30,
   "stones": 5,
@@ -30,19 +30,19 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 800,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "DestroyStonesTask",
           "settings": {
             "_stones": 5,
             "_text": "Break {0} stones",
             "_minOnScene": 0,
             "_maxOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 325,
-            "_text": "Score {0} points"
           }
         }
       ]
@@ -51,6 +51,13 @@
       "id": "8943ba63bce359b6917a6f12b1495201",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 800,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "MinLengthWordTask",
           "settings": {

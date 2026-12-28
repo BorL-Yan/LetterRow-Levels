@@ -2,13 +2,13 @@
   "level": 47,
   "id": "135a2c61c926596483187ca47dbc3586",
   "hard": true,
-  "steps": 39,
+  "steps": 49,
   "coins": 50,
-  "threeStarScore": 2300,
+  "threeStarScore": 2600,
   "stars": [
-    920,
-    1725,
-    2300
+    1040,
+    1950,
+    2600
   ],
   "startObjects": 30,
   "stones": 5,
@@ -30,19 +30,19 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 650,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "DoubleLetterWordTask",
           "settings": {
             "_words": 3,
             "_text": "Make a word with a double letter",
             "_badge": "AA",
             "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 425,
-            "_text": "Score {0} points"
           }
         }
       ]
@@ -51,6 +51,13 @@
       "id": "5de826d855045543a6ad4949f8f0c4ef",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 650,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "MinLengthWordTask",
           "settings": {
@@ -77,6 +84,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 650,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "DestroyStonesTask",
           "settings": {
             "_stones": 6,
@@ -101,6 +115,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 650,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "VowelsWordTask",
           "settings": {
             "_words": 2,
@@ -109,13 +130,6 @@
             "_wordsOnScene": 0,
             "_vowels": 4,
             "_vowelLetters": "AEIOU"
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 500,
-            "_text": "Score {0} points"
           }
         }
       ]

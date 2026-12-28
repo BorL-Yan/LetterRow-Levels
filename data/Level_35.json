@@ -2,13 +2,13 @@
   "level": 35,
   "id": "17c9b6956aac54439fbac4a60e00ad44",
   "hard": false,
-  "steps": 24,
+  "steps": 42,
   "coins": 30,
-  "threeStarScore": 1300,
+  "threeStarScore": 1650,
   "stars": [
-    520,
-    975,
-    1300
+    660,
+    1238,
+    1650
   ],
   "startObjects": 30,
   "stones": 0,
@@ -30,19 +30,19 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 550,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "MinLengthWordTask",
           "settings": {
             "_letters": 5,
             "_words": 4,
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 325,
-            "_text": "Score {0} points"
           }
         }
       ]
@@ -51,6 +51,13 @@
       "id": "2850e02a252e5b799ec5a951b4eb52ff",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 550,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "FindWordsTask",
           "settings": {
@@ -71,6 +78,13 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 550,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "UseLetterTask",
           "settings": {
             "_letter": "S",
@@ -78,13 +92,6 @@
             "_text": "Use letter {0} {1} times",
             "_minOnScene": 0,
             "_maxOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 325,
-            "_text": "Score {0} points"
           }
         }
       ]

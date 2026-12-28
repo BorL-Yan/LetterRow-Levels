@@ -2,13 +2,13 @@
   "level": 14,
   "id": "5dcb8c291033499badfee906772b7764",
   "hard": false,
-  "steps": 20,
+  "steps": 42,
   "coins": 30,
-  "threeStarScore": 850,
+  "threeStarScore": 900,
   "stars": [
-    340,
-    638,
-    850
+    360,
+    675,
+    900
   ],
   "startObjects": 30,
   "stones": 0,
@@ -30,19 +30,19 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 450,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "ExactLengthWordTask",
           "settings": {
             "_letters": 5,
             "_words": 3,
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 175,
-            "_text": "Score {0} points"
           }
         }
       ]
@@ -51,6 +51,13 @@
       "id": "ab8cfca31ea15c0db89b486da140b527",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 450,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "VowelsWordTask",
           "settings": {

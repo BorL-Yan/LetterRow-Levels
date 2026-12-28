@@ -2,13 +2,13 @@
   "level": 17,
   "id": "e769f28e37025dcfab2fcbe9ab28eaae",
   "hard": false,
-  "steps": 19,
+  "steps": 38,
   "coins": 30,
-  "threeStarScore": 900,
+  "threeStarScore": 1200,
   "stars": [
-    360,
-    675,
-    900
+    480,
+    900,
+    1200
   ],
   "startObjects": 30,
   "stones": 0,
@@ -30,19 +30,19 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 600,
+            "_text": "Score {0} points"
+          }
+        },
+        {
           "type": "DoubleLetterWordTask",
           "settings": {
             "_words": 1,
             "_text": "Make a word with a double letter",
             "_badge": "AA",
             "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 225,
-            "_text": "Score {0} points"
           }
         }
       ]
@@ -51,6 +51,13 @@
       "id": "74e441cf7623574e9d4cae58ea2205a0",
       "order": "Together",
       "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 600,
+            "_text": "Score {0} points"
+          }
+        },
         {
           "type": "FindWordsTask",
           "settings": {
@@ -62,13 +69,6 @@
             "_minLength": 4,
             "_maxLength": 6,
             "_tutorialWords": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 275,
-            "_text": "Score {0} points"
           }
         }
       ]
