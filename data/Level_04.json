@@ -1,8 +1,8 @@
 {
   "level": 4,
-  "id": "768356ccd572404890b0573e51179835",
+  "id": "bc3a2927b78441a7a689109b9d358925",
   "hard": false,
-  "steps": 30,
+  "steps": 20,
   "coins": 30,
   "threeStarScore": 500,
   "stars": [
@@ -15,14 +15,12 @@
   "maxObjects": 0,
   "wordTier": "A1",
   "wordDifficulty": [
-    0,
-    0.1
+    0.5,
+    1
   ],
-  "startWords": [
-    "FIRST"
-  ],
+  "startWords": [],
   "tutorial": "BoosterTap",
-  "tutorialWord": "",
+  "tutorialWord": "Flamingo ",
   "subLevelTutorials": [],
   "subLevels": [
     {
@@ -32,8 +30,8 @@
         {
           "type": "UseLetterTask",
           "settings": {
-            "_letter": "A",
-            "_times": 5,
+            "_letter": "M",
+            "_times": 4,
             "_text": "Use letter {0} {1} times",
             "_minOnScene": 0,
             "_maxOnScene": 0
@@ -42,34 +40,38 @@
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 350,
+            "_points": 750,
             "_text": "Score {0} points"
           }
         }
       ]
     },
     {
-      "id": "6d109fb778914e9a87ae0549dc219f1b",
+      "id": "63f16df3f5a44f13ad9286c44f560acd",
       "order": "Together",
       "tasks": [
         {
-          "type": "ScorePointsTask",
+          "type": "FindWordsTask",
           "settings": {
-            "_points": 300,
-            "_text": "Score {0} points"
+            "_words": 5,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "",
+            "_minLength": 4,
+            "_maxLength": 8,
+            "_tutorialWords": 0
           }
         },
         {
-          "type": "MinLengthWordTask",
+          "type": "ScorePointsTask",
           "settings": {
-            "_letters": 5,
-            "_words": 1,
-            "_text": "Make a word of {0} letters",
-            "_wordsOnScene": 0
+            "_points": 450,
+            "_text": "Score {0} points"
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_03.asset"
+  "config": "Assets/Resources/Levels/Level_04.asset"
 }

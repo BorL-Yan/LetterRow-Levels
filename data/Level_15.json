@@ -1,25 +1,25 @@
 {
   "level": 15,
-  "id": "5dcb8c291033499badfee906772b7764",
-  "hard": false,
-  "steps": 42,
-  "coins": 30,
-  "threeStarScore": 900,
+  "id": "ee1c82fa8f3d4af2843fa1d94ef37127",
+  "hard": true,
+  "steps": 40,
+  "coins": 50,
+  "threeStarScore": 1700,
   "stars": [
-    360,
-    675,
-    900
+    680,
+    1275,
+    1700
   ],
   "startObjects": 30,
-  "stones": 0,
+  "stones": 3,
   "maxObjects": 0,
-  "wordTier": "A2",
+  "wordTier": "B1",
   "wordDifficulty": [
-    0,
-    0.6
+    0.2,
+    0.7
   ],
   "startWords": [
-    "OCEAN"
+    "STAR"
   ],
   "tutorial": "None",
   "tutorialWord": "",
@@ -32,7 +32,29 @@
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 450,
+            "_points": 850,
+            "_text": "Score {0} points"
+          }
+        },
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 3,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "d6fcd8c2b4f15a9fbecf3fe95d501f78",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 850,
             "_text": "Score {0} points"
           }
         },
@@ -44,43 +66,18 @@
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
           }
-        }
-      ]
-    },
-    {
-      "id": "ab8cfca31ea15c0db89b486da140b527",
-      "order": "Together",
-      "tasks": [
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 450,
-            "_text": "Score {0} points"
-          }
         },
         {
-          "type": "VowelsWordTask",
+          "type": "MinLengthWordTask",
           "settings": {
-            "_words": 3,
-            "_text": "Make a word with at least {0} vowels",
-            "_badge": "{0}V",
-            "_wordsOnScene": 0,
-            "_vowels": 3,
-            "_vowelLetters": "AEIOU"
-          }
-        },
-        {
-          "type": "UseLetterTask",
-          "settings": {
-            "_letter": "R",
-            "_times": 6,
-            "_text": "Use letter {0} {1} times",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
+            "_letters": 6,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_14.asset"
+  "config": "Assets/Resources/Levels/Level_15.asset"
 }

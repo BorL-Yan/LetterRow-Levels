@@ -1,65 +1,78 @@
 {
   "level": 17,
-  "id": "1829355226fd4051923572144ccf2fed",
+  "id": "e769f28e37025dcfab2fcbe9ab28eaae",
   "hard": false,
-  "steps": 18,
+  "steps": 38,
   "coins": 30,
-  "threeStarScore": 2250,
+  "threeStarScore": 1200,
   "stars": [
+    480,
     900,
-    1688,
-    2250
+    1200
   ],
   "startObjects": 30,
-  "stones": 3,
+  "stones": 0,
   "maxObjects": 0,
-  "wordTier": "B1",
+  "wordTier": "A2",
   "wordDifficulty": [
-    0.8,
-    1
+    0,
+    0.5
   ],
   "startWords": [
-    "STAR"
+    "APPLE"
   ],
-  "tutorial": "None",
+  "tutorial": "DoubleLetterWord",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "",
+      "id": "5c389fb7fa805297997111d349f0958e",
       "order": "Together",
       "tasks": [
         {
-          "type": "MinLengthWordTask",
+          "type": "ScorePointsTask",
           "settings": {
-            "_letters": 6,
-            "_words": 3,
-            "_text": "Make a word of {0} letters",
-            "_wordsOnScene": 0
+            "_points": 600,
+            "_text": "Score {0} points"
           }
         },
         {
-          "type": "ScorePointsTask",
+          "type": "DoubleLetterWordTask",
           "settings": {
-            "_points": 1250,
-            "_text": "Score {0} points"
+            "_words": 1,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
+            "_wordsOnScene": 0
           }
         }
       ]
     },
     {
-      "id": "",
+      "id": "74e441cf7623574e9d4cae58ea2205a0",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 1000,
+            "_points": 600,
             "_text": "Score {0} points"
+          }
+        },
+        {
+          "type": "FindWordsTask",
+          "settings": {
+            "_words": 4,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "",
+            "_minLength": 4,
+            "_maxLength": 6,
+            "_tutorialWords": 0
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_16.asset"
+  "config": "Assets/Resources/Levels/Level_17.asset"
 }

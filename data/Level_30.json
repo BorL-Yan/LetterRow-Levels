@@ -1,6 +1,6 @@
 {
   "level": 30,
-  "id": "107aeea917315c3ea293d32d39017c64",
+  "id": "3d1833874b965969bc651e9addbab3b8",
   "hard": false,
   "steps": 39,
   "coins": 30,
@@ -15,18 +15,31 @@
   "maxObjects": 0,
   "wordTier": "B1",
   "wordDifficulty": [
-    0.2,
-    0.7
+    0,
+    0.6
   ],
   "startWords": [
-    "RIVER"
+    "MAGIC"
   ],
   "tutorial": "None",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "7070c3f1d41153aa9b4307e5736020c2",
+      "id": "77e1da6b67605945a8985bb57beec6cb",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 750,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ad97860027ec5f36b3f00008bccff14a",
       "order": "Together",
       "tasks": [
         {
@@ -39,50 +52,29 @@
         {
           "type": "FindWordsTask",
           "settings": {
-            "_words": 3,
+            "_words": 4,
             "_text": "Find the words: {1}",
             "_badge": "ABC",
             "_wordsOnScene": 0,
-            "_wordList": "river ocean island",
-            "_minLength": 3,
-            "_maxLength": 5,
+            "_wordList": "",
+            "_minLength": 4,
+            "_maxLength": 6,
             "_tutorialWords": 0
           }
-        }
-      ]
-    },
-    {
-      "id": "e2297e3e59655fc7b54eb9532a9b9fd4",
-      "order": "Together",
-      "tasks": [
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 750,
-            "_text": "Score {0} points"
-          }
         },
         {
-          "type": "UseLetterTask",
+          "type": "VowelsWordTask",
           "settings": {
-            "_letter": "O",
-            "_times": 8,
-            "_text": "Use letter {0} {1} times",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
-          }
-        },
-        {
-          "type": "MinLengthWordTask",
-          "settings": {
-            "_letters": 5,
             "_words": 2,
-            "_text": "Make a word of {0} letters",
-            "_wordsOnScene": 0
+            "_text": "Make a word with at least {0} vowels",
+            "_badge": "{0}V",
+            "_wordsOnScene": 0,
+            "_vowels": 3,
+            "_vowelLetters": "AEIOU"
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_29.asset"
+  "config": "Assets/Resources/Levels/Level_30.asset"
 }

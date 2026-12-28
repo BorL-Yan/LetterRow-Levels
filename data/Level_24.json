@@ -1,38 +1,92 @@
 {
   "level": 24,
-  "id": "bd66b5ae35315f93be2fb224b9278f71",
-  "hard": false,
-  "steps": 43,
-  "coins": 30,
-  "threeStarScore": 1400,
+  "id": "b1f9da6859335db59a4bc93c73bc6cb5",
+  "hard": true,
+  "steps": 46,
+  "coins": 50,
+  "threeStarScore": 1950,
   "stars": [
-    560,
-    1050,
-    1400
+    780,
+    1462,
+    1950
   ],
   "startObjects": 30,
   "stones": 4,
   "maxObjects": 0,
   "wordTier": "B1",
   "wordDifficulty": [
-    0,
-    0.4
+    0.2,
+    0.7
   ],
   "startWords": [
-    "STORM"
+    "BUTTER"
   ],
   "tutorial": "None",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "9fd5a20781f353958bd5fd9746c2e801",
+      "id": "f38da20efdd45961a0b3b937250c7ed5",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 700,
+            "_points": 650,
+            "_text": "Score {0} points"
+          }
+        },
+        {
+          "type": "DoubleLetterWordTask",
+          "settings": {
+            "_words": 2,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
+            "_wordsOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "36bdc16d07d25929bade48552ed5d6f5",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 650,
+            "_text": "Score {0} points"
+          }
+        },
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "R",
+            "_times": 7,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "a508ff4fffc656e58a1e0fe605c9bef0",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 650,
             "_text": "Score {0} points"
           }
         },
@@ -44,45 +98,18 @@
             "_minOnScene": 0,
             "_maxOnScene": 0
           }
-        }
-      ]
-    },
-    {
-      "id": "b349aedea36c57eabaa05c652b51ecac",
-      "order": "Together",
-      "tasks": [
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 700,
-            "_text": "Score {0} points"
-          }
         },
         {
-          "type": "FindWordsTask",
+          "type": "MinLengthWordTask",
           "settings": {
-            "_words": 4,
-            "_text": "Find the words: {1}",
-            "_badge": "ABC",
-            "_wordsOnScene": 0,
-            "_wordList": "",
-            "_minLength": 4,
-            "_maxLength": 6,
-            "_tutorialWords": 0
-          }
-        },
-        {
-          "type": "UseLetterTask",
-          "settings": {
-            "_letter": "M",
-            "_times": 5,
-            "_text": "Use letter {0} {1} times",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
+            "_letters": 5,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_23.asset"
+  "config": "Assets/Resources/Levels/Level_24.asset"
 }

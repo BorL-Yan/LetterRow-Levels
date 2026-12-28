@@ -1,27 +1,27 @@
 {
   "level": 6,
-  "id": "890e3883843a4c68a8451d35efd9c5d0",
+  "id": "cb37d1d625ab48bfadecb3d55adafdba",
   "hard": false,
   "steps": 25,
   "coins": 30,
-  "threeStarScore": 1200,
+  "threeStarScore": 500,
   "stars": [
-    480,
-    900,
-    1200
+    200,
+    375,
+    500
   ],
   "startObjects": 30,
   "stones": 0,
   "maxObjects": 0,
-  "wordTier": "A1",
+  "wordTier": "A2",
   "wordDifficulty": [
     0,
-    0.1
+    1
   ],
   "startWords": [
-    "ALLIGATOR"
+    "Star"
   ],
-  "tutorial": "None",
+  "tutorial": "ExactLengthWord",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
@@ -30,41 +30,14 @@
       "order": "Together",
       "tasks": [
         {
-          "type": "ScorePointsTask",
+          "type": "ExactLengthWordTask",
           "settings": {
-            "_points": 750,
-            "_text": "Score {0} points"
+            "_letters": 5,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
           }
         },
-        {
-          "type": "UseLetterTask",
-          "settings": {
-            "_letter": "A",
-            "_times": 4,
-            "_text": "Use letter {0} {1} times",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
-          }
-        },
-        {
-          "type": "FindWordsTask",
-          "settings": {
-            "_words": 5,
-            "_text": "Find the words: {1}",
-            "_badge": "ABC",
-            "_wordsOnScene": 0,
-            "_wordList": "",
-            "_minLength": 6,
-            "_maxLength": 8,
-            "_tutorialWords": 0
-          }
-        }
-      ]
-    },
-    {
-      "id": "5082b434a75546289acd65994808c6a0",
-      "order": "Together",
-      "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
@@ -73,7 +46,36 @@
           }
         }
       ]
+    },
+    {
+      "id": "30011987fc9643daae106fb2ad99789b",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "FindWordsTask",
+          "settings": {
+            "_words": 4,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "",
+            "_minLength": 4,
+            "_maxLength": 7,
+            "_tutorialWords": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "O",
+            "_times": 5,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_05.asset"
+  "config": "Assets/Resources/Levels/Level_06.asset"
 }

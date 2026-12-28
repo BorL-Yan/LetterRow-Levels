@@ -1,39 +1,104 @@
 {
   "level": 28,
-  "id": "b8c27e5d527c5e908917ad84abcfa9ee",
-  "hard": false,
-  "steps": 39,
-  "coins": 30,
-  "threeStarScore": 1500,
+  "id": "b60cc40b3c4155798ff0298c116468c0",
+  "hard": true,
+  "steps": 43,
+  "coins": 50,
+  "threeStarScore": 2100,
   "stars": [
-    600,
-    1125,
-    1500
+    840,
+    1575,
+    2100
   ],
   "startObjects": 30,
-  "stones": 4,
+  "stones": 0,
   "maxObjects": 0,
   "wordTier": "B1",
   "wordDifficulty": [
-    0.1,
-    0.6
+    0.3,
+    0.9
   ],
   "startWords": [
-    "CLOUD"
+    "BRIDGE"
   ],
   "tutorial": "None",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "a83701f77e135eb3bcc5540aada2b691",
+      "id": "0794847f2bf55863b145487cad1fa2da",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 500,
+            "_points": 700,
             "_text": "Score {0} points"
+          }
+        },
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "5a0efb563ee651b29adeebcf24c6200a",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 700,
+            "_text": "Score {0} points"
+          }
+        },
+        {
+          "type": "DoubleLetterWordTask",
+          "settings": {
+            "_words": 2,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "VowelsWordTask",
+          "settings": {
+            "_words": 3,
+            "_text": "Make a word with at least {0} vowels",
+            "_badge": "{0}V",
+            "_wordsOnScene": 0,
+            "_vowels": 3,
+            "_vowelLetters": "AEIOU"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8986b872926454c6b37afbb46f50b2ed",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 700,
+            "_text": "Score {0} points"
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "H",
+            "_times": 6,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
           }
         },
         {
@@ -46,52 +111,7 @@
           }
         }
       ]
-    },
-    {
-      "id": "c6f6c89aed8052988624d276341ea647",
-      "order": "Together",
-      "tasks": [
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 500,
-            "_text": "Score {0} points"
-          }
-        },
-        {
-          "type": "DestroyStonesTask",
-          "settings": {
-            "_stones": 4,
-            "_text": "Break {0} stones",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
-          }
-        },
-        {
-          "type": "UseLetterTask",
-          "settings": {
-            "_letter": "D",
-            "_times": 5,
-            "_text": "Use letter {0} {1} times",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
-          }
-        }
-      ]
-    },
-    {
-      "id": "804694ced5a65d68a989390151645f57",
-      "order": "Together",
-      "tasks": [
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 500,
-            "_text": "Score {0} points"
-          }
-        }
-      ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_27.asset"
+  "config": "Assets/Resources/Levels/Level_28.asset"
 }

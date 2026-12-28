@@ -1,22 +1,22 @@
 {
   "level": 16,
-  "id": "ee1c82fa8f3d4af2843fa1d94ef37127",
-  "hard": true,
-  "steps": 40,
-  "coins": 50,
-  "threeStarScore": 1700,
+  "id": "1829355226fd4051923572144ccf2fed",
+  "hard": false,
+  "steps": 18,
+  "coins": 30,
+  "threeStarScore": 2250,
   "stars": [
-    680,
-    1275,
-    1700
+    900,
+    1688,
+    2250
   ],
   "startObjects": 30,
   "stones": 3,
   "maxObjects": 0,
   "wordTier": "B1",
   "wordDifficulty": [
-    0.2,
-    0.7
+    0.8,
+    1
   ],
   "startWords": [
     "STAR"
@@ -26,58 +26,40 @@
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "fca9dc10e31543fd8870d384f1916b19",
+      "id": "",
       "order": "Together",
       "tasks": [
         {
-          "type": "ScorePointsTask",
+          "type": "MinLengthWordTask",
           "settings": {
-            "_points": 850,
-            "_text": "Score {0} points"
-          }
-        },
-        {
-          "type": "DestroyStonesTask",
-          "settings": {
-            "_stones": 3,
-            "_text": "Break {0} stones",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
-          }
-        }
-      ]
-    },
-    {
-      "id": "d6fcd8c2b4f15a9fbecf3fe95d501f78",
-      "order": "Together",
-      "tasks": [
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 850,
-            "_text": "Score {0} points"
-          }
-        },
-        {
-          "type": "ExactLengthWordTask",
-          "settings": {
-            "_letters": 5,
+            "_letters": 6,
             "_words": 3,
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
           }
         },
         {
-          "type": "MinLengthWordTask",
+          "type": "ScorePointsTask",
           "settings": {
-            "_letters": 6,
-            "_words": 2,
-            "_text": "Make a word of {0} letters",
-            "_wordsOnScene": 0
+            "_points": 1250,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 1000,
+            "_text": "Score {0} points"
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_15.asset"
+  "config": "Assets/Resources/Levels/Level_16.asset"
 }

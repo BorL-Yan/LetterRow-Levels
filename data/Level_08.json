@@ -1,27 +1,27 @@
 {
   "level": 8,
-  "id": "20163cc84ca14c33948cba4f59e7aae1",
-  "hard": false,
+  "id": "093d1c21814741cdb999b9ef8078f14b",
+  "hard": true,
   "steps": 20,
-  "coins": 30,
-  "threeStarScore": 500,
+  "coins": 50,
+  "threeStarScore": 1500,
   "stars": [
-    200,
-    375,
-    500
+    600,
+    1125,
+    1500
   ],
   "startObjects": 30,
   "stones": 0,
   "maxObjects": 0,
-  "wordTier": "A2",
+  "wordTier": "A1",
   "wordDifficulty": [
     0,
-    1
+    0.3
   ],
   "startWords": [
     "Star"
   ],
-  "tutorial": "None",
+  "tutorial": "LinkSynergy",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
@@ -32,20 +32,14 @@
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 650,
+            "_points": 900,
             "_text": "Score {0} points"
           }
-        }
-      ]
-    },
-    {
-      "id": "",
-      "order": "Together",
-      "tasks": [
+        },
         {
           "type": "UseLetterTask",
           "settings": {
-            "_letter": "i",
+            "_letter": "L",
             "_times": 5,
             "_text": "Use letter {0} {1} times",
             "_minOnScene": 0,
@@ -53,7 +47,29 @@
           }
         }
       ]
+    },
+    {
+      "id": "a0c036851c7d421d9fbb898f958c20c4",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 600,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_07.asset"
+  "config": "Assets/Resources/Levels/Level_08.asset"
 }

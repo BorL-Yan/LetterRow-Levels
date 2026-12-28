@@ -1,17 +1,17 @@
 {
   "level": 27,
-  "id": "75e839fa588855ecb34d35790290ba7c",
+  "id": "b8c27e5d527c5e908917ad84abcfa9ee",
   "hard": false,
-  "steps": 37,
+  "steps": 39,
   "coins": 30,
-  "threeStarScore": 1400,
+  "threeStarScore": 1500,
   "stars": [
-    560,
-    1050,
-    1400
+    600,
+    1125,
+    1500
   ],
   "startObjects": 30,
-  "stones": 0,
+  "stones": 4,
   "maxObjects": 0,
   "wordTier": "B1",
   "wordDifficulty": [
@@ -19,28 +19,59 @@
     0.6
   ],
   "startWords": [
-    "TIGER"
+    "CLOUD"
   ],
   "tutorial": "None",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "6a603e7d42ed50e1ba1316ffe7347cb3",
+      "id": "a83701f77e135eb3bcc5540aada2b691",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 700,
+            "_points": 500,
             "_text": "Score {0} points"
+          }
+        },
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "c6f6c89aed8052988624d276341ea647",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 500,
+            "_text": "Score {0} points"
+          }
+        },
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 4,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
           }
         },
         {
           "type": "UseLetterTask",
           "settings": {
-            "_letter": "T",
-            "_times": 8,
+            "_letter": "D",
+            "_times": 5,
             "_text": "Use letter {0} {1} times",
             "_minOnScene": 0,
             "_maxOnScene": 0
@@ -49,42 +80,18 @@
       ]
     },
     {
-      "id": "980e609337e85246b59fe199dc6a6f1b",
+      "id": "804694ced5a65d68a989390151645f57",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 700,
+            "_points": 500,
             "_text": "Score {0} points"
-          }
-        },
-        {
-          "type": "FindWordsTask",
-          "settings": {
-            "_words": 3,
-            "_text": "Find the words: {1}",
-            "_badge": "ABC",
-            "_wordsOnScene": 0,
-            "_wordList": "tiger horse snake",
-            "_minLength": 3,
-            "_maxLength": 5,
-            "_tutorialWords": 0
-          }
-        },
-        {
-          "type": "VowelsWordTask",
-          "settings": {
-            "_words": 2,
-            "_text": "Make a word with at least {0} vowels",
-            "_badge": "{0}V",
-            "_wordsOnScene": 0,
-            "_vowels": 3,
-            "_vowelLetters": "AEIOU"
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_26.asset"
+  "config": "Assets/Resources/Levels/Level_27.asset"
 }
