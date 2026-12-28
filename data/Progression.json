@@ -154,17 +154,257 @@
     {
       "afterLevel": 15,
       "picks": 3,
-      "rewards": []
+      "rewards": [
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 100
+        },
+        {
+          "kind": "Booster",
+          "item": "LongestWord",
+          "amount": 1
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 50
+        },
+        {
+          "kind": "Booster",
+          "item": "Multiplier",
+          "amount": 1
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 300
+        },
+        {
+          "kind": "Booster",
+          "item": "Magnet",
+          "amount": 1
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 100
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 50
+        },
+        {
+          "kind": "Booster",
+          "item": "Multiplier",
+          "amount": 2
+        }
+      ]
     },
     {
       "afterLevel": 25,
       "picks": 3,
-      "rewards": []
+      "rewards": [
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 120
+        },
+        {
+          "kind": "Booster",
+          "item": "LongestWord",
+          "amount": 1
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 60
+        },
+        {
+          "kind": "Booster",
+          "item": "Multiplier",
+          "amount": 1
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 360
+        },
+        {
+          "kind": "Booster",
+          "item": "Magnet",
+          "amount": 1
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 120
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 60
+        },
+        {
+          "kind": "Booster",
+          "item": "Multiplier",
+          "amount": 2
+        }
+      ]
     },
     {
       "afterLevel": 34,
       "picks": 3,
-      "rewards": []
+      "rewards": [
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 140
+        },
+        {
+          "kind": "Booster",
+          "item": "LongestWord",
+          "amount": 1
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 70
+        },
+        {
+          "kind": "Booster",
+          "item": "Multiplier",
+          "amount": 1
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 420
+        },
+        {
+          "kind": "Booster",
+          "item": "Magnet",
+          "amount": 1
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 140
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 70
+        },
+        {
+          "kind": "Booster",
+          "item": "Multiplier",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "afterLevel": 42,
+      "picks": 3,
+      "rewards": [
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 160
+        },
+        {
+          "kind": "Booster",
+          "item": "LongestWord",
+          "amount": 2
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 80
+        },
+        {
+          "kind": "Booster",
+          "item": "Multiplier",
+          "amount": 2
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 480
+        },
+        {
+          "kind": "Booster",
+          "item": "Magnet",
+          "amount": 2
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 160
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 80
+        },
+        {
+          "kind": "Booster",
+          "item": "Multiplier",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "afterLevel": 50,
+      "picks": 3,
+      "rewards": [
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 200
+        },
+        {
+          "kind": "Booster",
+          "item": "LongestWord",
+          "amount": 2
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 100
+        },
+        {
+          "kind": "Booster",
+          "item": "Multiplier",
+          "amount": 2
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 600
+        },
+        {
+          "kind": "Booster",
+          "item": "Magnet",
+          "amount": 2
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 200
+        },
+        {
+          "kind": "Coins",
+          "item": "",
+          "amount": 100
+        },
+        {
+          "kind": "Booster",
+          "item": "Multiplier",
+          "amount": 3
+        }
+      ]
     }
   ],
   "tutorialHints": {

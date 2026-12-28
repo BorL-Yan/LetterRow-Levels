@@ -1,0 +1,110 @@
+{
+  "level": 33,
+  "id": "51d4d65cc6325f6e81bdc6789efa1dda",
+  "hard": true,
+  "steps": 29,
+  "coins": 50,
+  "threeStarScore": 1600,
+  "stars": [
+    640,
+    1200,
+    1600
+  ],
+  "startObjects": 30,
+  "stones": 5,
+  "maxObjects": 0,
+  "wordTier": "B1",
+  "wordDifficulty": [
+    0.4,
+    1.0
+  ],
+  "startWords": [
+    "COFFEE"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "52bc0437853154968b67b76043aeaa08",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DoubleLetterWordTask",
+          "settings": {
+            "_words": 2,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "E",
+            "_times": 8,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "15e7f2135bf0555d94b93d8166129bbd",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 450,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6048150863d852afb94e06df3ba86f74",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 5,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "VowelsWordTask",
+          "settings": {
+            "_words": 1,
+            "_text": "Make a word with at least {0} vowels",
+            "_badge": "{0}V",
+            "_wordsOnScene": 0,
+            "_vowels": 4,
+            "_vowelLetters": "AEIOU"
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 325,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_33.asset"
+}

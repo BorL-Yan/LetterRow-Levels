@@ -1,0 +1,110 @@
+{
+  "level": 28,
+  "id": "b60cc40b3c4155798ff0298c116468c0",
+  "hard": true,
+  "steps": 23,
+  "coins": 50,
+  "threeStarScore": 1250,
+  "stars": [
+    500,
+    938,
+    1250
+  ],
+  "startObjects": 30,
+  "stones": 0,
+  "maxObjects": 0,
+  "wordTier": "B1",
+  "wordDifficulty": [
+    0.3,
+    0.9
+  ],
+  "startWords": [
+    "BRIDGE"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "0794847f2bf55863b145487cad1fa2da",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 325,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5a0efb563ee651b29adeebcf24c6200a",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DoubleLetterWordTask",
+          "settings": {
+            "_words": 2,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "VowelsWordTask",
+          "settings": {
+            "_words": 3,
+            "_text": "Make a word with at least {0} vowels",
+            "_badge": "{0}V",
+            "_wordsOnScene": 0,
+            "_vowels": 3,
+            "_vowelLetters": "AEIOU"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8986b872926454c6b37afbb46f50b2ed",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "H",
+            "_times": 6,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 375,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_28.asset"
+}

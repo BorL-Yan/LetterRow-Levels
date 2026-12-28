@@ -1,0 +1,134 @@
+{
+  "level": 43,
+  "id": "168ca6d52b1359b289402d0d57dcd611",
+  "hard": true,
+  "steps": 36,
+  "coins": 50,
+  "threeStarScore": 2150,
+  "stars": [
+    860,
+    1612,
+    2150
+  ],
+  "startObjects": 30,
+  "stones": 5,
+  "maxObjects": 0,
+  "wordTier": "B2",
+  "wordDifficulty": [
+    0.3,
+    0.9
+  ],
+  "startWords": [
+    "MIRROR"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "2fa523cb9e0056c4892e373476d7ab6c",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 375,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4d0f9c998a565f39b035dca8afad0947",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DoubleLetterWordTask",
+          "settings": {
+            "_words": 2,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "VowelsWordTask",
+          "settings": {
+            "_words": 3,
+            "_text": "Make a word with at least {0} vowels",
+            "_badge": "{0}V",
+            "_wordsOnScene": 0,
+            "_vowels": 3,
+            "_vowelLetters": "AEIOU"
+          }
+        }
+      ]
+    },
+    {
+      "id": "820dd388917a574f9e77234eb71deb45",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 6,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "P",
+            "_times": 6,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ae5cde127554539b864d57c5f9eaeda3",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 500,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_43.asset"
+}

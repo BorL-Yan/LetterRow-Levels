@@ -1,0 +1,108 @@
+{
+  "level": 24,
+  "id": "b1f9da6859335db59a4bc93c73bc6cb5",
+  "hard": true,
+  "steps": 24,
+  "coins": 50,
+  "threeStarScore": 1150,
+  "stars": [
+    460,
+    862,
+    1150
+  ],
+  "startObjects": 30,
+  "stones": 4,
+  "maxObjects": 0,
+  "wordTier": "B1",
+  "wordDifficulty": [
+    0.2,
+    0.7
+  ],
+  "startWords": [
+    "BUTTER"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "f38da20efdd45961a0b3b937250c7ed5",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DoubleLetterWordTask",
+          "settings": {
+            "_words": 2,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 275,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "36bdc16d07d25929bade48552ed5d6f5",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "R",
+            "_times": 7,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "a508ff4fffc656e58a1e0fe605c9bef0",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 4,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 275,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_24.asset"
+}

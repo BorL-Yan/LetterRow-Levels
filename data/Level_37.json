@@ -1,0 +1,81 @@
+{
+  "level": 37,
+  "id": "0f15ea989a145a48bd33c01ae8342c68",
+  "hard": false,
+  "steps": 19,
+  "coins": 30,
+  "threeStarScore": 1050,
+  "stars": [
+    420,
+    788,
+    1050
+  ],
+  "startObjects": 30,
+  "stones": 4,
+  "maxObjects": 0,
+  "wordTier": "B2",
+  "wordDifficulty": [
+    0.0,
+    0.4
+  ],
+  "startWords": [
+    "SILVER"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "3f051feecf7056bcb19943406e80037d",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 4,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "L",
+            "_times": 6,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "ad5d99df49895b7fbe6772aee227a95d",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "FindWordsTask",
+          "settings": {
+            "_words": 3,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "silver golden copper",
+            "_minLength": 3,
+            "_maxLength": 5,
+            "_tutorialWords": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 325,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_37.asset"
+}

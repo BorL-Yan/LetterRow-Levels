@@ -3,23 +3,23 @@
   "id": "5dcb8c291033499badfee906772b7764",
   "hard": false,
   "steps": 20,
-  "coins": 0,
-  "threeStarScore": 500,
+  "coins": 30,
+  "threeStarScore": 850,
   "stars": [
-    200,
-    375,
-    500
+    340,
+    638,
+    850
   ],
   "startObjects": 30,
   "stones": 0,
   "maxObjects": 0,
-  "wordTier": "A1",
+  "wordTier": "A2",
   "wordDifficulty": [
     0.0,
-    0.3
+    0.6
   ],
   "startWords": [
-    "Star"
+    "OCEAN"
   ],
   "tutorial": "None",
   "tutorialWord": "",
@@ -30,15 +30,50 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 25,
+            "_points": 175,
             "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ab8cfca31ea15c0db89b486da140b527",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "VowelsWordTask",
+          "settings": {
+            "_words": 3,
+            "_text": "Make a word with at least {0} vowels",
+            "_badge": "{0}V",
+            "_wordsOnScene": 0,
+            "_vowels": 3,
+            "_vowelLetters": "AEIOU"
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "R",
+            "_times": 6,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
           }
         }
       ]
     }
   ],
-  "prefab": "Assets/Prefabs/Game/Levels/Level_14.prefab",
   "config": "Assets/Resources/Levels/Level_14.asset"
 }

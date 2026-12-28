@@ -2,13 +2,13 @@
   "level": 10,
   "id": "382083227b24408aa0994ee34c94c73c",
   "hard": false,
-  "steps": 20,
-  "coins": 0,
-  "threeStarScore": 500,
+  "steps": 18,
+  "coins": 30,
+  "threeStarScore": 750,
   "stars": [
-    200,
-    375,
-    500
+    300,
+    562,
+    750
   ],
   "startObjects": 30,
   "stones": 0,
@@ -16,12 +16,12 @@
   "wordTier": "A1",
   "wordDifficulty": [
     0.0,
-    0.3
+    0.5
   ],
   "startWords": [
-    "Star"
+    "RADIO"
   ],
-  "tutorial": "None",
+  "tutorial": "VowelsWord",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
@@ -30,15 +30,54 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "VowelsWordTask",
+          "settings": {
+            "_words": 3,
+            "_text": "Make a word with at least {0} vowels",
+            "_badge": "{0}V",
+            "_wordsOnScene": 0,
+            "_vowels": 2,
+            "_vowelLetters": "AEIOU"
+          }
+        },
+        {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 25,
+            "_points": 125,
             "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6ae8eac7b6e65ac089ae1edf900b6245",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "FindWordsTask",
+          "settings": {
+            "_words": 3,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "water fire earth",
+            "_minLength": 3,
+            "_maxLength": 5,
+            "_tutorialWords": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "E",
+            "_times": 5,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
           }
         }
       ]
     }
   ],
-  "prefab": "Assets/Prefabs/Game/Levels/Level_10.prefab",
   "config": "Assets/Resources/Levels/Level_10.asset"
 }

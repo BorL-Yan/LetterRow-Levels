@@ -1,0 +1,70 @@
+{
+  "level": 40,
+  "id": "b3bfda0e9a3e5460ae3624e99a8499cf",
+  "hard": false,
+  "steps": 23,
+  "coins": 30,
+  "threeStarScore": 1350,
+  "stars": [
+    540,
+    1012,
+    1350
+  ],
+  "startObjects": 30,
+  "stones": 0,
+  "maxObjects": 0,
+  "wordTier": "B2",
+  "wordDifficulty": [
+    0.1,
+    0.6
+  ],
+  "startWords": [
+    "MUSIC"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "f4d97a22cfa65a1cbb3c434e9ae82d90",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 500,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d862cf9023125a36af4aff8a446492df",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "VowelsWordTask",
+          "settings": {
+            "_words": 4,
+            "_text": "Make a word with at least {0} vowels",
+            "_badge": "{0}V",
+            "_wordsOnScene": 0,
+            "_vowels": 3,
+            "_vowelLetters": "AEIOU"
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "U",
+            "_times": 5,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_40.asset"
+}

@@ -1,0 +1,125 @@
+{
+  "level": 47,
+  "id": "135a2c61c926596483187ca47dbc3586",
+  "hard": true,
+  "steps": 39,
+  "coins": 50,
+  "threeStarScore": 2300,
+  "stars": [
+    920,
+    1725,
+    2300
+  ],
+  "startObjects": 30,
+  "stones": 5,
+  "maxObjects": 0,
+  "wordTier": "B2",
+  "wordDifficulty": [
+    0.3,
+    1.0
+  ],
+  "startWords": [
+    "PEPPER"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "6a73384040b55b05aeca4136e4cb9fe3",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DoubleLetterWordTask",
+          "settings": {
+            "_words": 3,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 425,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5de826d855045543a6ad4949f8f0c4ef",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 7,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "I",
+            "_times": 7,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "90e8c3e9c3be5c3ea1fa5d6fa742f671",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 6,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 4,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "5b2309c039245df88d13bf854c31b6f3",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "VowelsWordTask",
+          "settings": {
+            "_words": 2,
+            "_text": "Make a word with at least {0} vowels",
+            "_badge": "{0}V",
+            "_wordsOnScene": 0,
+            "_vowels": 4,
+            "_vowelLetters": "AEIOU"
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 500,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_47.asset"
+}

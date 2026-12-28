@@ -2,24 +2,24 @@
   "level": 11,
   "id": "069d1bb4b99542dc91910471126b3c01",
   "hard": false,
-  "steps": 20,
-  "coins": 0,
-  "threeStarScore": 500,
+  "steps": 18,
+  "coins": 30,
+  "threeStarScore": 750,
   "stars": [
-    200,
-    375,
-    500
+    300,
+    562,
+    750
   ],
   "startObjects": 30,
   "stones": 0,
   "maxObjects": 0,
   "wordTier": "A1",
   "wordDifficulty": [
-    0.0,
-    0.3
+    0.1,
+    0.7
   ],
   "startWords": [
-    "Star"
+    "STONE"
   ],
   "tutorial": "None",
   "tutorialWord": "",
@@ -30,15 +30,46 @@
       "order": "Together",
       "tasks": [
         {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "S",
+            "_times": 6,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 25,
+            "_points": 175,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "559d0f64a3325548b26132d2da72782a",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 175,
             "_text": "Score {0} points"
           }
         }
       ]
     }
   ],
-  "prefab": "Assets/Prefabs/Game/Levels/Level_11.prefab",
   "config": "Assets/Resources/Levels/Level_11.asset"
 }

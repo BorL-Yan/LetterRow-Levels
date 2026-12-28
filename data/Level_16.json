@@ -3,12 +3,12 @@
   "id": "1829355226fd4051923572144ccf2fed",
   "hard": false,
   "steps": 18,
-  "coins": 60,
+  "coins": 30,
   "threeStarScore": 2250,
   "stars": [
-    320,
-    600,
-    800
+    900,
+    1688,
+    2250
   ],
   "startObjects": 30,
   "stones": 3,
@@ -16,7 +16,7 @@
   "wordTier": "B1",
   "wordDifficulty": [
     0.8,
-    1
+    1.0
   ],
   "startWords": [
     "STAR"
@@ -60,5 +60,6 @@
         }
       ]
     }
-  ]
+  ],
+  "config": "Assets/Resources/Levels/Level_16.asset"
 }

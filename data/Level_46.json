@@ -1,0 +1,77 @@
+{
+  "level": 46,
+  "id": "23a1ba1ebf46542ca2573f5d325fa144",
+  "hard": false,
+  "steps": 24,
+  "coins": 30,
+  "threeStarScore": 1400,
+  "stars": [
+    560,
+    1050,
+    1400
+  ],
+  "startObjects": 30,
+  "stones": 5,
+  "maxObjects": 0,
+  "wordTier": "B2",
+  "wordDifficulty": [
+    0.3,
+    0.8
+  ],
+  "startWords": [
+    "ENERGY"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "9e663d2329305cfb9a8b3286535d0c98",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 5,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 425,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d567c371da585a888d5c3237075e0df5",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "E",
+            "_times": 9,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_46.asset"
+}

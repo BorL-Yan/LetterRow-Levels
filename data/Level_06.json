@@ -3,7 +3,7 @@
   "id": "cb37d1d625ab48bfadecb3d55adafdba",
   "hard": false,
   "steps": 25,
-  "coins": 0,
+  "coins": 30,
   "threeStarScore": 500,
   "stars": [
     200,
@@ -15,8 +15,8 @@
   "maxObjects": 0,
   "wordTier": "A2",
   "wordDifficulty": [
-    0,
-    1
+    0.0,
+    1.0
   ],
   "startWords": [
     "Star"
@@ -77,6 +77,5 @@
       ]
     }
   ],
-  "prefab": "Assets/Prefabs/Game/Levels/Level_06.prefab",
   "config": "Assets/Resources/Levels/Level_06.asset"
 }

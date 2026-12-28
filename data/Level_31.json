@@ -1,0 +1,81 @@
+{
+  "level": 31,
+  "id": "675feabbfa2a52bfbf191ba09605a5d1",
+  "hard": false,
+  "steps": 23,
+  "coins": 30,
+  "threeStarScore": 1250,
+  "stars": [
+    500,
+    938,
+    1250
+  ],
+  "startObjects": 30,
+  "stones": 0,
+  "maxObjects": 0,
+  "wordTier": "B1",
+  "wordDifficulty": [
+    0.2,
+    0.7
+  ],
+  "startWords": [
+    "TRUCK"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "b3f30322a61c5dceaaaa79e54770cc03",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "FindWordsTask",
+          "settings": {
+            "_words": 3,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "train plane truck",
+            "_minLength": 3,
+            "_maxLength": 5,
+            "_tutorialWords": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "N",
+            "_times": 6,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "440a7741a17a5d729dd190041467bdf5",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 4,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 375,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_31.asset"
+}

@@ -1,0 +1,77 @@
+{
+  "level": 32,
+  "id": "4c706006563058d79ab7a581d5b50b1d",
+  "hard": false,
+  "steps": 21,
+  "coins": 30,
+  "threeStarScore": 1150,
+  "stars": [
+    460,
+    862,
+    1150
+  ],
+  "startObjects": 30,
+  "stones": 5,
+  "maxObjects": 0,
+  "wordTier": "B1",
+  "wordDifficulty": [
+    0.3,
+    0.8
+  ],
+  "startWords": [
+    "ROCKET"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "6d11d2e1b89d552b88a6f66b304f1a7d",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 5,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 325,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8943ba63bce359b6917a6f12b1495201",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "C",
+            "_times": 5,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_32.asset"
+}

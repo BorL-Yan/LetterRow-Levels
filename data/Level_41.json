@@ -1,0 +1,94 @@
+{
+  "level": 41,
+  "id": "2b9b09b10c4755fe846b76b8a3e08920",
+  "hard": false,
+  "steps": 25,
+  "coins": 30,
+  "threeStarScore": 1450,
+  "stars": [
+    580,
+    1088,
+    1450
+  ],
+  "startObjects": 30,
+  "stones": 0,
+  "maxObjects": 0,
+  "wordTier": "B2",
+  "wordDifficulty": [
+    0.1,
+    0.7
+  ],
+  "startWords": [
+    "RABBIT"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "5bb31f55472b578583f86c3d1c420b59",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DoubleLetterWordTask",
+          "settings": {
+            "_words": 2,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 375,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eb4215e58e455ab58517dd6b4d8af485",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "FindWordsTask",
+          "settings": {
+            "_words": 3,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "monkey rabbit turtle",
+            "_minLength": 3,
+            "_maxLength": 5,
+            "_tutorialWords": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "9548fb12475d5e348b7d1261c0962107",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "B",
+            "_times": 5,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 375,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_41.asset"
+}

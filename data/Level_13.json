@@ -2,24 +2,24 @@
   "level": 13,
   "id": "b8724a103bc6466f80c9bbb3c4c9519a",
   "hard": false,
-  "steps": 20,
-  "coins": 0,
-  "threeStarScore": 500,
+  "steps": 19,
+  "coins": 30,
+  "threeStarScore": 800,
   "stars": [
-    200,
-    375,
-    500
+    320,
+    600,
+    800
   ],
   "startObjects": 30,
   "stones": 0,
   "maxObjects": 0,
   "wordTier": "A2",
   "wordDifficulty": [
-    0,
-    1
+    0.0,
+    1.0
   ],
   "startWords": [
-    "Star"
+    "STAR"
   ],
   "tutorial": "None",
   "tutorialWord": "",
@@ -29,13 +29,6 @@
       "id": "fca9dc10e31543fd8870d384f1916b19",
       "order": "Together",
       "tasks": [
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 25,
-            "_text": "Score {0} points"
-          }
-        },
         {
           "type": "FindWordsTask",
           "settings": {
@@ -48,10 +41,41 @@
             "_maxLength": 5,
             "_tutorialWords": 0
           }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 175,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4eba5f1c526750398d45b97d3fc299a7",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "N",
+            "_times": 6,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
         }
       ]
     }
   ],
-  "prefab": "Assets/Prefabs/Game/Levels/Level_13.prefab",
   "config": "Assets/Resources/Levels/Level_13.asset"
 }

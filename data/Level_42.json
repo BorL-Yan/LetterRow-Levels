@@ -1,0 +1,76 @@
+{
+  "level": 42,
+  "id": "4c1f2bb8094056cb92ed770b8df0900a",
+  "hard": false,
+  "steps": 21,
+  "coins": 30,
+  "threeStarScore": 1200,
+  "stars": [
+    480,
+    900,
+    1200
+  ],
+  "startObjects": 30,
+  "stones": 5,
+  "maxObjects": 0,
+  "wordTier": "B2",
+  "wordDifficulty": [
+    0.2,
+    0.7
+  ],
+  "startWords": [
+    "SPRING"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "70f32440189058f9a6d8ddfe13925183",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 4,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 375,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ffe8d91de2f85f9c86bac8e2d43327ab",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 5,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_42.asset"
+}

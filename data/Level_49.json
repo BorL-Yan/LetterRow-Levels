@@ -1,0 +1,96 @@
+{
+  "level": 49,
+  "id": "f8e1ba86fe595f898abccd8f3c1b5e77",
+  "hard": false,
+  "steps": 25,
+  "coins": 30,
+  "threeStarScore": 1450,
+  "stars": [
+    580,
+    1088,
+    1450
+  ],
+  "startObjects": 30,
+  "stones": 5,
+  "maxObjects": 0,
+  "wordTier": "B2",
+  "wordDifficulty": [
+    0.3,
+    0.9
+  ],
+  "startWords": [
+    "CAPTAIN"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "2f4727bc819d5be4b94e408dfff9a255",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "FindWordsTask",
+          "settings": {
+            "_words": 3,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "pirate treasure captain",
+            "_minLength": 3,
+            "_maxLength": 5,
+            "_tutorialWords": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 300,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7659484e539855adbca9cdeb9ac15f8f",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 5,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "S",
+            "_times": 8,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "16d24c7e297a50b3998483b0948f7673",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_49.asset"
+}

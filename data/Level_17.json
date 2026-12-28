@@ -1,0 +1,78 @@
+{
+  "level": 17,
+  "id": "e769f28e37025dcfab2fcbe9ab28eaae",
+  "hard": false,
+  "steps": 19,
+  "coins": 30,
+  "threeStarScore": 900,
+  "stars": [
+    360,
+    675,
+    900
+  ],
+  "startObjects": 30,
+  "stones": 0,
+  "maxObjects": 0,
+  "wordTier": "A2",
+  "wordDifficulty": [
+    0.0,
+    0.5
+  ],
+  "startWords": [
+    "APPLE"
+  ],
+  "tutorial": "DoubleLetterWord",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "5c389fb7fa805297997111d349f0958e",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DoubleLetterWordTask",
+          "settings": {
+            "_words": 1,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 225,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "74e441cf7623574e9d4cae58ea2205a0",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "FindWordsTask",
+          "settings": {
+            "_words": 4,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "",
+            "_minLength": 4,
+            "_maxLength": 6,
+            "_tutorialWords": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 275,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_17.asset"
+}

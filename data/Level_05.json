@@ -3,7 +3,7 @@
   "id": "890e3883843a4c68a8451d35efd9c5d0",
   "hard": false,
   "steps": 25,
-  "coins": 0,
+  "coins": 30,
   "threeStarScore": 1200,
   "stars": [
     480,
@@ -75,6 +75,5 @@
       ]
     }
   ],
-  "prefab": "Assets/Prefabs/Game/Levels/Level_05.prefab",
   "config": "Assets/Resources/Levels/Level_05.asset"
 }

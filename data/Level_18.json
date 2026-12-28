@@ -1,0 +1,77 @@
+{
+  "level": 18,
+  "id": "68d8c6d789625bca9b4ca8a38ca3f720",
+  "hard": false,
+  "steps": 20,
+  "coins": 30,
+  "threeStarScore": 950,
+  "stars": [
+    380,
+    712,
+    950
+  ],
+  "startObjects": 30,
+  "stones": 3,
+  "maxObjects": 0,
+  "wordTier": "A2",
+  "wordDifficulty": [
+    0.1,
+    0.6
+  ],
+  "startWords": [
+    "LIGHT"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "0a14a9d95b0c517e8fcb5dce20a0392d",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 3,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "L",
+            "_times": 5,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "2c702f1d0559508fbd340c3ae9c7a2e9",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 325,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_18.asset"
+}

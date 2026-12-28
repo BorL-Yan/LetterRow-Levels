@@ -1,0 +1,73 @@
+{
+  "level": 30,
+  "id": "3d1833874b965969bc651e9addbab3b8",
+  "hard": false,
+  "steps": 22,
+  "coins": 30,
+  "threeStarScore": 1200,
+  "stars": [
+    480,
+    900,
+    1200
+  ],
+  "startObjects": 30,
+  "stones": 0,
+  "maxObjects": 0,
+  "wordTier": "B1",
+  "wordDifficulty": [
+    0.0,
+    0.6
+  ],
+  "startWords": [
+    "MAGIC"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "77e1da6b67605945a8985bb57beec6cb",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 375,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ad97860027ec5f36b3f00008bccff14a",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "FindWordsTask",
+          "settings": {
+            "_words": 4,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "",
+            "_minLength": 4,
+            "_maxLength": 6,
+            "_tutorialWords": 0
+          }
+        },
+        {
+          "type": "VowelsWordTask",
+          "settings": {
+            "_words": 2,
+            "_text": "Make a word with at least {0} vowels",
+            "_badge": "{0}V",
+            "_wordsOnScene": 0,
+            "_vowels": 3,
+            "_vowelLetters": "AEIOU"
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_30.asset"
+}

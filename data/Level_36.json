@@ -1,0 +1,67 @@
+{
+  "level": 36,
+  "id": "b7bda0cd299153568f1c9e6c6224563e",
+  "hard": false,
+  "steps": 22,
+  "coins": 30,
+  "threeStarScore": 1200,
+  "stars": [
+    480,
+    900,
+    1200
+  ],
+  "startObjects": 30,
+  "stones": 0,
+  "maxObjects": 0,
+  "wordTier": "B1",
+  "wordDifficulty": [
+    0.2,
+    0.7
+  ],
+  "startWords": [
+    "WINDOW"
+  ],
+  "tutorial": "None",
+  "tutorialWord": "",
+  "subLevelTutorials": [],
+  "subLevels": [
+    {
+      "id": "53c2bb6283d9580bb250afd0b51adbfe",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 450,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c442954843f25040ac717ec673130cd9",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 4,
+            "_words": 3,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "ExactLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        }
+      ]
+    }
+  ],
+  "config": "Assets/Resources/Levels/Level_36.asset"
+}
