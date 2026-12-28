@@ -422,13 +422,15 @@
           {
             "step": "TaskTile",
             "show": true,
-            "text": "Hey",
+            "text": "Hey There. I'm Crocs \nI'll assisting you on how to play \nFirst Tap on the {0:\"TASK\"} icon",
             "position": {
               "x": 0.5,
               "y": 0.2
             },
             "width": 0.85,
-            "colors": []
+            "colors": [
+              61
+            ]
           },
           {
             "step": "TaskClose",
