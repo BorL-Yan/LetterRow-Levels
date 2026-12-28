@@ -13,10 +13,10 @@
   "startObjects": 30,
   "stones": 0,
   "maxObjects": 0,
-  "wordTier": "A1",
+  "wordTier": "A2",
   "wordDifficulty": [
-    0.0,
-    0.3
+    0,
+    1
   ],
   "startWords": [
     "Star"
@@ -32,13 +32,29 @@
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 25,
+            "_points": 650,
             "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "i",
+            "_times": 5,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
           }
         }
       ]
     }
   ],
-  "prefab": "Assets/Prefabs/Game/Levels/Level_07.prefab",
-  "config": "Assets/Resources/Levels/Level_07.asset"
+  "prefab": "Assets/Prefabs/Game/Levels/Level_08.prefab",
+  "config": "Assets/Resources/Levels/Level_08.asset"
 }
