@@ -1235,7 +1235,7 @@
           {
             "step": "SelectBalls",
             "show": true,
-            "text": "Tap the balls in order",
+            "text": "Let me show you something\ntry choosing the letters in the order i show you",
             "position": {
               "x": 0.5,
               "y": 0.8
@@ -1246,18 +1246,20 @@
           {
             "step": "Confirm",
             "show": true,
-            "text": "Tap Confirm",
+            "text": "now press {0:confirm}",
             "position": {
               "x": 0.5,
               "y": 0.8
             },
             "width": 0.85,
-            "colors": []
+            "colors": [
+              16
+            ]
           },
           {
             "step": "MoveError",
             "show": true,
-            "text": "Word not accepted:\na letter is in the wrong place",
+            "text": "when you get a word wrong that's what happens",
             "position": {
               "x": 0.5,
               "y": 0.8
@@ -1268,7 +1270,7 @@
           {
             "step": "MoveDrag",
             "show": false,
-            "text": "Drag the letter to its place",
+            "text": "Now try changing the position of the misplaced letter by dragging it",
             "position": {
               "x": 0.5,
               "y": 0.8
@@ -1279,7 +1281,7 @@
           {
             "step": "ConfirmFixed",
             "show": true,
-            "text": "Now the word is correct.\nTap Confirm",
+            "text": "Now that the word is correct.\nTap Confirm",
             "position": {
               "x": 0.5,
               "y": 0.8
