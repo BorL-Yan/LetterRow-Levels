@@ -435,7 +435,7 @@
           {
             "step": "TaskClose",
             "show": false,
-            "text": "Tap to close",
+            "text": " Now Tap the screen again to close it",
             "position": {
               "x": 0.5,
               "y": 0.2
@@ -446,7 +446,7 @@
           {
             "step": "Pattern",
             "show": true,
-            "text": "The hidden word is here",
+            "text": "the words are hidden in the pile i'll help you to find one oof them",
             "position": {
               "x": 0.5,
               "y": 0.8
@@ -457,7 +457,7 @@
           {
             "step": "SelectBalls",
             "show": false,
-            "text": "Assemble this word",
+            "text": "Try assembeling this word",
             "position": {
               "x": 0.5,
               "y": 0.8
@@ -468,7 +468,7 @@
           {
             "step": "Confirm",
             "show": true,
-            "text": "The word has been assembled.\nPress {0:Confirm}",
+            "text": "Great \nnow press the green arrow to {0:Confirm} your word\n",
             "position": {
               "x": 0.5,
               "y": 0.27
