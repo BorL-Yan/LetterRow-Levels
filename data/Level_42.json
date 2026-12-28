@@ -1,6 +1,6 @@
 {
   "level": 42,
-  "id": "4c1f2bb8094056cb92ed770b8df0900a",
+  "id": "2b9b09b10c4755fe846b76b8a3e08920",
   "hard": false,
   "steps": 41,
   "coins": 30,
@@ -11,73 +11,91 @@
     1800
   ],
   "startObjects": 30,
-  "stones": 5,
+  "stones": 0,
   "maxObjects": 0,
   "wordTier": "B2",
   "wordDifficulty": [
-    0.2,
+    0.1,
     0.7
   ],
   "startWords": [
-    "SPRING"
+    "RABBIT"
   ],
   "tutorial": "None",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "70f32440189058f9a6d8ddfe13925183",
+      "id": "5bb31f55472b578583f86c3d1c420b59",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 900,
+            "_points": 600,
             "_text": "Score {0} points"
           }
         },
         {
-          "type": "ExactLengthWordTask",
+          "type": "DoubleLetterWordTask",
           "settings": {
-            "_letters": 5,
-            "_words": 4,
-            "_text": "Make a word of {0} letters",
+            "_words": 2,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
             "_wordsOnScene": 0
           }
         }
       ]
     },
     {
-      "id": "ffe8d91de2f85f9c86bac8e2d43327ab",
+      "id": "eb4215e58e455ab58517dd6b4d8af485",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 900,
+            "_points": 600,
             "_text": "Score {0} points"
           }
         },
         {
-          "type": "DestroyStonesTask",
+          "type": "FindWordsTask",
           "settings": {
-            "_stones": 5,
-            "_text": "Break {0} stones",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
+            "_words": 3,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "monkey rabbit turtle",
+            "_minLength": 3,
+            "_maxLength": 5,
+            "_tutorialWords": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "9548fb12475d5e348b7d1261c0962107",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 600,
+            "_text": "Score {0} points"
           }
         },
         {
-          "type": "MinLengthWordTask",
+          "type": "UseLetterTask",
           "settings": {
-            "_letters": 6,
-            "_words": 2,
-            "_text": "Make a word of {0} letters",
-            "_wordsOnScene": 0
+            "_letter": "B",
+            "_times": 5,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_42.asset"
+  "config": "Assets/Resources/Levels/Level_41.asset"
 }

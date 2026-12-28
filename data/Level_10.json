@@ -1,27 +1,27 @@
 {
   "level": 10,
-  "id": "382083227b24408aa0994ee34c94c73c",
+  "id": "d87652b984964345a33226611b08aa8b",
   "hard": false,
-  "steps": 38,
+  "steps": 34,
   "coins": 30,
-  "threeStarScore": 800,
+  "threeStarScore": 700,
   "stars": [
-    320,
-    600,
-    800
+    280,
+    525,
+    700
   ],
   "startObjects": 30,
   "stones": 0,
   "maxObjects": 0,
   "wordTier": "A1",
   "wordDifficulty": [
-    0.0,
-    0.5
+    0,
+    0.4
   ],
   "startWords": [
-    "RADIO"
+    "HOUSE"
   ],
-  "tutorial": "VowelsWord",
+  "tutorial": "None",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
@@ -32,31 +32,20 @@
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 400,
+            "_points": 350,
             "_text": "Score {0} points"
-          }
-        },
-        {
-          "type": "VowelsWordTask",
-          "settings": {
-            "_words": 3,
-            "_text": "Make a word with at least {0} vowels",
-            "_badge": "{0}V",
-            "_wordsOnScene": 0,
-            "_vowels": 2,
-            "_vowelLetters": "AEIOU"
           }
         }
       ]
     },
     {
-      "id": "6ae8eac7b6e65ac089ae1edf900b6245",
+      "id": "c16d57ae41c8512db9ada6d0ab2b0ebf",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 400,
+            "_points": 350,
             "_text": "Score {0} points"
           }
         },
@@ -67,24 +56,14 @@
             "_text": "Find the words: {1}",
             "_badge": "ABC",
             "_wordsOnScene": 0,
-            "_wordList": "water fire earth",
+            "_wordList": "",
             "_minLength": 3,
             "_maxLength": 5,
             "_tutorialWords": 0
-          }
-        },
-        {
-          "type": "UseLetterTask",
-          "settings": {
-            "_letter": "E",
-            "_times": 5,
-            "_text": "Use letter {0} {1} times",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_10.asset"
+  "config": "Assets/Resources/Levels/Level_09.asset"
 }

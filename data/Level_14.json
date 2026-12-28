@@ -1,8 +1,8 @@
 {
   "level": 14,
-  "id": "5dcb8c291033499badfee906772b7764",
+  "id": "b8724a103bc6466f80c9bbb3c4c9519a",
   "hard": false,
-  "steps": 42,
+  "steps": 43,
   "coins": 30,
   "threeStarScore": 900,
   "stars": [
@@ -15,11 +15,11 @@
   "maxObjects": 0,
   "wordTier": "A2",
   "wordDifficulty": [
-    0.0,
-    0.6
+    0,
+    1
   ],
   "startWords": [
-    "OCEAN"
+    "STAR"
   ],
   "tutorial": "None",
   "tutorialWord": "",
@@ -37,18 +37,22 @@
           }
         },
         {
-          "type": "ExactLengthWordTask",
+          "type": "FindWordsTask",
           "settings": {
-            "_letters": 5,
             "_words": 3,
-            "_text": "Make a word of {0} letters",
-            "_wordsOnScene": 0
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "",
+            "_minLength": 3,
+            "_maxLength": 5,
+            "_tutorialWords": 0
           }
         }
       ]
     },
     {
-      "id": "ab8cfca31ea15c0db89b486da140b527",
+      "id": "4eba5f1c526750398d45b97d3fc299a7",
       "order": "Together",
       "tasks": [
         {
@@ -59,28 +63,26 @@
           }
         },
         {
-          "type": "VowelsWordTask",
-          "settings": {
-            "_words": 3,
-            "_text": "Make a word with at least {0} vowels",
-            "_badge": "{0}V",
-            "_wordsOnScene": 0,
-            "_vowels": 3,
-            "_vowelLetters": "AEIOU"
-          }
-        },
-        {
           "type": "UseLetterTask",
           "settings": {
-            "_letter": "R",
+            "_letter": "N",
             "_times": 6,
             "_text": "Use letter {0} {1} times",
             "_minOnScene": 0,
             "_maxOnScene": 0
           }
+        },
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_14.asset"
+  "config": "Assets/Resources/Levels/Level_13.asset"
 }

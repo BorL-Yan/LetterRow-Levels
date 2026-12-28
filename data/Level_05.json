@@ -1,28 +1,26 @@
 {
   "level": 5,
-  "id": "890e3883843a4c68a8451d35efd9c5d0",
+  "id": "bc3a2927b78441a7a689109b9d358925",
   "hard": false,
-  "steps": 25,
+  "steps": 20,
   "coins": 30,
-  "threeStarScore": 1200,
+  "threeStarScore": 500,
   "stars": [
-    480,
-    900,
-    1200
+    200,
+    375,
+    500
   ],
   "startObjects": 30,
   "stones": 0,
   "maxObjects": 0,
   "wordTier": "A1",
   "wordDifficulty": [
-    0.0,
-    0.1
+    0.5,
+    1
   ],
-  "startWords": [
-    "ALLIGATOR"
-  ],
-  "tutorial": "None",
-  "tutorialWord": "",
+  "startWords": [],
+  "tutorial": "BoosterTap",
+  "tutorialWord": "Flamingo ",
   "subLevelTutorials": [],
   "subLevels": [
     {
@@ -30,22 +28,28 @@
       "order": "Together",
       "tasks": [
         {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 750,
-            "_text": "Score {0} points"
-          }
-        },
-        {
           "type": "UseLetterTask",
           "settings": {
-            "_letter": "A",
+            "_letter": "M",
             "_times": 4,
             "_text": "Use letter {0} {1} times",
             "_minOnScene": 0,
             "_maxOnScene": 0
           }
         },
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 750,
+            "_text": "Score {0} points"
+          }
+        }
+      ]
+    },
+    {
+      "id": "63f16df3f5a44f13ad9286c44f560acd",
+      "order": "Together",
+      "tasks": [
         {
           "type": "FindWordsTask",
           "settings": {
@@ -54,26 +58,20 @@
             "_badge": "ABC",
             "_wordsOnScene": 0,
             "_wordList": "",
-            "_minLength": 6,
+            "_minLength": 4,
             "_maxLength": 8,
             "_tutorialWords": 0
           }
-        }
-      ]
-    },
-    {
-      "id": "5082b434a75546289acd65994808c6a0",
-      "order": "Together",
-      "tasks": [
+        },
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 500,
+            "_points": 450,
             "_text": "Score {0} points"
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_05.asset"
+  "config": "Assets/Resources/Levels/Level_04.asset"
 }

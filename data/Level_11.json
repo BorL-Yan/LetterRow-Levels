@@ -1,6 +1,6 @@
 {
   "level": 11,
-  "id": "069d1bb4b99542dc91910471126b3c01",
+  "id": "382083227b24408aa0994ee34c94c73c",
   "hard": false,
   "steps": 38,
   "coins": 30,
@@ -15,13 +15,13 @@
   "maxObjects": 0,
   "wordTier": "A1",
   "wordDifficulty": [
-    0.1,
-    0.7
+    0,
+    0.5
   ],
   "startWords": [
-    "STONE"
+    "RADIO"
   ],
-  "tutorial": "None",
+  "tutorial": "VowelsWord",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
@@ -37,19 +37,20 @@
           }
         },
         {
-          "type": "UseLetterTask",
+          "type": "VowelsWordTask",
           "settings": {
-            "_letter": "S",
-            "_times": 6,
-            "_text": "Use letter {0} {1} times",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
+            "_words": 3,
+            "_text": "Make a word with at least {0} vowels",
+            "_badge": "{0}V",
+            "_wordsOnScene": 0,
+            "_vowels": 2,
+            "_vowelLetters": "AEIOU"
           }
         }
       ]
     },
     {
-      "id": "559d0f64a3325548b26132d2da72782a",
+      "id": "6ae8eac7b6e65ac089ae1edf900b6245",
       "order": "Together",
       "tasks": [
         {
@@ -60,16 +61,30 @@
           }
         },
         {
-          "type": "MinLengthWordTask",
+          "type": "FindWordsTask",
           "settings": {
-            "_letters": 5,
             "_words": 3,
-            "_text": "Make a word of {0} letters",
-            "_wordsOnScene": 0
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "water fire earth",
+            "_minLength": 3,
+            "_maxLength": 5,
+            "_tutorialWords": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "E",
+            "_times": 5,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_11.asset"
+  "config": "Assets/Resources/Levels/Level_10.asset"
 }

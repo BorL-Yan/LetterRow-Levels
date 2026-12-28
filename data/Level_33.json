@@ -1,92 +1,38 @@
 {
   "level": 33,
-  "id": "51d4d65cc6325f6e81bdc6789efa1dda",
-  "hard": true,
-  "steps": 46,
-  "coins": 50,
-  "threeStarScore": 2250,
+  "id": "4c706006563058d79ab7a581d5b50b1d",
+  "hard": false,
+  "steps": 41,
+  "coins": 30,
+  "threeStarScore": 1600,
   "stars": [
-    900,
-    1688,
-    2250
+    640,
+    1200,
+    1600
   ],
   "startObjects": 30,
   "stones": 5,
   "maxObjects": 0,
   "wordTier": "B1",
   "wordDifficulty": [
-    0.4,
-    1.0
+    0.3,
+    0.8
   ],
   "startWords": [
-    "COFFEE"
+    "ROCKET"
   ],
   "tutorial": "None",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "52bc0437853154968b67b76043aeaa08",
+      "id": "6d11d2e1b89d552b88a6f66b304f1a7d",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 750,
-            "_text": "Score {0} points"
-          }
-        },
-        {
-          "type": "DoubleLetterWordTask",
-          "settings": {
-            "_words": 2,
-            "_text": "Make a word with a double letter",
-            "_badge": "AA",
-            "_wordsOnScene": 0
-          }
-        },
-        {
-          "type": "UseLetterTask",
-          "settings": {
-            "_letter": "E",
-            "_times": 8,
-            "_text": "Use letter {0} {1} times",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
-          }
-        }
-      ]
-    },
-    {
-      "id": "15e7f2135bf0555d94b93d8166129bbd",
-      "order": "Together",
-      "tasks": [
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 750,
-            "_text": "Score {0} points"
-          }
-        },
-        {
-          "type": "ExactLengthWordTask",
-          "settings": {
-            "_letters": 6,
-            "_words": 3,
-            "_text": "Make a word of {0} letters",
-            "_wordsOnScene": 0
-          }
-        }
-      ]
-    },
-    {
-      "id": "6048150863d852afb94e06df3ba86f74",
-      "order": "Together",
-      "tasks": [
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 750,
+            "_points": 800,
             "_text": "Score {0} points"
           }
         },
@@ -98,20 +44,41 @@
             "_minOnScene": 0,
             "_maxOnScene": 0
           }
+        }
+      ]
+    },
+    {
+      "id": "8943ba63bce359b6917a6f12b1495201",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 800,
+            "_text": "Score {0} points"
+          }
         },
         {
-          "type": "VowelsWordTask",
+          "type": "MinLengthWordTask",
           "settings": {
-            "_words": 1,
-            "_text": "Make a word with at least {0} vowels",
-            "_badge": "{0}V",
-            "_wordsOnScene": 0,
-            "_vowels": 4,
-            "_vowelLetters": "AEIOU"
+            "_letters": 6,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        },
+        {
+          "type": "UseLetterTask",
+          "settings": {
+            "_letter": "C",
+            "_times": 5,
+            "_text": "Use letter {0} {1} times",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_33.asset"
+  "config": "Assets/Resources/Levels/Level_32.asset"
 }

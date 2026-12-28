@@ -1,14 +1,14 @@
 {
   "level": 47,
-  "id": "135a2c61c926596483187ca47dbc3586",
-  "hard": true,
-  "steps": 49,
-  "coins": 50,
-  "threeStarScore": 2600,
+  "id": "23a1ba1ebf46542ca2573f5d325fa144",
+  "hard": false,
+  "steps": 43,
+  "coins": 30,
+  "threeStarScore": 1900,
   "stars": [
-    1040,
-    1950,
-    2600
+    760,
+    1425,
+    1900
   ],
   "startObjects": 30,
   "stones": 5,
@@ -16,52 +16,52 @@
   "wordTier": "B2",
   "wordDifficulty": [
     0.3,
-    1.0
+    0.8
   ],
   "startWords": [
-    "PEPPER"
+    "ENERGY"
   ],
   "tutorial": "None",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "6a73384040b55b05aeca4136e4cb9fe3",
+      "id": "9e663d2329305cfb9a8b3286535d0c98",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 650,
+            "_points": 950,
             "_text": "Score {0} points"
           }
         },
         {
-          "type": "DoubleLetterWordTask",
+          "type": "DestroyStonesTask",
           "settings": {
-            "_words": 3,
-            "_text": "Make a word with a double letter",
-            "_badge": "AA",
-            "_wordsOnScene": 0
+            "_stones": 5,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
           }
         }
       ]
     },
     {
-      "id": "5de826d855045543a6ad4949f8f0c4ef",
+      "id": "d567c371da585a888d5c3237075e0df5",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 650,
+            "_points": 950,
             "_text": "Score {0} points"
           }
         },
         {
-          "type": "MinLengthWordTask",
+          "type": "ExactLengthWordTask",
           "settings": {
-            "_letters": 7,
+            "_letters": 6,
             "_words": 2,
             "_text": "Make a word of {0} letters",
             "_wordsOnScene": 0
@@ -70,70 +70,15 @@
         {
           "type": "UseLetterTask",
           "settings": {
-            "_letter": "I",
-            "_times": 7,
+            "_letter": "E",
+            "_times": 9,
             "_text": "Use letter {0} {1} times",
             "_minOnScene": 0,
             "_maxOnScene": 0
           }
         }
       ]
-    },
-    {
-      "id": "90e8c3e9c3be5c3ea1fa5d6fa742f671",
-      "order": "Together",
-      "tasks": [
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 650,
-            "_text": "Score {0} points"
-          }
-        },
-        {
-          "type": "DestroyStonesTask",
-          "settings": {
-            "_stones": 6,
-            "_text": "Break {0} stones",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
-          }
-        },
-        {
-          "type": "ExactLengthWordTask",
-          "settings": {
-            "_letters": 5,
-            "_words": 4,
-            "_text": "Make a word of {0} letters",
-            "_wordsOnScene": 0
-          }
-        }
-      ]
-    },
-    {
-      "id": "5b2309c039245df88d13bf854c31b6f3",
-      "order": "Together",
-      "tasks": [
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 650,
-            "_text": "Score {0} points"
-          }
-        },
-        {
-          "type": "VowelsWordTask",
-          "settings": {
-            "_words": 2,
-            "_text": "Make a word with at least {0} vowels",
-            "_badge": "{0}V",
-            "_wordsOnScene": 0,
-            "_vowels": 4,
-            "_vowelLetters": "AEIOU"
-          }
-        }
-      ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_47.asset"
+  "config": "Assets/Resources/Levels/Level_46.asset"
 }

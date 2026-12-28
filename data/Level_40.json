@@ -1,8 +1,8 @@
 {
   "level": 40,
-  "id": "b3bfda0e9a3e5460ae3624e99a8499cf",
+  "id": "54b6543647de5027ba8aa70b8549fb45",
   "hard": false,
-  "steps": 39,
+  "steps": 43,
   "coins": 30,
   "threeStarScore": 1700,
   "stars": [
@@ -15,31 +15,18 @@
   "maxObjects": 0,
   "wordTier": "B2",
   "wordDifficulty": [
-    0.1,
-    0.6
+    0,
+    0.5
   ],
   "startWords": [
-    "MUSIC"
+    "COMET"
   ],
   "tutorial": "None",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "f4d97a22cfa65a1cbb3c434e9ae82d90",
-      "order": "Together",
-      "tasks": [
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 850,
-            "_text": "Score {0} points"
-          }
-        }
-      ]
-    },
-    {
-      "id": "d862cf9023125a36af4aff8a446492df",
+      "id": "66a33b5eeb06591e987b1cd8899d3e18",
       "order": "Together",
       "tasks": [
         {
@@ -50,28 +37,52 @@
           }
         },
         {
-          "type": "VowelsWordTask",
+          "type": "FindWordsTask",
           "settings": {
-            "_words": 4,
-            "_text": "Make a word with at least {0} vowels",
-            "_badge": "{0}V",
+            "_words": 3,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
             "_wordsOnScene": 0,
-            "_vowels": 3,
-            "_vowelLetters": "AEIOU"
+            "_wordList": "planet comet rocket",
+            "_minLength": 3,
+            "_maxLength": 5,
+            "_tutorialWords": 0
           }
         },
         {
           "type": "UseLetterTask",
           "settings": {
-            "_letter": "U",
-            "_times": 5,
+            "_letter": "T",
+            "_times": 6,
             "_text": "Use letter {0} {1} times",
             "_minOnScene": 0,
             "_maxOnScene": 0
           }
         }
       ]
+    },
+    {
+      "id": "dc4fe69856735b8b9939cfa3446f3f94",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 850,
+            "_text": "Score {0} points"
+          }
+        },
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 5,
+            "_words": 4,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        }
+      ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_40.asset"
+  "config": "Assets/Resources/Levels/Level_39.asset"
 }

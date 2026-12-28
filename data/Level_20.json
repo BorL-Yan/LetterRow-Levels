@@ -1,79 +1,115 @@
 {
   "level": 20,
-  "id": "38d542fcbbdc5fa9b2e944745122620e",
-  "hard": false,
-  "steps": 41,
-  "coins": 30,
-  "threeStarScore": 1300,
+  "id": "94af2158479b58739780e3eb1120432a",
+  "hard": true,
+  "steps": 43,
+  "coins": 50,
+  "threeStarScore": 1800,
   "stars": [
-    520,
-    975,
-    1300
+    720,
+    1350,
+    1800
   ],
   "startObjects": 30,
-  "stones": 0,
+  "stones": 4,
   "maxObjects": 0,
   "wordTier": "A2",
   "wordDifficulty": [
-    0.2,
-    0.7
+    0.3,
+    0.9
   ],
   "startWords": [
-    "LEMON"
+    "PLANET"
   ],
   "tutorial": "None",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "8b7e72a10f79571ab57321938d26a497",
+      "id": "0868b9c94a6d5ad892005266cf4c59bd",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 650,
+            "_points": 600,
             "_text": "Score {0} points"
           }
         },
         {
-          "type": "FindWordsTask",
+          "type": "ExactLengthWordTask",
           "settings": {
+            "_letters": 5,
             "_words": 3,
-            "_text": "Find the words: {1}",
-            "_badge": "ABC",
-            "_wordsOnScene": 0,
-            "_wordList": "apple lemon orange",
-            "_minLength": 3,
-            "_maxLength": 5,
-            "_tutorialWords": 0
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
           }
         }
       ]
     },
     {
-      "id": "14d9c37d2c545b22840fbc37d03d6f71",
+      "id": "7f6eb067f9c85036b00d68398d74e7b7",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 650,
+            "_points": 600,
             "_text": "Score {0} points"
+          }
+        },
+        {
+          "type": "DoubleLetterWordTask",
+          "settings": {
+            "_words": 1,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
+            "_wordsOnScene": 0
           }
         },
         {
           "type": "UseLetterTask",
           "settings": {
-            "_letter": "A",
-            "_times": 8,
+            "_letter": "O",
+            "_times": 7,
             "_text": "Use letter {0} {1} times",
             "_minOnScene": 0,
             "_maxOnScene": 0
           }
         }
       ]
+    },
+    {
+      "id": "59b48b7fb05d55f89acb8f47dd00ba43",
+      "order": "Together",
+      "tasks": [
+        {
+          "type": "ScorePointsTask",
+          "settings": {
+            "_points": 600,
+            "_text": "Score {0} points"
+          }
+        },
+        {
+          "type": "DestroyStonesTask",
+          "settings": {
+            "_stones": 4,
+            "_text": "Break {0} stones",
+            "_minOnScene": 0,
+            "_maxOnScene": 0
+          }
+        },
+        {
+          "type": "MinLengthWordTask",
+          "settings": {
+            "_letters": 6,
+            "_words": 2,
+            "_text": "Make a word of {0} letters",
+            "_wordsOnScene": 0
+          }
+        }
+      ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_20.asset"
+  "config": "Assets/Resources/Levels/Level_19.asset"
 }

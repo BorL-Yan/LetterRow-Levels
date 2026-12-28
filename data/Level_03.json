@@ -1,75 +1,40 @@
 {
   "level": 3,
-  "id": "768356ccd572404890b0573e51179835",
+  "id": "d0e02dd82aa74b1b8cfe28a9db556f84",
   "hard": false,
-  "steps": 30,
+  "steps": 13,
   "coins": 30,
-  "threeStarScore": 500,
+  "threeStarScore": 35,
   "stars": [
-    200,
-    375,
-    500
+    220,
+    412,
+    550
   ],
   "startObjects": 30,
   "stones": 0,
   "maxObjects": 0,
   "wordTier": "A1",
   "wordDifficulty": [
-    0.0,
-    0.1
+    0.1,
+    0.3
   ],
-  "startWords": [
-    "FIRST"
-  ],
-  "tutorial": "BoosterTap",
+  "startWords": [],
+  "tutorial": "None",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "fca9dc10e31543fd8870d384f1916b19",
-      "order": "Together",
-      "tasks": [
-        {
-          "type": "UseLetterTask",
-          "settings": {
-            "_letter": "A",
-            "_times": 5,
-            "_text": "Use letter {0} {1} times",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
-          }
-        },
-        {
-          "type": "ScorePointsTask",
-          "settings": {
-            "_points": 350,
-            "_text": "Score {0} points"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6d109fb778914e9a87ae0549dc219f1b",
+      "id": "",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 300,
+            "_points": 25,
             "_text": "Score {0} points"
-          }
-        },
-        {
-          "type": "MinLengthWordTask",
-          "settings": {
-            "_letters": 5,
-            "_words": 1,
-            "_text": "Make a word of {0} letters",
-            "_wordsOnScene": 0
           }
         }
       ]
     }
-  ],
-  "config": "Assets/Resources/Levels/Level_03.asset"
+  ]
 }

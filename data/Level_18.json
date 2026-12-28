@@ -1,84 +1,78 @@
 {
   "level": 18,
-  "id": "68d8c6d789625bca9b4ca8a38ca3f720",
+  "id": "e769f28e37025dcfab2fcbe9ab28eaae",
   "hard": false,
-  "steps": 41,
+  "steps": 38,
   "coins": 30,
-  "threeStarScore": 1300,
+  "threeStarScore": 1200,
   "stars": [
-    520,
-    975,
-    1300
+    480,
+    900,
+    1200
   ],
   "startObjects": 30,
-  "stones": 3,
+  "stones": 0,
   "maxObjects": 0,
   "wordTier": "A2",
   "wordDifficulty": [
-    0.1,
-    0.6
+    0,
+    0.5
   ],
   "startWords": [
-    "LIGHT"
+    "APPLE"
   ],
-  "tutorial": "None",
+  "tutorial": "DoubleLetterWord",
   "tutorialWord": "",
   "subLevelTutorials": [],
   "subLevels": [
     {
-      "id": "0a14a9d95b0c517e8fcb5dce20a0392d",
+      "id": "5c389fb7fa805297997111d349f0958e",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 650,
+            "_points": 600,
             "_text": "Score {0} points"
           }
         },
         {
-          "type": "DestroyStonesTask",
+          "type": "DoubleLetterWordTask",
           "settings": {
-            "_stones": 3,
-            "_text": "Break {0} stones",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
-          }
-        },
-        {
-          "type": "UseLetterTask",
-          "settings": {
-            "_letter": "L",
-            "_times": 5,
-            "_text": "Use letter {0} {1} times",
-            "_minOnScene": 0,
-            "_maxOnScene": 0
+            "_words": 1,
+            "_text": "Make a word with a double letter",
+            "_badge": "AA",
+            "_wordsOnScene": 0
           }
         }
       ]
     },
     {
-      "id": "2c702f1d0559508fbd340c3ae9c7a2e9",
+      "id": "74e441cf7623574e9d4cae58ea2205a0",
       "order": "Together",
       "tasks": [
         {
           "type": "ScorePointsTask",
           "settings": {
-            "_points": 650,
+            "_points": 600,
             "_text": "Score {0} points"
           }
         },
         {
-          "type": "MinLengthWordTask",
+          "type": "FindWordsTask",
           "settings": {
-            "_letters": 5,
-            "_words": 3,
-            "_text": "Make a word of {0} letters",
-            "_wordsOnScene": 0
+            "_words": 4,
+            "_text": "Find the words: {1}",
+            "_badge": "ABC",
+            "_wordsOnScene": 0,
+            "_wordList": "",
+            "_minLength": 4,
+            "_maxLength": 6,
+            "_tutorialWords": 0
           }
         }
       ]
     }
   ],
-  "config": "Assets/Resources/Levels/Level_18.asset"
+  "config": "Assets/Resources/Levels/Level_17.asset"
 }
