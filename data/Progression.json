@@ -30,7 +30,7 @@
     },
     {
       "feature": "BoosterMagnet",
-      "level": 11,
+      "level": 15,
       "title": "Magnet Booster",
       "tutorial": "BoosterTap",
       "showOnMap": true
@@ -44,7 +44,7 @@
     },
     {
       "feature": "Merge",
-      "level": 15,
+      "level": 22,
       "title": "Ball Merge",
       "tutorial": "Merge",
       "showOnMap": true
@@ -86,14 +86,14 @@
     },
     {
       "feature": "HeroUpgrades",
-      "level": 44,
+      "level": 45,
       "title": "Hero Upgrades",
       "tutorial": "None",
       "showOnMap": true
     },
     {
       "feature": "Shop",
-      "level": 44,
+      "level": 46,
       "title": "Shop",
       "tutorial": "None",
       "showOnMap": true
