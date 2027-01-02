@@ -15,8 +15,8 @@
   "maxObjects": 0,
   "wordTier": "A2",
   "wordDifficulty": [
-    0,
-    1
+    0.0,
+    1.0
   ],
   "startWords": [
     "STAR"

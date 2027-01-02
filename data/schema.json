@@ -68,7 +68,7 @@
           "name": "_badge",
           "label": "Badge",
           "kind": "string",
-          "tooltip": "Знак на плитке и карточке (крупно, коротко). Те же подстановки {0}, {1}, {2}."
+          "tooltip": "Знак на плитке и карточке (крупно, коротко). Те же подстановки {0}, {1}, {2}. У «N гласных» и «Найти слова» на иконке вместо него число."
         },
         {
           "name": "_wordsOnScene",
@@ -151,7 +151,7 @@
           "name": "_badge",
           "label": "Badge",
           "kind": "string",
-          "tooltip": "Знак на плитке и карточке (крупно, коротко). Те же подстановки {0}, {1}, {2}."
+          "tooltip": "Знак на плитке и карточке (крупно, коротко). Те же подстановки {0}, {1}, {2}. У «N гласных» и «Найти слова» на иконке вместо него число."
         },
         {
           "name": "_wordsOnScene",
@@ -259,7 +259,7 @@
           "name": "_badge",
           "label": "Badge",
           "kind": "string",
-          "tooltip": "Знак на плитке и карточке (крупно, коротко). Те же подстановки {0}, {1}, {2}."
+          "tooltip": "Знак на плитке и карточке (крупно, коротко). Те же подстановки {0}, {1}, {2}. У «N гласных» и «Найти слова» на иконке вместо него число."
         },
         {
           "name": "_wordsOnScene",
@@ -313,7 +313,7 @@
           "name": "_badge",
           "label": "Badge",
           "kind": "string",
-          "tooltip": "Знак на плитке и карточке (крупно, коротко). Те же подстановки {0}, {1}, {2}."
+          "tooltip": "Знак на плитке и карточке (крупно, коротко). Те же подстановки {0}, {1}, {2}. У «N гласных» и «Найти слова» на иконке вместо него число."
         },
         {
           "name": "_wordsOnScene",
@@ -432,7 +432,7 @@
           "name": "_badge",
           "label": "Badge",
           "kind": "string",
-          "tooltip": "Знак на плитке и карточке (крупно, коротко). Те же подстановки {0}, {1}, {2}."
+          "tooltip": "Знак на плитке и карточке (крупно, коротко). Те же подстановки {0}, {1}, {2}. У «N гласных» и «Найти слова» на иконке вместо него число."
         },
         {
           "name": "_wordsOnScene",
@@ -486,7 +486,8 @@
     "MinLengthWord",
     "HashBall",
     "ExclamationHelper",
-    "HashHelper"
+    "HashHelper",
+    "ScorePoints"
   ],
   "tutorialInfo": [
     {
@@ -598,6 +599,11 @@
       "name": "HashHelper",
       "title": "Кнопка вызова #",
       "hint": "Палец нажимает помощника «вызов #», появляется шар #, дальше — слово с ним (# первым). Нужна активная кнопка «#» (Player Helper Settings)."
+    },
+    {
+      "name": "ScorePoints",
+      "title": "Задание «Набрать очки»",
+      "hint": "Показывает задание «Набрать очки», затем игрок сам собирает любое слово (подсказка вверху). После Confirm игра на мгновение встаёт на набранных очках и показывает, как они идут в задание. Для уровня с заданием «Набрать очки»."
     }
   ],
   "starShares": [
@@ -767,21 +773,69 @@
       },
       {
         "id": 1,
-        "name": "UI Back",
+        "name": "Score Back",
         "pocket": "UI",
         "color": "#112E33FF"
       },
       {
-        "id": 3,
-        "name": "UI Panel Back",
+        "id": 113,
+        "name": "Score Back Up",
         "pocket": "UI",
-        "color": "#FFF4DFFF"
+        "color": "#0D2226FF"
       },
       {
-        "id": 5,
-        "name": "UI Text",
+        "id": 114,
+        "name": "Score Back Down",
         "pocket": "UI",
-        "color": "#253E42FF"
+        "color": "#18454CFF"
+      },
+      {
+        "id": 116,
+        "name": "Hole Text",
+        "pocket": "UI",
+        "color": "#F1F4ECFF"
+      },
+      {
+        "id": 115,
+        "name": "Moves Back",
+        "pocket": "UI",
+        "color": "#112E33FF"
+      },
+      {
+        "id": 111,
+        "name": "Moves Back Up",
+        "pocket": "UI",
+        "color": "#0D2226FF"
+      },
+      {
+        "id": 112,
+        "name": "Moves Back Down",
+        "pocket": "UI",
+        "color": "#18454CFF"
+      },
+      {
+        "id": 117,
+        "name": "Front Text",
+        "pocket": "UI",
+        "color": "#F1F4ECFF"
+      },
+      {
+        "id": 3,
+        "name": "Panel",
+        "pocket": "UI",
+        "color": "#153940FF"
+      },
+      {
+        "id": 118,
+        "name": "Panel Down",
+        "pocket": "UI",
+        "color": "#112E33FF"
+      },
+      {
+        "id": 119,
+        "name": "Panel Shadow",
+        "pocket": "UI",
+        "color": "#01040480"
       },
       {
         "id": 16,
@@ -793,19 +847,7 @@
         "id": 62,
         "name": "Censel",
         "pocket": "UI",
-        "color": "#C2492CFF"
-      },
-      {
-        "id": 18,
-        "name": "Task Text",
-        "pocket": "UI",
-        "color": "#97E0DCFF"
-      },
-      {
-        "id": 7,
-        "name": "Score Text",
-        "pocket": "UI",
-        "color": "#FEFEFEFF"
+        "color": "#C2392CFF"
       },
       {
         "id": 12,
@@ -830,6 +872,18 @@
         "name": "Score Progress",
         "pocket": "Score",
         "color": "#F5AE45FF"
+      },
+      {
+        "id": 127,
+        "name": "Back",
+        "pocket": "Score",
+        "color": "#FFFCE8FF"
+      },
+      {
+        "id": 126,
+        "name": "Score Progress Back",
+        "pocket": "Score",
+        "color": "#C26F40FF"
       },
       {
         "id": 11,
@@ -919,13 +973,13 @@
         "id": 105,
         "name": "Stone Text",
         "pocket": "Ball",
-        "color": "#77392AFF"
+        "color": "#253E42FF"
       },
       {
         "id": 106,
         "name": "Stone Text Out",
         "pocket": "Ball",
-        "color": "#FDF3DFFF"
+        "color": "#FFFFFFFF"
       },
       {
         "id": 26,
@@ -1021,7 +1075,7 @@
         "id": 39,
         "name": "Upgrade - Open",
         "pocket": "Upgrade",
-        "color": "#FFD833FF"
+        "color": "#475197FF"
       },
       {
         "id": 40,
@@ -1067,9 +1121,15 @@
       },
       {
         "id": 50,
-        "name": "Play Button Back",
+        "name": "Back",
         "pocket": "Play Button",
-        "color": "#F4F1DEFF"
+        "color": "#FFFCE8FF"
+      },
+      {
+        "id": 157,
+        "name": "Back Down",
+        "pocket": "Play Button",
+        "color": "#53D496FF"
       },
       {
         "id": 51,
@@ -1078,46 +1138,52 @@
         "color": "#32968CFF"
       },
       {
-        "id": 52,
-        "name": "Play Button Text Outline",
-        "pocket": "Play Button",
-        "color": "#32968CFF"
-      },
-      {
         "id": 53,
-        "name": "Booter Back ",
+        "name": "Back ",
         "pocket": "Booster",
-        "color": "#FFFFFFFF"
+        "color": "#FFFCE8FF"
       },
       {
         "id": 54,
-        "name": "Booter Back Outline",
+        "name": "Back Down",
         "pocket": "Booster",
-        "color": "#DB6537FF"
+        "color": "#807E74FF"
       },
       {
-        "id": 56,
-        "name": "Booster +",
+        "id": 156,
+        "name": "+ Text",
         "pocket": "Booster",
         "color": "#FFFFFFFF"
       },
       {
-        "id": 57,
-        "name": "Booster + Back",
+        "id": 56,
+        "name": "+ Back",
         "pocket": "Booster",
-        "color": "#C24A2DFF"
+        "color": "#53D496FF"
+      },
+      {
+        "id": 57,
+        "name": "+ Down",
+        "pocket": "Booster",
+        "color": "#20965CFF"
       },
       {
         "id": 58,
-        "name": "Booster Text",
+        "name": "Text",
         "pocket": "Booster",
         "color": "#FFFFFFFF"
       },
       {
         "id": 59,
-        "name": "Booster Text Back",
+        "name": "Text Back",
         "pocket": "Booster",
-        "color": "#20965CFF"
+        "color": "#153940FF"
+      },
+      {
+        "id": 155,
+        "name": "Text Down",
+        "pocket": "Booster",
+        "color": "#0D2226FF"
       },
       {
         "id": 72,
@@ -1135,7 +1201,7 @@
         "id": 68,
         "name": "Back icon",
         "pocket": "Bonus Reworw Cell",
-        "color": "#F4F1DEFF"
+        "color": "#FFFCE8FF"
       },
       {
         "id": 69,
@@ -1195,13 +1261,13 @@
         "id": 81,
         "name": "Score Back",
         "pocket": "Ball Score",
-        "color": "#101D23FF"
+        "color": "#112E33FF"
       },
       {
         "id": 82,
         "name": "Score Back Outline",
         "pocket": "Ball Score",
-        "color": "#ECD7A6FF"
+        "color": "#FEE6BAFF"
       },
       {
         "id": 88,
@@ -1225,7 +1291,7 @@
         "id": 91,
         "name": "Multi Light Rim",
         "pocket": "Multiplier Text",
-        "color": "#FF4A45FF"
+        "color": "#DB3937FF"
       },
       {
         "id": 92,
@@ -1300,6 +1366,54 @@
         "color": "#38A093FF"
       },
       {
+        "id": 147,
+        "name": "Button Down",
+        "pocket": "Settings",
+        "color": "#2A776EFF"
+      },
+      {
+        "id": 143,
+        "name": "Close",
+        "pocket": "Settings",
+        "color": "#E35252FF"
+      },
+      {
+        "id": 146,
+        "name": "Close Down",
+        "pocket": "Settings",
+        "color": "#C2392CFF"
+      },
+      {
+        "id": 145,
+        "name": "Close Icon",
+        "pocket": "Settings",
+        "color": "#FFF4DFFF"
+      },
+      {
+        "id": 144,
+        "name": "Text",
+        "pocket": "Settings",
+        "color": "#FFF4DFFF"
+      },
+      {
+        "id": 194,
+        "name": "Hole ",
+        "pocket": "Settings",
+        "color": "#4C241BFF"
+      },
+      {
+        "id": 195,
+        "name": "Hole Up",
+        "pocket": "Settings",
+        "color": "#3A1B15FF"
+      },
+      {
+        "id": 196,
+        "name": "Hole Down",
+        "pocket": "Settings",
+        "color": "#D4654BFF"
+      },
+      {
         "id": 107,
         "name": "Face",
         "pocket": "Ball Value",
@@ -1322,6 +1436,408 @@
         "name": "Inner",
         "pocket": "Ball Value",
         "color": "#FFE2BCFF"
+      },
+      {
+        "id": 120,
+        "name": "Panel",
+        "pocket": "Button",
+        "color": "#FFFCE8FF"
+      },
+      {
+        "id": 122,
+        "name": "Down",
+        "pocket": "Button",
+        "color": "#807E74FF"
+      },
+      {
+        "id": 123,
+        "name": "Shadow",
+        "pocket": "Button",
+        "color": "#01040480"
+      },
+      {
+        "id": 124,
+        "name": "Icon",
+        "pocket": "Button",
+        "color": "#253E42FF"
+      },
+      {
+        "id": 148,
+        "name": "Confurm",
+        "pocket": "Button",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 125,
+        "name": "Moves Text",
+        "pocket": "Text",
+        "color": "#F1F4ECFF"
+      },
+      {
+        "id": 128,
+        "name": "Level Text",
+        "pocket": "Text",
+        "color": "#253E42FF"
+      },
+      {
+        "id": 138,
+        "name": "Task Text",
+        "pocket": "Task",
+        "color": "#FFFCE8FF"
+      },
+      {
+        "id": 137,
+        "name": "Task Score",
+        "pocket": "Task",
+        "color": "#FFF4DFFF"
+      },
+      {
+        "id": 139,
+        "name": "Task Text Outline",
+        "pocket": "Task",
+        "color": "#DE3E18FF"
+      },
+      {
+        "id": 129,
+        "name": "Progress Back",
+        "pocket": "Task",
+        "color": "#FFF4DFFF"
+      },
+      {
+        "id": 153,
+        "name": "Progress Back Down",
+        "pocket": "Task",
+        "color": "#281B1BFF"
+      },
+      {
+        "id": 130,
+        "name": "Progress fill",
+        "pocket": "Task",
+        "color": "#EC3320FF"
+      },
+      {
+        "id": 131,
+        "name": "Panel",
+        "pocket": "Task",
+        "color": "#FFFCE8FF"
+      },
+      {
+        "id": 132,
+        "name": "Panel up",
+        "pocket": "Task",
+        "color": "#800000FF"
+      },
+      {
+        "id": 133,
+        "name": "Panel text",
+        "pocket": "Task",
+        "color": "#FBF5E6FF"
+      },
+      {
+        "id": 134,
+        "name": "Shadow",
+        "pocket": "Task",
+        "color": "#01040480"
+      },
+      {
+        "id": 135,
+        "name": "Panel Down",
+        "pocket": "Task",
+        "color": "#800000FF"
+      },
+      {
+        "id": 136,
+        "name": "Selected",
+        "pocket": "Task",
+        "color": "#FF6B6BFF"
+      },
+      {
+        "id": 140,
+        "name": "Text",
+        "pocket": "Conform",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 141,
+        "name": "No",
+        "pocket": "Conform",
+        "color": "#5CB288FF"
+      },
+      {
+        "id": 142,
+        "name": "Yes",
+        "pocket": "Conform",
+        "color": "#C2392CFF"
+      },
+      {
+        "id": 149,
+        "name": "Confirm",
+        "pocket": "World Controll",
+        "color": "#5CB288FF"
+      },
+      {
+        "id": 150,
+        "name": "Clera",
+        "pocket": "World Controll",
+        "color": "#C2392CFF"
+      },
+      {
+        "id": 151,
+        "name": "Confirm Effect",
+        "pocket": "World Controll",
+        "color": "#FEFCE8FF"
+      },
+      {
+        "id": 158,
+        "name": "Text",
+        "pocket": "Level Node",
+        "color": "#253E42FF"
+      },
+      {
+        "id": 159,
+        "name": "Back",
+        "pocket": "Level Node",
+        "color": "#FFFCE8FF"
+      },
+      {
+        "id": 160,
+        "name": "Back Down",
+        "pocket": "Level Node",
+        "color": "#807E74FF"
+      },
+      {
+        "id": 161,
+        "name": "Lock",
+        "pocket": "Level Node",
+        "color": "#253E42FF"
+      },
+      {
+        "id": 162,
+        "name": "Hard",
+        "pocket": "Level Node",
+        "color": "#2B2654FF"
+      },
+      {
+        "id": 163,
+        "name": "Hard-Back",
+        "pocket": "Level Node",
+        "color": "#FFFCE8FF"
+      },
+      {
+        "id": 164,
+        "name": "Hard Back",
+        "pocket": "Level Node",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 165,
+        "name": "Back",
+        "pocket": "Base Panel",
+        "color": "#FEE3B8FF"
+      },
+      {
+        "id": 166,
+        "name": "Back down",
+        "pocket": "Base Panel",
+        "color": "#80725CFF"
+      },
+      {
+        "id": 167,
+        "name": "Panel back",
+        "pocket": "Level Lose",
+        "color": "#DB6738FF"
+      },
+      {
+        "id": 168,
+        "name": "Panel down",
+        "pocket": "Level Lose",
+        "color": "#8F4325FF"
+      },
+      {
+        "id": 169,
+        "name": "Panel text",
+        "pocket": "Level Lose",
+        "color": "#F1F4ECFF"
+      },
+      {
+        "id": 170,
+        "name": "Button back",
+        "pocket": "Level Lose",
+        "color": "#DB6738FF"
+      },
+      {
+        "id": 171,
+        "name": "Button back down",
+        "pocket": "Level Lose",
+        "color": "#8F4325FF"
+      },
+      {
+        "id": 173,
+        "name": "Panel back",
+        "pocket": "Level Win",
+        "color": "#33978CFF"
+      },
+      {
+        "id": 174,
+        "name": "Panel down",
+        "pocket": "Level Win",
+        "color": "#194A45FF"
+      },
+      {
+        "id": 175,
+        "name": "Panel text",
+        "pocket": "Level Win",
+        "color": "#F1F4ECFF"
+      },
+      {
+        "id": 176,
+        "name": "Coin panel back",
+        "pocket": "Level Win",
+        "color": "#843F2FFF"
+      },
+      {
+        "id": 177,
+        "name": "Coin panel back up",
+        "pocket": "Level Win",
+        "color": "#55281FFF"
+      },
+      {
+        "id": 178,
+        "name": "Coin panel back down",
+        "pocket": "Level Win",
+        "color": "#D4654BFF"
+      },
+      {
+        "id": 179,
+        "name": "Coin panel back text",
+        "pocket": "Level Win",
+        "color": "#FFD833FF"
+      },
+      {
+        "id": 180,
+        "name": "Hole ",
+        "pocket": "Confirm Window",
+        "color": "#843F2FFF"
+      },
+      {
+        "id": 181,
+        "name": "Hole up",
+        "pocket": "Confirm Window",
+        "color": "#55281FFF"
+      },
+      {
+        "id": 182,
+        "name": "Hole down",
+        "pocket": "Confirm Window",
+        "color": "#D4654BFF"
+      },
+      {
+        "id": 183,
+        "name": "Hole text",
+        "pocket": "Confirm Window",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 197,
+        "name": "Title back",
+        "pocket": "Add Healt",
+        "color": "#DB6738FF"
+      },
+      {
+        "id": 198,
+        "name": "Title down",
+        "pocket": "Add Healt",
+        "color": "#8F4325FF"
+      },
+      {
+        "id": 199,
+        "name": "Slide",
+        "pocket": "Add Healt",
+        "color": "#DB6738FF"
+      },
+      {
+        "id": 200,
+        "name": "Slide back",
+        "pocket": "Add Healt",
+        "color": "#4C241BFF"
+      },
+      {
+        "id": 201,
+        "name": "Slide outline",
+        "pocket": "Add Healt",
+        "color": "#DB6738FF"
+      },
+      {
+        "id": 202,
+        "name": "Button",
+        "pocket": "Add Healt",
+        "color": "#DB6738FF"
+      },
+      {
+        "id": 203,
+        "name": "Button down",
+        "pocket": "Add Healt",
+        "color": "#8F4325FF"
+      },
+      {
+        "id": 204,
+        "name": "Hole ",
+        "pocket": "Add Healt",
+        "color": "#4C241BFF"
+      },
+      {
+        "id": 205,
+        "name": "Hole up ",
+        "pocket": "Add Healt",
+        "color": "#3A1B15FF"
+      },
+      {
+        "id": 206,
+        "name": "Hole down",
+        "pocket": "Add Healt",
+        "color": "#D4654BFF"
+      },
+      {
+        "id": 207,
+        "name": "Hole",
+        "pocket": "Bonus Revard Card",
+        "color": "#843F2FFF"
+      },
+      {
+        "id": 208,
+        "name": "Hole Up",
+        "pocket": "Bonus Revard Card",
+        "color": "#55281FFF"
+      },
+      {
+        "id": 209,
+        "name": "Hole Down",
+        "pocket": "Bonus Revard Card",
+        "color": "#D4654BFF"
+      },
+      {
+        "id": 210,
+        "name": "Text",
+        "pocket": "Bonus Revard Card",
+        "color": "#FFFFFFFF"
+      },
+      {
+        "id": 211,
+        "name": "Button",
+        "pocket": "Bonus Revard Card",
+        "color": "#112E33FF"
+      },
+      {
+        "id": 212,
+        "name": "Button Down",
+        "pocket": "Bonus Revard Card",
+        "color": "#0D2226FF"
+      },
+      {
+        "id": 213,
+        "name": "Buton Icon ?",
+        "pocket": "Bonus Revard Card",
+        "color": "#33978CFF"
       }
     ],
     "textColor": "#FFF4DFFF",
@@ -1804,6 +2320,31 @@
           {
             "step": "Confirm",
             "title": "Слово в ряду — нажать Confirm"
+          }
+        ]
+      },
+      {
+        "tutorial": "ScorePoints",
+        "stages": [
+          {
+            "step": "TaskTile",
+            "title": "Подсвечена плитка задания — нажать, открыть подробности"
+          },
+          {
+            "step": "TaskClose",
+            "title": "Подробности задания открыты — нажать, закрыть"
+          },
+          {
+            "step": "FreeWord",
+            "title": "Игра свободна — игрок сам собирает любое слово и жмёт Confirm"
+          },
+          {
+            "step": "ScoreToTask",
+            "title": "Игра стоит на набранных очках, затем они летят в задание ({0} — очки)"
+          },
+          {
+            "step": "TaskProgress",
+            "title": "Очки прилетели — задание продвинулось ({0} — счёт задания)"
           }
         ]
       }

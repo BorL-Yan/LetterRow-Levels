@@ -16,7 +16,7 @@
   "wordTier": "B2",
   "wordDifficulty": [
     0.3,
-    1
+    1.0
   ],
   "startWords": [
     "PEPPER"

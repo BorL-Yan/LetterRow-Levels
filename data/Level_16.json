@@ -16,7 +16,7 @@
   "wordTier": "B1",
   "wordDifficulty": [
     0.8,
-    1
+    1.0
   ],
   "startWords": [
     "STAR"

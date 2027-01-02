@@ -16,7 +16,7 @@
   "wordTier": "B1",
   "wordDifficulty": [
     0.4,
-    1
+    1.0
   ],
   "startWords": [
     "COFFEE"

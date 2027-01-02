@@ -244,7 +244,6 @@ const I18N = {
     "Без Unity · сохраняется на этом устройстве": "No Unity · saved on this device",
     "Unity не отвечает — правки сохранятся, когда он вернётся": "Unity is not responding — edits will be saved when it is back",
     "Unity в фоне — правки пишутся в файлы, в ассеты попадут, когда окно Unity станет активным": "Unity is in the background — edits go to files and reach the assets when the Unity window is active",
-    "Unity · Play Mode (префабы обновятся после выхода)": "Unity · Play Mode (prefabs update after exit)",
     "Сначала разберите конфликт или ошибку сохранения": "Resolve the conflict or save error first",
     "Переставляю уровни…": "Reordering levels…", "Unity переименовывает уровни…": "Unity is renaming levels…",
     "Unity в фоне — сделайте окно Unity активным и повторите": "Unity is in the background — activate the Unity window and retry",
@@ -268,7 +267,7 @@ const I18N = {
     "+ Задание": "+ Task", "Удалить подуровень": "Delete sub-level", "Нет заданий": "No tasks",
     "Уровень изменён в Unity, пока здесь были правки.": "The level was changed in Unity while you were editing here.",
     "Взять из Unity": "Take from Unity", "Перезаписать моими": "Overwrite with mine", "Тип уровня": "Level type",
-    "Ходов": "Moves", "Монет за победу": "Coins for a win", "в игру пока не идёт": "not used in the game yet", "Звёзды": "Stars",
+    "Ходов": "Moves", "Монет за победу": "Coins for a win", "30 — обычный, 50 — сложный": "30 — normal, 50 — hard", "Звёзды": "Stars",
     "Очки на 3 звезды": "Points for 3 stars", "это же полная полоса очков": "also the full score bar", "Объекты на сцене": "Objects on scene",
     "Объектов на старте": "Objects at start", "шары + камни": "balls + stones", "Из них камней": "Of them stones",
     "Лимит объектов": "Object limit", "0 — без лимита": "0 — no limit", "Слова": "Words", "Сложность (A1–B2)": "Difficulty (A1–B2)",
@@ -282,7 +281,6 @@ const I18N = {
     "Слово, которое игрок собирает в обучении. Пусто — подбирается само из шаров сцены.": "The word the player builds in the tutorial. Empty — picked automatically from the scene balls.",
     "сложный уровень": "hard level", "открытие способности": "ability unlock", "бонусный уровень": "bonus level",
     "⠿ — перетащить": "⠿ — drag", "⧉ — задание-ассет": "⧉ — task asset",
-    "Unity в Play Mode: ассеты меняются сразу, префабы — после выхода из Play Mode.": "Unity is in Play Mode: assets change at once, prefabs after leaving Play Mode.",
     "Открытия, бонусные уровни или тексты обучений изменены в Unity, пока здесь были правки.": "Unlocks, bonus levels or tutorial texts were changed in Unity while you were editing here.",
     "Тип": "Type", "Подур.": "Subs", "Задачи": "Tasks", "Ходы": "Moves", "Объекты": "Objects", "Статус": "Status",
     "Нет уровней под фильтр": "No levels match the filter", "Уровней нет — нажмите «+ Уровень»": "No levels — press “+ Level”",
@@ -317,7 +315,7 @@ const I18N = {
     "GitHub отдал дерево не целиком": "GitHub returned an incomplete tree",
     "Сначала разберите конфликты — что оставить, здесь или на GitHub": "Resolve the conflicts first — what to keep, here or on GitHub",
     "нет подуровней": "no sub-levels", "на этом устройстве": "on this device",
-    "ассет и префаб уровня сделает Unity после «Получить»": "Unity will create the level asset and prefab after “Pull”",
+    "ассет уровня сделает Unity после «Получить»": "Unity will create the level asset after “Pull”",
     "нет такого адреса": "no such address",
     "GitHub не настроен — «Настройки»: владелец, репозиторий, токен": "GitHub is not set up — “Settings”: owner, repository, token",
     "на GitHub нового нет": "nothing new on GitHub", "взять нечего": "nothing to take",
@@ -422,8 +420,7 @@ const I18N = {
     [/^После уровня (\d+) уже есть бонусный уровень$/, (m) => `Level ${m[1]} already has a bonus level after it`],
     [/^Бонусный уровень — после уровня (\d+)\. Перетащите его ⠿ на нужное место\.$/, (m) => `Bonus level — after level ${m[1]}. Drag it ⠿ to the right place.`],
     [/^Убрать бонусный уровень после уровня (\d+)\?$/, (m) => `Remove the bonus level after level ${m[1]}?`],
-    [/^Удалить подуровень (\d+)\? В префабе он удалится вместе с цепью и доской \(Unity спросит ещё раз\)\.$/,
-      (m) => `Delete sub-level ${m[1]}? In the prefab it is removed with its chain and board (Unity will ask again).`],
+    [/^Удалить подуровень (\d+) и его задания\?$/, (m) => `Delete sub-level ${m[1]} and its tasks?`],
     [/^Не получилось: (.+)$/, (m) => `Failed: ${I18N.tr(m[1])}`], [/^Конфликт · (.+)$/, (m) => `Conflict · ${I18N.tr(m[1])}`],
     [/^синхронизация (.+)$/, (m) => `synced ${m[1]}`], [/^не отправлено: (\d+)$/, (m) => `not sent: ${m[1]}`],
     [/^удалено уровней: (\d+)$/, (m) => `levels deleted: ${m[1]}`], [/^конфликтов: (\d+) — решите их выше$/, (m) => `conflicts: ${m[1]} — resolve them above`],
@@ -641,6 +638,7 @@ const HINTS_FALLBACK = {
     MoveLetters: ["Перестановка букв в ряду", "Палец ведёт по шарам слова, но одна буква встаёт не на своё место. Confirm — ошибка, затем подсказка «буквы можно двигать» и палец показывает, как перетащить букву на место. Слово — из задания «Найти слова», если оно идёт. Удобно поставить на подуровень с этим заданием."],
     ExactLengthWord: ["Задание «Слово из N букв»", "Палец по шарам слова ровно из N букв; когда в ряду N букв, окно показывает их, затем Confirm. Для уровня с заданием «Слово из N букв»."],
     MinLengthWord: ["Задание «Слово из N+ букв»", "Палец по шарам слова длиннее N букв: когда в ряду N букв, окно показывает их, после последней буквы — всё слово (длиннее тоже засчитывается), затем Confirm. Для уровня с заданием «Слово из N+ букв»."],
+    ScorePoints: ["Задание «Набрать очки»", "Показывает задание «Набрать очки», затем игрок сам собирает любое слово (подсказка вверху). После Confirm игра на мгновение встаёт на набранных очках и показывает, как они идут в задание. Для уровня с заданием «Набрать очки»."],
   },
 };
 
@@ -804,7 +802,7 @@ function setOnline(on) {
   if (S.state?.standalone) el.innerHTML = '<span class="dot on"></span>Без Unity · сохраняется на этом устройстве';
   else if (!on) el.innerHTML = '<span class="dot off"></span>Unity не отвечает — правки сохранятся, когда он вернётся';
   else if (S.idle) el.innerHTML = '<span class="dot play"></span>Unity в фоне — правки пишутся в файлы, в ассеты попадут, когда окно Unity станет активным';
-  else if (S.playing) el.innerHTML = '<span class="dot play"></span>Unity · Play Mode (префабы обновятся после выхода)';
+  else if (S.playing) el.innerHTML = '<span class="dot play"></span>Unity · Play Mode';
   else el.innerHTML = `<span class="dot on"></span>Unity · ${esc(S.state?.folder || "")}`;
 }
 
@@ -1229,7 +1227,7 @@ function editorHtml(L) {
           <button data-action="set-hard" data-l="${L.key}" data-value="0" class="${d.hard ? "" : "on"}">Обычный</button>
           <button data-action="set-hard" data-l="${L.key}" data-value="1" class="${d.hard ? "on hard" : ""}">Сложный</button></span></label>
         ${field(L, "Ходов", "steps", "int", { min: 1 })}
-        ${field(L, "Монет за победу", "coins", "int", { min: 0, hint: "в игру пока не идёт" })}
+        ${field(L, "Монет за победу", "coins", "int", { min: 0, hint: "30 — обычный, 50 — сложный" })}
       </fieldset>
       <fieldset><legend>Звёзды</legend>
         ${field(L, "Очки на 3 звезды", "threeStarScore", "int", { min: 3, hint: "это же полная полоса очков" })}
@@ -1258,7 +1256,7 @@ function editorHtml(L) {
       <button data-action="move-to" data-l="${L.key}">Переместить</button>
     </div>
     ${notes.length ? `<div class="notes">${notes.join("")}</div>` : ""}
-    <div class="paths">${esc(L.file || "")}${d.config ? " · " + esc(d.config) : ""}${d.prefab ? " · " + esc(d.prefab) : ""}</div>
+    <div class="paths">${esc(L.file || "")}${d.config ? " · " + esc(d.config) : ""}</div>
   </div>`;
 }
 
@@ -1287,7 +1285,6 @@ function render() {
   const last = list.length ? list[list.length - 1].n : 0;
   const all = S.filter === "all";
   let html = `<div class="legend"><span><i style="background:var(--hard)"></i>сложный уровень</span><span><i style="background:var(--unlock)"></i>открытие способности</span><span><i style="background:var(--blevel)"></i>бонусный уровень</span><span>⠿ — перетащить</span><span>⧉ — задание-ассет</span></div>`;
-  if (S.playing) html += `<div class="banner">Unity в Play Mode: ассеты меняются сразу, префабы — после выхода из Play Mode.</div>`;
   html += progBanners();
   const progStatus = S.prog && S.prog.status !== "saved" ? ` · открытия / бонусы / тексты: <span class="state ${S.prog.status}">${STATUS_TEXT[S.prog.status] || S.prog.status}</span>` : "";
   html += `<div class="table"><div class="row head"><div></div><div>№</div><div>Тип</div><div class="c hide-s">Подур.</div><div class="hide-s">Задачи</div><div class="hide-s">Слова</div><div class="c hide-s">Ходы</div><div class="c hide-s">★1 / ★2 / ★3</div><div class="c hide-s">Монеты</div><div class="c hide-s">Объекты</div><div>Статус${progStatus}</div></div>`;
@@ -1747,7 +1744,7 @@ document.addEventListener("click", (e) => {
     case "set-hard": d.hard = el.dataset.value === "1"; break;
     case "add-sub": d.subLevels.push({ id: "", order: "Together", tasks: [] }); break;
     case "del-sub":
-      if (!confirm(`Удалить подуровень ${si + 1}? В префабе он удалится вместе с цепью и доской (Unity спросит ещё раз).`)) return;
+      if (!confirm(`Удалить подуровень ${si + 1} и его задания?`)) return;
       d.subLevels.splice(si, 1);
       // Обучения подуровней едут вместе с подуровнями: удалённого — убираются, следующих — номер на 1 меньше
       // (на первый не встают: там «Обучение» уровня).
@@ -2473,7 +2470,7 @@ const Local = {
       await this.setLevels(datas);
       await this.persist();
       return [200, { ...this.state(), result: { level: after + 1, created: true, error: null,
-        messages: ["ассет и префаб уровня сделает Unity после «Получить»"] } }];
+        messages: ["ассет уровня сделает Unity после «Получить»"] } }];
     }
     if (method === "POST" && url === "/api/export-all") return [200, this.state()];
     if (method === "GET" && url === "/api/github/status") return [200, await this.status()];

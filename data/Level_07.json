@@ -13,10 +13,10 @@
   "startObjects": 30,
   "stones": 0,
   "maxObjects": 0,
-  "wordTier": "A2",
+  "wordTier": "B2",
   "wordDifficulty": [
-    0,
-    1
+    0.0,
+    1.0
   ],
   "startWords": [
     "Star"

@@ -29,13 +29,6 @@
       "showOnMap": true
     },
     {
-      "feature": "BoosterMagnet",
-      "level": 15,
-      "title": "Magnet Booster",
-      "tutorial": "BoosterTap",
-      "showOnMap": true
-    },
-    {
       "feature": "HelperAddLetters",
       "level": 13,
       "title": "New Letters",
@@ -44,9 +37,16 @@
     },
     {
       "feature": "Merge",
-      "level": 22,
+      "level": 14,
       "title": "Ball Merge",
       "tutorial": "Merge",
+      "showOnMap": true
+    },
+    {
+      "feature": "BoosterMagnet",
+      "level": 24,
+      "title": "Magnet Booster",
+      "tutorial": "BoosterTap",
       "showOnMap": true
     },
     {
@@ -1409,6 +1409,68 @@
             "position": {
               "x": 0.5,
               "y": 0.8
+            },
+            "width": 0.85,
+            "colors": []
+          }
+        ]
+      },
+      {
+        "tutorial": "ScorePoints",
+        "feature": "BoosterLongestWord",
+        "show": true,
+        "stages": [
+          {
+            "step": "TaskTile",
+            "show": true,
+            "text": "Task: score points.\nTap on it",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "TaskClose",
+            "show": true,
+            "text": "Tap to close",
+            "position": {
+              "x": 0.5,
+              "y": 0.2
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "FreeWord",
+            "show": true,
+            "text": "Make any word you like",
+            "position": {
+              "x": 0.5,
+              "y": 0.65
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "ScoreToTask",
+            "show": true,
+            "text": "{0} points!\nThey go to your task",
+            "position": {
+              "x": 0.5,
+              "y": 0.06
+            },
+            "width": 0.85,
+            "colors": []
+          },
+          {
+            "step": "TaskProgress",
+            "show": true,
+            "text": "Your task: {0}",
+            "position": {
+              "x": 0.5,
+              "y": 0.06
             },
             "width": 0.85,
             "colors": []

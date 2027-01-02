@@ -6,17 +6,17 @@
   "coins": 30,
   "threeStarScore": 35,
   "stars": [
-    220,
-    412,
-    550
+    14,
+    26,
+    35
   ],
-  "startObjects": 30,
+  "startObjects": 10,
   "stones": 0,
   "maxObjects": 0,
-  "wordTier": "A1",
+  "wordTier": "B1",
   "wordDifficulty": [
-    0.1,
-    0.3
+    0.0,
+    1.0
   ],
   "startWords": [],
   "tutorial": "None",
@@ -36,5 +36,6 @@
         }
       ]
     }
-  ]
+  ],
+  "config": "Assets/Resources/Levels/Level_51.asset"
 }
